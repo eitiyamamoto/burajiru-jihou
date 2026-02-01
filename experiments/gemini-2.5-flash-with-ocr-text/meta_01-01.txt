@@ -1,0 +1,54 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "植民と新聞",
+      "altivernativeHeadline": "新聞の本領",
+      "author": null,
+      "keywords": ["植民", "新聞", "本領", "歴史", "役割", "社会", "移民", "ブラジル", "同胞", "協力", "事業", "目的達成", "飛脚", "教訓"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "木瓜の功能",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["木瓜", "パパイヤ", "カランス", "マモン", "パパヨチン", "消化酵素", "消化剤", "薬用", "食用", "果乳", "貯蔵法", "ヨーロッパ戦争", "市価"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "Report"
+    },
+    {
+      "headline": "農界資料",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["農界", "資料", "木瓜", "ブラジル", "豚", "肥育"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "Report"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "NOTICIAS DO BRAZIL",
+      "description": "伯剌西爾時報の購読案内。週刊発行であること、所在地（S. Paulo, Brazil, Rua Conselheiro Furtado No. 89）、発行人兼編集人（Seisaku Kuroishi）、および購読料（年間、半年、月間、週間）が記載されています。",
+      "keywords": ["新聞", "購読", "購読料", "ブラジル", "サンパウロ", "出版", "黒石誠作"],
+      "publisher": "伯剌西爾時報",
+      "inLanguage": "日本語, ポルトガル語"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "戦闘場面",
+      "author": null,
+      "keywords": ["戦争", "戦闘", "日露戦争", "絵画", "イラスト"],
+      "description": "多くの兵士が馬に乗って激しく戦闘する様子を描いたイラストまたは写真です。キャプションに「のくが如き激戦をなしつぎの「ルガトウ」が「ルロラウ」日七月九年二月二百八十はこ 最近の日露を語る著名な画にやろか」と読める部分があり、日露戦争に関連する著名な絵画であることが示唆されています。",
+      "inLanguage": "日本語"
+    }
+  ]
+}
+```

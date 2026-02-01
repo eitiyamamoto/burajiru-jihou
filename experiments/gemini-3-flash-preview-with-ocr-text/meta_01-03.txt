@@ -1,0 +1,174 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "伯国最大紀念日",
+      "altivernativeHeadline": "ブラジルの独立宣言日",
+      "author": null,
+      "keywords": ["ブラジル独立", "歴史", "ドン・ペドロ一世", "イピランガ"],
+      "dateline": "1917年9月7日",
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "新任大蔵大臣",
+      "altivernativeHeadline": "アントニオ、カルロス氏の就任",
+      "author": null,
+      "keywords": ["パンヂア、カロジエーラス", "ウエンセスロー、ブラス大統領", "人事"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "送金額の処分方法",
+      "altivernativeHeadline": "ブラジルから送られた金は如何に使用せらるゝか",
+      "author": null,
+      "keywords": ["三井銀行", "福岡県", "貯金", "移民送金"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "Analysis"
+    },
+    {
+      "headline": "聖市物価表",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["精米", "砂糖", "小麦", "生活費"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "三氏の着伯",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["斎藤", "荒井金太", "三隅", "リオ港"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "借款一オク万弗の成立",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["英仏借款", "米国貸出金額", "経済"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "伯国日本人靑年会新幹事",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["熊坂清四郎", "総会", "役員改選"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "損害賠償一千コントス",
+      "altivernativeHeadline": "モジアナ線列車事故の判決",
+      "author": null,
+      "keywords": ["鉄道事故", "裁判", "大審院"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "「マル西」印 徳用醤油",
+      "description": "ブラジル産醤油の広告。安価で佳味であることを強調している。",
+      "keywords": ["醤油", "西野嘉市", "聖市"],
+      "publisher": "醸造元：西野嘉市、販売所：遠藤常八郎",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "斎藤時計修理處",
+      "description": "時計の修理および販売の広告。親切丁寧、期日正確、価格低廉を謳う。",
+      "keywords": ["時計修理", "聖市"],
+      "publisher": "斎藤時計修理處",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "月見亭",
+      "description": "旅館および和洋御料理の案内。会席料理の注文も受け付けている。",
+      "keywords": ["旅館", "日本料理", "聖市"],
+      "publisher": "村野",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "小野田清蔵",
+      "description": "日本雑貨の直輸入商。コルチーナ、屏風、洋傘、メリヤス原料などの取扱い。",
+      "keywords": ["日本雑貨", "輸入商", "聖市"],
+      "publisher": "小野田清蔵",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "藤崎商会 (FUJISAKI COMP.)",
+      "description": "日本品卸および小売。清酒、醤油、雑貨の取扱い。",
+      "keywords": ["日本品小売", "日本酒", "聖市"],
+      "publisher": "藤崎商会",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "大澤商店",
+      "description": "竹細工部および醤油醸造部。芳香竹印醤油の販売。",
+      "keywords": ["竹細工", "醤油", "醸造"],
+      "publisher": "大澤商店",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "出口商会 (M. IDEGUUCHI)",
+      "description": "輸出入卸商。リオ・デ・ジャネイロに本店を置く。",
+      "keywords": ["輸出入", "卸商"],
+      "publisher": "店主：出口峰一郎",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "上地彌藏",
+      "description": "旅館および和洋御料理一切の広告。",
+      "keywords": ["旅館", "和洋料理", "聖市"],
+      "publisher": "上地彌藏",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "木藤商会",
+      "description": "日本金両替、日本売薬、大工道具、種子などの販売。ブラジル時報の市内申込所も兼ねる。",
+      "keywords": ["両替", "売薬", "大工道具", "聖市"],
+      "publisher": "木藤商会",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "石井一歩 寫眞師",
+      "description": "市内および遠近への出張撮影の案内。",
+      "keywords": ["写真", "出張撮影", "聖市"],
+      "publisher": "石井一歩",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "社告",
+      "author": "伯剌西爾時報社",
+      "keywords": ["新聞購読", "主旨声明"],
+      "description": "本紙の編集方針と購読申し込みに関する社説的告知。",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "過去三ヶ年間に於ける輸送高の統計",
+      "author": null,
+      "keywords": ["コーヒー", "貨物輸送", "統計"],
+      "description": "1914年から1916年のコーヒー産出および貨物輸送の比較表。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

@@ -1,0 +1,331 @@
+%%
+%% 研究報告用スイッチ
+%% [techrep]
+%%
+%% 欧文表記無しのスイッチ(etitle,eabstractは任意)
+%% [noauthor]
+%%
+
+%\documentclass[submit,techrep]{ipsj}
+\documentclass[submit,techrep,noauthor]{ipsj}
+
+
+
+\usepackage[dvipdfmx]{graphicx}
+\usepackage{latexsym}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{caption}
+
+
+\def\Underline{\setbox0\hbox\bgroup\let\\\endUnderline}
+\def\endUnderline{\vphantom{y}\egroup\smash{\underline{\box0}}\\}
+\def\|{\verb|}
+
+% title設定を削除したシンプルな定義
+\newtcolorbox{promptbox}[1][]{
+  colback=gray!5,       % 背景色
+  colframe=black,       % 枠線
+  arc=0mm,              % 角（0mmで四角）
+  fontupper=\small,     % フォントサイズ
+  #1
+}
+
+%
+
+%\setcounter{巻数}{59}%vol59=2018
+%\setcounter{号数}{10}
+%\setcounter{page}{1}
+
+
+\begin{document}
+
+
+\title{海外邦字新聞のテキストデータ化に向けたマルチモーダルLLM活用の予備的検討}
+
+\etitle{Preliminary Study on Utilizing Multimodal LLMs for Textual Data Conversion of Overseas Japanese-Language Newspapers}
+
+\affiliate{SOK}{総合研究大学院大学\\
+〒240-0193 神奈川県三浦郡葉山町（湘南国際村）}
+
+
+\affiliate{NII}{国立情報学研究所\\
+〒101-8430 東京都千代田区一ツ橋2-1-2}
+
+\author{ヤマモト・ビクトル・エイイチ}{Yamamoto Victor Eiti}{SOK,NII}[eitiyamamoto@gmail.com]
+\author{武田英明}{Takeda Hideaki}{SOK,NII}[takeda@nii.ac.jp]
+
+\begin{abstract}
+海外邦字新聞は移民史研究の重要資料であるが，複雑な段組みや経年劣化等のため，既存OCR技術のみでのテキスト化は困難であった．本研究では，サンパウロ発行の「伯剌西爾時報」を対象に，自動文字起こしに向けた予備的検討を行う．具体的には，マルチモーダルLLMと従来型OCRの手法を比較・統合し，その有効性を検証した．本稿では，初期実験の結果に基づき，各手法の認識精度と技術的課題について報告する．
+
+\end{abstract}
+
+
+%
+%\begin{jkeyword}
+%情報処理学会論文誌ジャーナル，\LaTeX，スタイルファイル，べからず集
+%\end{jkeyword}
+%
+%\begin{eabstract}
+%This document is a guide to prepare a draft for submitting to IPSJ
+%Journal, and the final camera-ready manuscript of a paper to appear in
+%IPSJ Journal, using {\LaTeX} and special style files.  Since this
+%document itself is produced with the style files, it will help you to
+%refer its source file which is distributed with the style files.
+%\end{eabstract}
+%
+%\begin{ekeyword}
+%IPSJ Journal, \LaTeX, style files, ``Dos and Dont's'' list
+%\end{ekeyword}
+
+\maketitle
+
+%1
+\section{はじめに}
+
+1908年に開始されたブラジルへの日本人集団移民は，1960年代までに約25万人が移住する規模となった\cite{細川周平2009日系ブラジル移民の文化史的意義}．当時の日本は帝国主義の下，国力増強を図るべく近代的な体制整備を急務としていた．しかし，国内では農村人口の流出や開拓地の限界に伴い，失業，凶作，不況などが続いたため，政府は移民政策を推進した．一方，ブラジル側では黄禍論に基づく反対意見が存在したものの，1888年の奴隷制廃止以降，農園経営の近代化が進められており，サンパウロ州のコーヒー農園においては奴隷労働に代わる新たな労働力として日本人を迎え入れた．
+
+1910年代半ばになると，移民の形態はコーヒー農園労働者から独立自営農園へと転換し始めた\cite{半澤典子2015ブラジル}．これと重なるように複数の日本語新聞が創刊された．日本語放送が存在しない当時の移民社会において，新聞は単なる情報の伝達手段にとどまらず，新たな意識の醸成や移民社会の形成に重要な役割を果たした．現在，国際日本文化研究センターは「海外邦字新聞データベース」を公開しており，その中にはブラジルで発行された「伯剌西爾時報（ブラジルじほう）」も含まれている\cite{国際日本文化研究センター海外邦字新聞データベース}．
+
+邦字新聞の中でも，反移民会社的な論調によって民衆の支持を得ていた「日伯新聞」に対し，「伯剌西爾時報」は移民会社と領事館の支援を受け，移民に向けた啓蒙・指導的な内容を示すことで支持層を獲得した\cite{長尾直洋2023ブラジル邦字新聞}．同紙は日本から最新の活字と印刷機械を輸入し，読みやすいルビ付きの紙面構成を工夫したほか，購読料が割安であったこともあり，購読者層は安定し他紙に比べて発行部数が多かった\cite{半澤典子2015ブラジル}．「伯剌西爾時報」などの海外邦字新聞は，日本のニュースがどのように伝えられたのか，また敵国化していくブラジル社会において日系人がどう扱われたのかを研究する上で重要な資料である\cite{細川周平2015伯剌西爾時報}．しかしながら，現時点ではデータベースにはPDF画像データのみが公開されており，分析のためのテキストデータ化が必要とされている．
+
+テキスト化に向けては，NDL古典籍OCR-Lite\cite{青池2024cpu}など軽量で高性能なOCR技術が開発されている．しかし，海外邦字新聞に見られる複雑な段組みや経年劣化等のため，既存のOCR技術のみでの高精度なテキスト化は困難であった．近年，マルチモーダルLLM（大規模言語モデル）が画像認識と自然言語処理を組み合わせた新たなアプローチとして注目されている\cite{liu2024ocrbench}．LLMを利用することで，Zero-shotでのOCRが可能となったが，海外邦字新聞のような複雑なレイアウトと旧字体を含む文書に対する適用例は少ない．そこで本研究では，サンパウロ発行の「伯剌西爾時報」を対象に，自動文字起こしに向けた予備的検討を行う．
+
+具体的には，「海外邦字新聞データベース」から最も古い「伯剌西爾時報」の第2号（1917年9月7日）を選択し，マルチモーダルLLMと従来型OCRの手法を比較・統合し，その有効性を検証した．本稿では，初期実験の結果に基づき，各手法の認識精度と技術的課題について報告する．
+
+%2
+\section{関連研究}
+
+近年のOCR技術は，機械学習の導入によりその精度が飛躍的に向上している．特にNDLOCRは，国立国会図書館の資料に特化した学習を行うことで，既存のOCRソフトでは認識精度が著しく低下する明治・大正期の資料においても高い精度を実現した\cite{徳原直子2022d22}．また，その軽量版であるNDL古典籍OCR-Liteは，CPU上での高速処理を可能にし，GPU非搭載環境における利用のハードルを下げている\cite{青池2024cpu}．
+
+一方で，大規模言語モデル（LLM）を用いたOCRのアプローチも模索されている．OCRBench\cite{liu2024ocrbench}やCC-OCR\cite{yang2025cc}といったベンチマーク研究では，現状のLLMは既存のOCRソフトと比較して精度やコスト面で劣るものの，複雑なレイアウトを持つ資料など特定の条件下では優位性を持つ可能性が示唆されている．さらに，OCR結果の事後補正にLLMを活用する試みも進められている．SoperらはBARTモデルを用いた修正手法を提案しており\cite{soper2021bart}，Manriqueら\cite{manrique2024historical}やDoら\cite{do2025reference}は，それぞれスペイン語やベトナム語の新聞を対象にOCRとLLMの組み合わせが有効であることを示した．しかし，ベトナム語の事例では，欠落箇所をハルシネーションによって誤って補完してしまう問題も指摘されており，歴史資料への適用には慎重な検証が求められる．
+
+以上の背景を踏まえ，本研究では複雑かつノイズの多い「海外邦字新聞」のテキスト化を試みる．具体的には，NDLOCRおよびNDL古典籍OCR-Liteによる処理，LLMを用いた直接的なOCR，そしてOCRソフトとLLMを組み合わせた補正手法の三者を適用し，それぞれの有効性と課題を検証する．
+
+%3
+\section{実験}
+
+本研究では，海外で発行された日本語新聞を対象に，マルチモーダルLLMと従来型OCRの手法を比較・統合し，その有効性を検証した． 実験にあたっては，以下の3つのアプローチを採用した．第一に，NDLOCRおよびNDL古典籍OCR-Liteを用いた「従来型OCR手法」である．第二に，マルチモーダルLLMを利用した「Zero-shot OCR手法」である．第三に，NDL古典籍OCR-Liteの出力をマルチモーダルLLMに入力し，事後補正を行う「ハイブリッド手法」である．このハイブリッド手法の入力元として特にNDL古典籍OCR-Liteを選定した理由は，GPUリソースを要するNDLOCRと同等の高精度を維持しつつ，モデル自体が軽量であるため，LLMとのパイプライン構築に適していると考えたためである．図\ref{fig:system_prompt}では，システムプロンプトの例を示し，図\ref{fig:human_prompt}ではヒューマンプロンプトの例を示す．「Zero-shot OCR手法」では，システムプロンプトのみを使用し，「ハイブリッド手法」ではシステムプロンプトに加え，ヒューマンプロンプトを使用した．
+
+\begin{figure} % [h!] means "try to place it here"
+    \centering % Center the text
+    
+    % This is your text, placed inside a \parbox to control its width
+    \parbox{0.9\linewidth}{
+        あなたは新聞OCRアシスタントです．1917年の日本語新聞『伯剌西爾時報』を読み込んでいます．この新聞のテキストをすべて抽出してください．
+
+    - 内容を一切変更せずにそのまま抽出してください．
+
+    - 必ず日本語で出力してください．
+
+    - 新聞を読む順序にテキストを再構成してください．
+
+    - 新字体を使用してください．
+
+    - 画像に含まれている文章のみを抽出してください．画像に含まれていない文章は絶対に追加しないでください．
+    }
+    
+    % --- The Caption and Label ---
+    \caption{システムプロンプト}
+    \label{fig:system_prompt}
+\end{figure}
+
+\begin{figure} % [h!] means "try to place it here"
+    \centering % Center the text
+    
+    % This is your text, placed inside a \parbox to control its width
+    \parbox{0.9\linewidth}{
+OCRで抽出したテキストは以下の通りです．OCRテキストは参考用ですが，欠落部分や順序が乱れている可能性があるため，画像から内容を抽出する際のベースとして使用してください．
+
+OCRテキスト: \(ocr\_text\)
+    }
+    
+    % --- The Caption and Label ---
+    \caption{ヒューマンプロンプト}
+    \label{fig:human_prompt}
+\end{figure}
+
+比較対象および使用モデルの詳細は以下の通りである． 従来型OCRとしては，日本語の歴史資料に適用可能なNDLOCRとNDL古典籍OCR-Liteを用いた．LLMとしては，最新のクラウドモデルであるGemini 3シリーズ，ChatGPT 5シリーズ，DeepSeekに加え，ローカルマシンで動作可能なGemma 3（270億パラメータ）とDeepSeek-R1（700億パラメータ）を使用した．これらのモデルはいずれも画像認識と自然言語処理の両方に対応しており，Zero-shot OCRおよびテキスト補正が可能である．LLMの設定は全てデフォルトとし，最大リトライ回数を2回に設定した．LLMの温度（temperature）パラメータを０に設定しなかった理由は，推論を行うモデルの場合，temperatureパラメータをサポートしていない場合があるためである．
+
+実験データには，国際日本文化研究センターが公開する「海外邦字新聞データベース」より，「伯剌西爾時報（ブラジル時報）」の第2号（1917年9月7日発行）を使用した．評価用の正解データは，NDL古典籍OCR-LiteとGemini Proの出力を組み合わせたものをベースに，人手による校正を経て作成した．
+
+評価指標としては，文字誤り率（Character Error Rate, CER）とBLEUスコアを採用した．CERはOCRの精度評価において標準的な指標であり，微細な誤認識を定量的に評価できる利点がある．一方で，CERは文字の挿入・脱落による順序のずれに敏感であるため，文字単位の1-gramに基づくBLEUスコアを併用することで，認識精度の多角的な評価を行った．
+
+
+%4
+\section{結果}
+
+本節では，実験結果の分析を行う．評価にあたり，一部のモデルおよび対象ページについて以下の通り条件を限定した．まず，GPT-5シリーズはOCR非併用でのテキスト抽出が困難であったため，OCR併用時のみを評価対象とした．クラウドモデルであるDeepSeekについては，画像入力サイズの制約により本実験データの処理が困難であったため，本研究の評価対象から除外した．また，GemmaおよびDeepSeekのローカルモデルは，OCR適用の有無にかかわらず精度が著しく低かったため，表への掲載も省略した．NDL OCRに関しては，ページ3のみGPUメモリ不足により実行不可であったため，ページ1，2，4の3ページを評価対象とした．
+
+実験結果を表\ref{tab:ocr_evaluation_simple}に示す．本実験では，各モデルおよびデータセットに対し，ページ単位でのCER（Character Error Rate）およびBLEUスコアによる評価を行った．入力条件として，「OCR非併用」は新聞画像のみ，「OCR併用」は画像に加えNDL古典籍OCR-Liteの出力テキストを追加で用いた場合を指す．
+
+全体的な傾向として，Gemini 3シリーズが最も優れた性能を示した．とりわけ，Gemini 3 FlashにOCRを併用した条件においては，CERおよびBLEUスコアの双方で，全体を通して最も高い値を達成した．
+
+指標別に見ると，CERに関しては，Gemini 3 ProおよびGemini 3 Flash（OCR併用）が特定の2ページにおいて最良値を示した．CERは文字の誤りだけでなく順序の整合性もスコアに影響するため，Gemini 3シリーズは，文脈を考慮して正しい順序で文章を構成する能力において，一貫して優れたパフォーマンスを発揮したことが示唆される．
+
+一方，文字の出現順序を考慮しない1-gram BLEUスコアに関しては，Gemini 3 ProがOCR併用時に特定の3ページで，またOCR非併用時にも1ページで最良値を示した．このことから，単に画像内の文字をどれだけ正しく認識できたかという観点では，ページ単位で見るとGemini 3 Proが高い性能を発揮することが示された．
+
+しかし，ページ2ではOCR非併用時のスコアが低く，ページ4ではOCR併用時のスコアが低いなど，ページごとのばらつきも見られた．この結果は，Gemini 3 Proが画像の内容やレイアウトの違いによって認識精度が変動しやすい可能性を示唆している．これに対し，全体としてはGemini 3 FlashのOCR併用時が最も安定的かつ高いBLEUスコアを示した．
+
+NDL古典籍OCR-LiteとNDL OCRの比較では，NDL OCRの方が優れたCERを示したが，BLEUスコアではNDL古典籍OCR-Liteが上回った．この結果は，NDL古典籍OCR-Liteが軽量でありながらも，一定の認識精度と生成品質を維持していることを示唆している．
+
+OCR併用の有無による比較において，Gemini 3 Flashでは，OCR併用時に大幅な性能向上が確認された．一方，Gemini 3 Proでは，OCR併用時にページ2とページ3については双方の指標で改善が見られたものの，ページ1ではCERが悪化し，ページ4ではBLEUスコアが低下するなど，必ずしも一貫した改善は確認されなかった．また，GPT 5シリーズにおいては，OCR非併用ではテキスト抽出自体が困難であったが，OCRを併用することで抽出が可能となった．以上の結果から，概してLLMはOCR併用によって性能が向上する傾向にあると考えられるが，モデルごとにその効果や挙動には差異があることが示唆される．
+
+\begin{table*}[t]
+    \footnotesize
+    \centering
+    \caption{各モデルおよびデータセットにおけるCERとBLEUスコアの比較}
+    \label{tab:ocr_evaluation_simple}
+    \resizebox{\textwidth}{!}{
+    \begin{tabular}{|p{3.0cm}|c|c|c|c|c|c|c|c||c|c|}
+    \hline
+    \multicolumn{1}{|c|}{\multirow{2}{*}{\textbf{モデル}}} & \multicolumn{2}{c|}{\textbf{ページ1}} & \multicolumn{2}{c|}{\textbf{ページ2}} & \multicolumn{2}{c|}{\textbf{ページ3}} & \multicolumn{2}{c|}{\textbf{ページ4}} & \multicolumn{2}{c|}{\textbf{全体}} \\ \cline{2-11}
+    \multicolumn{1}{|c|}{} & \textbf{CER} ($\downarrow$) & \textbf{BLEU} ($\uparrow$) & \textbf{CER} ($\downarrow$) & \textbf{BLEU} ($\uparrow$) & \textbf{CER} ($\downarrow$) & \textbf{BLEU} ($\uparrow$) & \textbf{CER} ($\downarrow$) & \textbf{BLEU} ($\uparrow$) & \textbf{CER} ($\downarrow$) & \textbf{BLEU} ($\uparrow$) \\ \hline
+    NDL OCR Lite & 0.9373 & {0.8677} & 1.005 & 0.8512 & 0.9257 & 0.7927 & 1.012 & 0.7283 & 0.9639 & 0.8295 \\ \hline
+    NDL OCR & 0.7614 & 0.5166 & 0.7927 & 0.8310 & N/A & N/A & 0.7288 & 0.7527 & N/A & N/A \\ \hline
+    Gemini 3 Flash \newline (OCR非併用) & 0.7528 & 0.7157 & 0.8552 & 0.6217 & 0.7598 & 0.4588 & 0.7663 & 0.6847 & 0.7768 & 0.6878 \\ \hline
+    Gemini 3 Flash \newline (OCR併用) & \textbf{0.3116} & 0.8482 & 0.5637 & 0.7877 & {0.5560} & 0.8197 & \textbf{0.5243} & 0.7681 & \textbf{0.4878} & \textbf{0.8533} \\ \hline
+    Gemini 3 Pro \newline (OCR非併用) & 0.4884 & 0.8466 & 0.8997 & 0.6741 & 0.6932 & 0.8203 & 0.8813 & \textbf{0.8240} & 0.7424 & 0.8452 \\ \hline
+    Gemini 3 Pro \newline (OCR併用) & {0.7570} & \textbf{0.8698} & \textbf{0.5063} & \textbf{0.9102} & \textbf{0.4785} & \textbf{0.8452} & 0.5675 & 0.7027 & 0.5313 & 0.8223 \\ \hline
+    gpt-5-mini \newline 2025-08-07 \newline (OCR併用) & 0.8711 & 0.6916 & 1.142 & 0.7434 & 0.8396 & 0.5432 & 1.012 & 0.7283 & 0.9238 & 0.8365 \\ \hline
+    gpt-5.2 \newline 2025-12-11 \newline (OCR併用) & 0.6547 & 0.7281 & 0.5798 & {0.9016} & 0.5952 & 0.8501 & 0.8201 & 0.2036 & 0.6558 & 0.7279 \\ \hline    \end{tabular}
+    }
+\end{table*}
+
+次に，各モデルのコスト比較を表\ref{tab:model_comparison_jp}に示す．ここでは，OCR併用の有無（2条件）において全4ページを処理した際（計8ケース）の総額を算出した．コストの算出にあたっては，各モデルの料金体系に基づき，処理された文字数から入力および出力トークン数を計算し，1ドル157円のレートで円換算を行っている．
+
+結果として，入力トークン数に関してはGPT-5 miniが最多であり，Gemini 3 Flashの約2倍となったが，コスト面での差は僅少であった．一方，出力トークン数ではGemini 3 Proが最多となり，GPT-5 miniの約8.3倍に達した．これに伴い，出力コストにおいてはGemini 3 Proが最も高く，GPT-5 miniの約26倍という顕著な差が確認された．
+
+このように出力コストに大きな差が生じた主な要因は，以下の2点である．第一に，GPT-5シリーズはOCR非併用条件においてテキスト出力を行わなかったため，出力トークン数が抑制されたことである．第二に，推論プロセスの違いが挙げられる．Gemini 3 Proは推論（Reasoning）に多くのトークンを消費するのに対し，GPT-5はデフォルト設定で推論を行わない仕様であるため，出力トークン数に乖離が生じる結果となった．
+
+\begin{table*}[t]
+  \centering
+  \caption{モデルのコスト比較}
+  \label{tab:model_comparison_jp}
+  % 必要に応じて文字サイズを調整 (\small, \footnotesize 等)
+  \small
+  \begin{tabular}{l c rrr rrr}
+    \hline
+    & & \multicolumn{3}{c}{\textbf{入力}} & \multicolumn{3}{c}{\textbf{出力}} \\
+    \cline{3-5} \cline{6-8}
+    \textbf{モデル} & \textbf{時間} & \textbf{トークン数} & \textbf{単価} & \textbf{コスト} & \textbf{トークン数} & \textbf{単価} & \textbf{コスト} \\
+    & (分) & & (\$/1M) & (ドル / 円) & & (\$/1M) & (ドル / 円) \\
+    \hline
+    Gemini 3 flash & 4 & 23,524 & \$0.50 & \$0.01 / 2円 & 45,248 & \$3.00 & \$0.14 / 22円 \\
+    Gemini 3 Pro & 17 & 23,600 & \$2.00 & \$0.05 / 8円 & 108,137 & \$12.00 & \$1.30 / 203円 \\
+    gpt-5-mini-2025-08-07 & 8 & 45,248 & \$0.25 & \$0.01 / 2円 & 23,524 & \$2.00 & \$0.05 / 8円 \\
+    gpt-5.2-2025-12-11 & 7 & 32,069 & \$1.75 & \$0.01 / 2円 & 13,071 & \$14.00 & \$0.33 / 52円 \\
+    \hline
+  \end{tabular}
+\end{table*}
+
+\section{OCR結果例}
+
+本節では，『伯剌西爾時報』の第1ページ目冒頭の記事を対象とし，各モデルによるOCR結果の比較を行った．
+
+図\ref{fig:ndl-ocr}に，NDL古典籍OCR-LiteによるOCR結果を示す．大半の文章は正確に認識されている．しかし，図\ref{fig:ndl-ocr-text}に示す同モデルのテキスト出力を確認すると，文字自体は認識されていても，文章の順序が入れ替わっており，意味が通じない箇所が見受けられる．この順序の不整合が，BLEUスコアが高くともCERの結果が悪化した要因であると考えられる．
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/ndl-ocr.png}
+    \caption{NDL古典籍OCR-LiteによるOCR結果の写し}
+    \label{fig:ndl-ocr}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{./figures/ndl-ocr-text.png}
+    \caption{NDL古典籍OCR-LiteによるOCR結果の文章}
+    \label{fig:ndl-ocr-text}
+\end{figure}
+
+図\ref{fig:gemini-flash}および図\ref{fig:gemini-flash-ocr}に，Gemini 3 Flashによる生成結果を示す．ここで，図\ref{fig:gemini-flash}はOCR結果を利用しない場合，図\ref{fig:gemini-flash-ocr}は利用した場合の結果である．各図の左側は正解データ，右側はモデルの出力結果を表しており，正解と不一致の箇所を濃い色でハイライトしている．
+
+比較の結果，OCRを利用しない場合，見出しや記事の配置順序は正しく再現されたものの，本文の内容は原文と大きく乖離していた．一方，OCR結果を併用した場合は，一部に情報の欠損は見られるものの，内容は概ね正確に認識されていることが確認された．
+
+\begin{figure*}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gemini-3-flash.png}
+    \caption{正解データとGemini 3 Flash（OCR非併用）によるOCR結果の比較}
+    \label{fig:gemini-flash}
+\end{figure*}
+
+\begin{figure*}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gemini-3-flash-ocr.png}
+    \caption{正解データとGemini 3 Flash（OCR併用）によるOCR結果の比較}
+    \label{fig:gemini-flash-ocr}
+\end{figure*}
+
+続いて，Gemini 3 Proによる結果を図\ref{fig:gemini-pro}（OCR非併用）と図\ref{fig:gemini-pro-ocr}（OCR併用）に示す．Proモデルの場合，OCRを併用せずとも内容が比較的正確に認識されていた．さらにOCRを併用することで，認識精度がより向上することが確認された．
+
+\begin{figure*}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gemini-3-pro.png}
+    \caption{正解データとGemini 3 Pro（OCR非併用）によるOCR結果の比較}
+    \label{fig:gemini-pro}
+\end{figure*}
+
+\begin{figure*}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gemini-3-pro-ocr.png}
+    \caption{正解データとGemini 3 Pro（OCR併用）によるOCR結果の比較}
+    \label{fig:gemini-pro-ocr}
+\end{figure*}
+
+図\ref{fig:gpt-5-2-ocr}は，GPT-5.2 OCR併用時による結果である．OCR併用ではテキストの抽出自体は可能であったが，順序の誤りや，一部にハルシネーションが見られた．
+
+\begin{figure*}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gpt-5.2-ocr.png}
+    \caption{正解データとgpt-5.2（OCR併用）によるOCR結果の比較}
+    \label{fig:gpt-5-2-ocr}
+\end{figure*}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gpt-5.2.png}
+    \caption{gpt-5.2（OCR非併用）によるOCR結果の結果}
+    \label{fig:gpt-5-2}
+\end{figure}
+
+
+
+最後に，テキスト抽出ができなかった例を示す。GPT 5.2 OCR非併用（図\ref{fig:gpt-5-2}）では，画像の解像度が低いことを理由に，内容を認識できない旨が出力された．ローカルモデルであるGemma 3（図\ref{fig:gemma}）とDeepSeek-R1（図\ref{fig:deepseek}）の結果を示す．．両モデルともOCRを併用した条件であるが，内容は原文と殆ど合致していないことが確認された．
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/gemma.png}
+    \caption{Gemma 3（OCR併用）によるOCR結果の結果}
+    \label{fig:gemma}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{./figures/deepseek.png}
+    \caption{DeepSeek-R1（OCR併用）によるOCR結果の結果}
+    \label{fig:deepseek}
+\end{figure}
+
+%5
+\section{まとめ}
+
+研究では，海外邦字新聞『伯剌西爾時報』を対象に，マルチモーダルLLMと従来型OCRの手法を比較・統合し，その有効性を検証した．実験の結果，Gemini 3シリーズが最も優れた認識精度を示し，特にOCR併用時において顕著な性能向上が確認された．また，従来型OCRの出力をLLMに補助的に提供することで，認識精度が向上する傾向も示された．一方で，モデルごとに性能のばらつきが見られ，特にローカルモデルでは十分な精度が得られないという課題も残った．なお，本報告は1回の実験結果に基づく予備的な検討であるため，今後は同一条件下での複数回の試行を行い，結果の再現性を検証する必要がある．
+
+今後の展望として，LLMのプロンプト設計の最適化や，OCRとLLMの統合手法の改良を進め，さらなるテキスト化精度の向上を図る．現在，全ページを処理するワークフローは既に構築済みであり，今後はクラウドソーシングを用いた人手による校正の実施を目指す．このプロセスを通じて，ハルシネーションの分析や認識漏れ，エラーパターンの検出と分類を進めていきたいと考えている．また，他の海外邦字新聞へも同様の手法を適用し，より多様な資料に対する汎用性を検証する．最後に，記事内容の意味的構造を考慮したメタデータの付与とRDF化を進め，Linked Open Data（LOD）としての公開と利活用を目指す．
+
+
+\bibliographystyle{ipsjsort}
+\bibliography{bibliography}
+
+%\begin{thebibliography}{10}
+
+
+%\end{thebibliography}
+
+
+
+
+\end{document}

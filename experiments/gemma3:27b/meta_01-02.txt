@@ -1,0 +1,65 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "伯剌西爾時報",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["伯剌西爾", "ブラジル", "移民", "労働", "日本", "南米"],
+      "dateline": "1917年九月八日",
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "News"
+    },
+    {
+      "headline": "移民ニ於ケル労働問題",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["移民", "労働", "ブラジル", "南米", "問題"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "Report"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "日本郵船株式会社",
+      "description": "日本郵船株式会社の広告。アルゼンチン、ブラジルへの航路案内。",
+      "keywords": ["日本郵船", "航路", "アルゼンチン", "ブラジル", "船", "輸送"],
+      "publisher": "日本郵船株式会社",
+      "inLanguage": "日本語"
+    },
+    {
+      "name": "三井物産株式会社",
+      "description": "三井物産株式会社の広告。南米への貿易案内。",
+      "keywords": ["三井物産", "貿易", "南米", "輸出", "輸入"],
+      "publisher": "三井物産株式会社",
+      "inLanguage": "日本語"
+    },
+    {
+      "name": "大阪屋",
+      "description": "大阪屋の広告。南米への貿易案内。",
+      "keywords": ["大阪屋", "貿易", "南米", "輸出", "輸入"],
+      "publisher": "大阪屋",
+      "inLanguage": "日本語"
+    },
+    {
+      "name": "三菱合資会社",
+      "description": "三菱合資会社の広告。南米への貿易案内。",
+      "keywords": ["三菱", "貿易", "南米", "輸出", "輸入"],
+      "publisher": "三菱合資会社",
+      "inLanguage": "日本語"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": null,
+      "author": null,
+      "keywords": ["広告", "南米", "貿易", "日本"],
+      "description": "複数の企業の広告が掲載されたページ。",
+      "inLanguage": "日本語"
+    }
+  ]
+}
+```

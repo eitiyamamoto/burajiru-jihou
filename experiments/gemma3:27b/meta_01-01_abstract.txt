@@ -1,0 +1,64 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "伯剌西爾時報",
+      "altivernativeHeadline": null,
+      "author": null,
+      "abstract": "1917年9月7日発行の伯剌西爾時報。記事は主にヨーロッパ戦線に関する情報、特にドイツ軍の攻撃とロシア軍の抵抗に関する報道で占められている。また、南米の経済状況や政治情勢に関する記事も含まれている。",
+      "dateline": "1917年9月7日",
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "News"
+    },
+    {
+      "headline": "歐洲戰線",
+      "altivernativeHeadline": null,
+      "author": null,
+      "abstract": "ヨーロッパ戦線における戦況に関する詳細な報道。ドイツ軍の攻撃、ロシア軍の抵抗、および各戦線の状況について記述。",
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "Report"
+    },
+    {
+      "headline": "裏面記事",
+      "altivernativeHeadline": null,
+      "author": null,
+      "abstract": "裏面には、ブラジルの経済状況や政治に関する記事、およびその他の多様なニュースが掲載されている。",
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "日本語",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": null,
+      "description": "「大阪谷町三丁目 橘屋伊兵衛」という商家による広告。醤油、味噌、酢の販売を宣伝している。",
+      "publisher": "橘屋伊兵衛",
+      "inLanguage": "日本語"
+    },
+    {
+      "name": null,
+      "description": "「ブラジル移民合同会社」による広告。ブラジル移民に関する情報提供と手続き代行を宣伝している。",
+      "publisher": "ブラジル移民合同会社",
+      "inLanguage": "日本語"
+    },
+        {
+      "name": null,
+      "description": "「ブラジル移民合同会社」による広告。ブラジル移民に関する情報提供と手続き代行を宣伝している。",
+      "publisher": "ブラジル移民合同会社",
+      "inLanguage": "日本語"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "軍事作戦図",
+      "author": null,
+      "description": "ヨーロッパ戦線における軍事作戦を示した図表。塹壕や兵站線などが詳細に描かれている。",
+      "inLanguage": "日本語"
+    }
+  ]
+}
+```

@@ -1,0 +1,79 @@
+```json
+{
+  "articles": [
+    {
+        "headline": "伯剌西爾時報",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["ブラジル", "ニュース", "情報"],
+        "dateline": "1917年9月7日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "歐洲大戰局",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["ヨーロッパ", "戦争", "戦況"],
+        "dateline": "1917年9月7日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "Report"
+    }
+  ],
+  "advertisements": [
+    {
+        "name": "アントネス・ドス・サントス商会",
+        "description": "日本郵船会社、大阪商船会社代理店",
+        "keywords": ["貿易", "代理店", "日本郵船", "大阪商船"],
+        "publisher": "アントネス・ドス・サントス商会",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "大成物産会社",
+        "description": "輸出入貿易、生鮮物、乾物、雑貨",
+        "keywords": ["貿易", "輸出", "輸入", "生鮮物", "乾物", "雑貨"],
+        "publisher": "大成物産会社",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "日本郵船会社",
+        "description": "定期航路案内",
+        "keywords": ["航路", "定期航路", "船", "輸送"],
+        "publisher": "日本郵船会社",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "大阪商船会社",
+        "description": "定期航路案内",
+        "keywords": ["航路", "定期航路", "船", "輸送"],
+        "publisher": "大阪商船会社",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "福田商店",
+        "description": "日本物産、乾物、生鮮物、雑貨",
+        "keywords": ["日本物産", "乾物", "生鮮物", "雑貨"],
+        "publisher": "福田商店",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "高橋商店",
+        "description": "日本物産、乾物、生鮮物、雑貨",
+        "keywords": ["日本物産", "乾物", "生鮮物", "雑貨"],
+        "publisher": "高橋商店",
+        "inLanguage": "日本語"
+    }
+  ],
+  "creativeWorks": [
+    {
+        "name": null,
+        "author": null,
+        "keywords": ["広告", "イラスト"],
+        "description": "広告のイラスト",
+        "inLanguage": "日本語"
+    }
+  ]
+}
+```

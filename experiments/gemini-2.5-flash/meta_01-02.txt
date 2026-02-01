@@ -1,0 +1,148 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "戰後準備就き吾人の覺悟",
+      "alternativeHeadline": "(一) 米利加が貿易重心、輸出超過して計上致し、(二) 重症マラリヤ患者の症例、(三) 慢性マラリヤは治癒につれ、(四) 加金する立場は造幣局へ毎日持込んだす",
+      "author": null,
+      "keywords": ["戦後準備", "貿易", "米利加", "マラリヤ", "金"],
+      "dateline": null,
+      "articleSection": "論説",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "衛生話",
+      "alternativeHeadline": "マラリヤに就て、伯剌西爾の日本領事館にて、米国陸軍が英国勲章附与、我が将卒への英国勲章附与",
+      "author": "醫師 高岡専太郎 述",
+      "keywords": ["衛生", "マラリヤ", "伯剌西爾領事館", "米国陸軍", "勲章"],
+      "dateline": null,
+      "articleSection": "衛生",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "讀者ご記者",
+      "alternativeHeadline": null,
+      "author": "(記者) 申上てあります",
+      "keywords": ["読者", "記者", "伯剌西爾日本人", "風紀"],
+      "dateline": null,
+      "articleSection": "論説",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "東京電報",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["東京", "電報", "国内ニュース"],
+      "dateline": null,
+      "articleSection": "国内ニュース",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "家の兩師團長",
+      "alternativeHeadline": "久邇宮、梨本宮両殿下が師団長に着任",
+      "author": null,
+      "keywords": ["久邇宮", "梨本宮", "師団長", "人事"],
+      "dateline": null,
+      "articleSection": "皇室",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "西地方の暴風",
+      "alternativeHeadline": "和歌山、四国地方の暴風",
+      "author": null,
+      "keywords": ["和歌山", "四国", "暴風", "天災"],
+      "dateline": null,
+      "articleSection": "国内ニュース",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "帝國議會議事堂新築案成る",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["帝国議会", "議事堂", "新築", "八月五日"],
+      "dateline": null,
+      "articleSection": "国政",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "合衆國特使危害陰謀ルート一行難を免る",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["合衆国特使", "危害陰謀", "西比利亜", "旅行"],
+      "dateline": null,
+      "articleSection": "国際情勢",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "合衆國と支那",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["合衆国", "支那", "経済援助"],
+      "dateline": null,
+      "articleSection": "国際情勢",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "本へ鋼鐵輪出",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["日本", "鋼鉄", "輸出", "日米貿易"],
+      "dateline": null,
+      "articleSection": "経済",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "羽鶴艦は遂に伊勢湾に沈没",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["羽鶴艦", "伊勢湾", "沈没", "軍事"],
+      "dateline": null,
+      "articleSection": "国内ニュース",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "クラブの役割",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["クラブ", "伯剌西爾日本人", "生活向上"],
+      "dateline": null,
+      "articleSection": "地域社会",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "伯剌西爾の日本人へ",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["伯剌西爾", "日本人", "風紀", "帰化"],
+      "dateline": null,
+      "articleSection": "地域社会",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "倫敦電話",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["倫敦", "電話", "電報", "国際情勢"],
+      "dateline": null,
+      "articleSection": "国際情勢",
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [],
+  "creativeWorks": []
+}
+```

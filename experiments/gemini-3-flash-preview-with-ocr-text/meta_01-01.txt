@@ -1,0 +1,54 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "目的を達する方法は簡易",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["処世訓", "成功の秘訣", "飛脚のエピソード", "精神養生"],
+      "dateline": "1917年9月7日",
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "Analysis"
+    },
+    {
+      "headline": "木瓜の功能",
+      "altivernativeHeadline": null,
+      "author": "松雄",
+      "keywords": ["パパヤ", "マモン", "薬用植物", "消化酵素", "パパイン", "ブラジル農業"],
+      "dateline": "1917年9月7日",
+      "articleSection": "農界資料",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "植民と新聞",
+      "altivernativeHeadline": "新紙の本領",
+      "author": null,
+      "keywords": ["新聞の使命", "報道", "与論", "在伯同胞", "社会教育"],
+      "dateline": "1917年9月7日",
+      "articleSection": "雑録",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "伯剌西爾時報 購読・広告案内",
+      "description": "新聞の購読料金（年額10$000、半年5$500、一ヶ月1$500など）および発行所の住所、発行人（黒石清作）に関する情報。",
+      "keywords": ["購読料", "サンパウロ", "コンセリェイロ・フルタード街"],
+      "publisher": "伯剌西爾時報社",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "独立か死か",
+      "author": null,
+      "keywords": ["ブラジル独立記念日", "イピランガ", "歴史的風景"],
+      "description": "ブラジルの独立に関連する風景の複製写真。キャプションには「独立か死か（Independencia ou Morte）」の標語とともに、サンパウロのイピランガ近郊の景色である旨が記されている。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

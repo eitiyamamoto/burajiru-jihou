@@ -1,0 +1,71 @@
+```json
+{
+  "articles": [
+    {
+        "headline": "伯剌西爾時報",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["伯剌西爾", "ブラジル", "新聞"],
+        "dateline": "1917年9月7日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "大島所長",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["大島", "所長"],
+        "dateline": null,
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "サンパウロにて開催された日本人の集会",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["サンパウロ", "日本人", "集会"],
+        "dateline": null,
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "Report"
+    },
+    {
+        "headline": "日本移民の状況",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["日本移民", "ブラジル"],
+        "dateline": null,
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "Report"
+    }
+  ],
+  "advertisements": [
+    {
+        "name": null,
+        "description": "広告。商品名や詳細不明。",
+        "keywords": ["広告", "商品"],
+        "publisher": null,
+        "inLanguage": "日本語"
+    },
+    {
+        "name": null,
+        "description": "広告。商品名や詳細不明。",
+        "keywords": ["広告", "商品"],
+        "publisher": null,
+        "inLanguage": "日本語"
+    }
+  ],
+  "creativeWorks": [
+    {
+        "name": "写真",
+        "author": null,
+        "keywords": ["写真", "軍隊", "兵士"],
+        "description": "軍隊の行進写真",
+        "inLanguage": "日本語"
+    }
+  ]
+}
+```

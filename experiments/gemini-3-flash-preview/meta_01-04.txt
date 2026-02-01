@@ -1,0 +1,73 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "婦人は調和の鍵",
+      "altivernativeHeadline": null,
+      "author": "きよ子",
+      "keywords": [
+        "婦人欄",
+        "家庭",
+        "調和",
+        "道徳"
+      ],
+      "dateline": null,
+      "articleSection": "婦人欄",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "移轉廣告",
+      "description": "伯刺西爾移民組合（日本貿易合資會社）の東京事務所および伯刺西爾支店の移転に関する告知。",
+      "keywords": [
+        "移転",
+        "移民組合",
+        "サンパウロ",
+        "東京"
+      ],
+      "publisher": "伯刺西爾移民組合（日本貿易合資會社）",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "告示",
+      "description": "在留日本人土地所有者名簿作成にあたり、土地の所在地、面積、地価等の必要事項を届け出るよう求める帝国総領事館からの通知。",
+      "keywords": [
+        "土地所有",
+        "領事館",
+        "届出",
+        "サンパウロ"
+      ],
+      "publisher": "在サンパウロ帝国総領事館",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "大阪商船會社定期船・日本郵船會社移民船 航行案内",
+      "description": "タコマ丸および若狭丸の航行予定、および代理店であるANTUNES DOS SANTOS & COMP.の紹介広告。",
+      "keywords": [
+        "船便",
+        "大阪商船",
+        "日本郵船",
+        "タコマ丸",
+        "若狭丸",
+        "移民"
+      ],
+      "publisher": "ANTUNES DOS SANTOS & COMP.",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "第二席 一心斉 (二)",
+      "author": "浅倉成程",
+      "keywords": [
+        "連載小説",
+        "読み物"
+      ],
+      "description": "新聞に連載されている物語または小説の第2回。挿絵が含まれている。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

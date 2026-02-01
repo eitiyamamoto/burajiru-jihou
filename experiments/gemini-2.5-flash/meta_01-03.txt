@@ -1,0 +1,196 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "社告",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["新聞", "購読", "告知", "伯剌西爾時報", "方針"],
+      "dateline": "大正六年九月七日",
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "伯國最大記念日",
+      "altivernativeHeadline": "ブラジルの獨立宣言日",
+      "author": null,
+      "keywords": ["ブラジル独立記念日", "歴史", "記念日"],
+      "dateline": "大正六年九月七日",
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：桑原華山伯",
+      "altivernativeHeadline": "伯國最大の紀念日",
+      "author": null,
+      "keywords": ["ブラジル独立記念日", "桑原華山", "伯剌西爾", "植民"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：新大蔵大臣",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["大蔵大臣", "ジルラス", "政治", "欧州", "政府任命"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：二氏の伯",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["伯爵", "外交", "日本大使館", "ブラジル人", "ボーバン", "エミリオ・デ・カンポス"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：伯領經濟",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["経済", "輸出入", "統計", "醤油", "ブラジル", "生産品"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：伯領移住",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["移住", "統計", "ブラジル", "日本人移民", "宮崎県", "大分県", "長崎県", "熊本県", "佐賀県"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：總領事館",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["総領事館", "移転", "サントス", "リオデジャネイロ", "外交"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：リオエステ沿線の開発",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["開発", "鉄道", "リオエステ", "ブラジル", "インフラ"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：送金願",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["送金", "ブラジル", "金融", "送金方法"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "内外雜報：伯領諸銀行",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["銀行", "金融", "ブラジル", "預金", "三井銀行", "ナショナルバンク"],
+      "dateline": "大正六年九月七日",
+      "articleSection": "内外雜報",
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "M. IDEGUCHI 輸出入商會",
+      "description": "リオデジャネイロの輸出入商。写真関連商品（手札判、二枚掛等）を取り扱う。電話番号は4117 Norte。",
+      "keywords": ["輸出入", "写真", "リオデジャネイロ", "商業", "手札判"],
+      "publisher": "M. IDEGUCHI",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "寫真師 石井一步",
+      "description": "サンパウロの専門写真師。市内での婦女の出張撮影や出前撮影も可能。料金表の記載あり。",
+      "keywords": ["写真師", "撮影", "サンパウロ", "出張撮影", "料金表"],
+      "publisher": "石井一步",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "月見亭 會席御料理",
+      "description": "サンパウロにある旅館。和洋の会席御料理を提供し、料理の注文に応じ調進する。経営者は上地彌藏、村野嘉市。住所はコンデ・デ・サルゼダス街四九。",
+      "keywords": ["旅館", "和食", "洋食", "会席料理", "サンパウロ", "仕出し", "飲食店"],
+      "publisher": "月見亭",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "木藤商會 諸雜貨",
+      "description": "サンパウロの商店。マル「西」印の上級パウル産諸雑貨を取り扱う。住所はコンデ・デ・サルゼダス街四五。",
+      "keywords": ["雑貨", "商店", "サンパウロ", "パウル産品"],
+      "publisher": "木藤商會",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "FUJISAKI COMP. 藤崎商會",
+      "description": "サンパウロの藤崎商會。日本品を卸売・小売し、雑貨、清酒、醤油などを扱う。住所はRua de S. Bento, 68-A。",
+      "keywords": ["日本品", "小売", "卸売", "雑貨", "清酒", "醤油", "サンパウロ"],
+      "publisher": "藤崎商會",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "竹印醤油",
+      "description": "竹印醤油合名會社が製造する醤油。一度試用を推奨しており、一年一軒レーイス（価格）で提供。醸造元はモオカ526。",
+      "keywords": ["醤油", "醸造", "食品", "調味料", "竹印"],
+      "publisher": "竹印醤油合名會社",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "澤商店 日本金両替",
+      "description": "日本金の両替を行う商店。本紙を通じての依頼も可能。",
+      "keywords": ["両替", "日本金", "金融", "商店"],
+      "publisher": "澤商店",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "小野田清藏 日本雜貨輸入商",
+      "description": "サンパウロの日本雑貨輸入商。コルチーナ、屏風製造、洋傘の柄、玩具、メリヤス原料などを扱う。住所はRua Senhor dos Passos, 160。",
+      "keywords": ["日本雑貨", "輸入", "コルチーナ", "屏風", "玩具", "メリヤス", "サンパウロ"],
+      "publisher": "小野田清藏",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "藤崎時計修理処",
+      "description": "サンパウロの時計修理専門店。親切丁寧、期日正確、価格低廉を謳う。美妹香ブランドを取り扱う。住所はコンデ・デ・サルゼダス街五〇。",
+      "keywords": ["時計修理", "修理", "サンパウロ", "美妹香"],
+      "publisher": "藤崎時計修理処",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "澤商店 (食品)",
+      "description": "サンパウロの大澤澤商店。豆腐原料、納豆、豆腐製品、醤油、味醂、味噌、精米、菓子類など食品全般を扱う。木藤商會への注文も可能。住所はコンデ・デ・サルゼダス街五二。",
+      "keywords": ["食品", "豆腐", "納豆", "醤油", "味噌", "菓子", "サンパウロ", "食料品"],
+      "publisher": "大澤澤商店",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "伯剌西爾時報社 購読・広告案内",
+      "description": "伯剌西爾時報の購読料および広告掲載料の案内。購読は半年2500レイス、一年5000レイス。広告は一行1000レイスより。",
+      "keywords": ["新聞", "購読料", "広告料", "伯剌西爾時報", "出版"],
+      "publisher": "伯剌西爾時報社",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": []
+}
+```

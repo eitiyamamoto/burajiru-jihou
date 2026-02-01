@@ -1,0 +1,97 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "読者と記者",
+      "altivernativeHeadline": "吾人の覚悟",
+      "author": "九州生",
+      "keywords": ["移民生活", "社会風教", "裸体禁止", "体面"],
+      "articleSection": "読者と記者",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "戦後の準備に就て",
+      "keywords": ["第一次世界大戦", "経済界", "輸出超過", "亜米利加", "独逸"],
+      "inLanguage": "ja",
+      "genre": "Analysis"
+    },
+    {
+      "headline": "衛生講話",
+      "author": "高岡専太郎",
+      "keywords": ["マラリア", "種痘", "潜伏期", "徴候", "治療法"],
+      "articleSection": "衛生講話",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "宮・家の兩師團長",
+      "keywords": ["陸軍", "師団長", "久邇宮", "大迫少将"],
+      "articleSection": "東京電報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "關西地方の暴風",
+      "dateline": "1917-08-05",
+      "keywords": ["暴風雨", "被害", "和歌山", "四国", "兵庫"],
+      "articleSection": "東京電報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "帝国議会議事堂新築案成る",
+      "dateline": "1917-08-06",
+      "keywords": ["帝国議会", "新築", "建築費"],
+      "articleSection": "東京電報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "音羽艦は遂に伊勢湾に沈没",
+      "dateline": "1917-08-07",
+      "keywords": ["音羽", "沈没", "伊勢湾", "大王崎"],
+      "articleSection": "東京電報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "我が将卒への英国勲章交付",
+      "keywords": ["英国勲章", "ジョージ陛下", "トランスルパニヤ号", "救助"],
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "日本の金貨鋳造も記録破り",
+      "keywords": ["金貨鋳造", "造幣局", "正貨", "貿易"],
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "米国特使危害陰謀",
+      "altivernativeHeadline": "ルート一行危く難を免る",
+      "keywords": ["米国特使", "ルート", "西比利亜", "無政府主義者", "暗殺陰謀"],
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "日本へ銅鉄輸出",
+      "keywords": ["貿易", "商船建造", "日米関係", "銅鉄"],
+      "articleSection": "紐育電報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "聯合国と支那",
+      "keywords": ["対支経済", "使節", "合衆国"],
+      "articleSection": "紐育電報",
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [],
+  "creativeWorks": []
+}
+```

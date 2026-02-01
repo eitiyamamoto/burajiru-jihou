@@ -1,0 +1,40 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "目的を達する方法は簡易",
+      "abstract": "江戸と京都を行き来する老若二人の飛脚の逸話を引用し、目的を達成するためには遠大な目標を持ちつつも、足元の実践に細心の注意を払い着実に歩むことが重要であると説く。ブラジル移民が事業を成功させるための心構えを論じた社説。",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "農界資料 木瓜の功能",
+      "author": "松雄",
+      "abstract": "ブラジルで「マモン」と呼ばれるパパイヤ（木瓜）の効能に関する解説記事。食用としての価値、消化素「パパイン」や「ペプシン」を含む薬用効果、果乳の採取方法、乾燥保存法、家畜飼料としての利用法などを詳述している。",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "獨立か死か",
+      "abstract": "1822年9月7日、ブラジルがポルトガルからの独立を宣言した際のイピランガの丘での光景を描いた図版。「独立か死か」の叫びに関連する歴史的場面。",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "雑録 植民と新聞（二）",
+      "articleSection": "新紙の本領",
+      "abstract": "新聞の社会的使命についての連載論説の第2回。新聞を「社会の木鐸」「無冠の帝王」と位置づけ、単なる報道機関としてだけでなく、世論を喚起し社会を指導する役割があることを論じる。在伯日本人社会の発展における新聞の重要性と団結の必要性を訴えている。",
+      "inLanguage": "ja",
+      "genre": "Analysis"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "NOTICIAS DO BRAZIL 発行情報",
+      "description": "新聞の発行所情報および購読料の案内。住所（Rua Conselheiro Furtado No. 39, S. Paulo）、所有者兼編集者（Seisaku Kuroishi / 黒石清作）の名前が記載されている。",
+      "publisher": "Seisaku Kuroishi",
+      "inLanguage": "pt"
+    }
+  ]
+}
+```

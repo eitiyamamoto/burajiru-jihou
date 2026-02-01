@@ -1,0 +1,96 @@
+```json
+{
+  "articles": [
+    {
+        "headline": "伯剌西爾時報",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["伯剌西爾", "ブラジル", "新聞"],
+        "dateline": "1917年11月九日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "社説",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["社説", "政治", "意見"],
+        "dateline": "1917年11月九日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "Opinion"
+    },
+    {
+        "headline": "内外通信",
+        "altivernativeHeadline": null,
+        "author": null,
+        "keywords": ["通信", "ニュース", "国際情勢"],
+        "dateline": "1917年11月九日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    }
+  ],
+  "advertisements": [
+    {
+        "name": "M. IDEGUCHI",
+        "description": "貿易商、輸出入、仲介",
+        "keywords": ["貿易", "輸出", "輸入", "仲介", "ブラジル"],
+        "publisher": "M. IDEGUCHI",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "FUJISAKI COMP.",
+        "description": "珈琲、茶、香辛料、乾物、砂糖、米、豆類",
+        "keywords": ["珈琲", "茶", "香辛料", "乾物", "砂糖", "米", "豆類", "ブラジル"],
+        "publisher": "FUJISAKI COMP.",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "大日本生命保険株式会社",
+        "description": "生命保険",
+        "keywords": ["生命保険", "保険"],
+        "publisher": "大日本生命保険株式会社",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "日本郵船株式会社",
+        "description": "定期航路",
+        "keywords": ["航路", "定期航路", "船"],
+        "publisher": "日本郵船株式会社",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "大阪屋",
+        "description": "乾物、醤油、味噌、海苔",
+        "keywords": ["乾物", "醤油", "味噌", "海苔"],
+        "publisher": "大阪屋",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "高橋商店",
+        "description": "雑貨",
+        "keywords": ["雑貨"],
+        "publisher": "高橋商店",
+        "inLanguage": "日本語"
+    },
+    {
+        "name": "山田商店",
+        "description": "雑貨",
+        "keywords": ["雑貨"],
+        "publisher": "山田商店",
+        "inLanguage": "日本語"
+    }
+  ],
+  "creativeWorks": [
+    {
+        "name": null,
+        "author": null,
+        "keywords": ["広告", "イラスト"],
+        "description": "広告のイラスト",
+        "inLanguage": "日本語"
+    }
+  ]
+}
+```

@@ -1,0 +1,47 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "目的を達する方法は簡易",
+      "altivernativeHeadline": null,
+      "author": null,
+      "abstract": "人生の目的を達成するためには、遠大な目標に圧倒されることなく、日々の着実な歩みが重要であると説く論説。江戸から京都へ走る飛脚の例を引き、彼らが全行程の長さを憂うことなく足元の一歩に集中するように、人生においても目前の義務を果たすことに専念すべきであると主張している。",
+      "dateline": "1917-09-07",
+      "articleSection": "論説",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "農業資料",
+      "altivernativeHeadline": "木瓜の功能",
+      "author": "松雄",
+      "abstract": "「木瓜」（パパイヤ／ママオ）の薬効と利用法に関する解説記事。果実に含まれる消化酵素「パパイン」が消化不良や胃腸病に効くことを説明し、未熟な果実から乳汁を採取して乾燥させ、白色の粉末（パパイン製剤）を作る具体的な手順を紹介している。",
+      "dateline": "1917-09-07",
+      "articleSection": "農業",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "独立か死か",
+      "altivernativeHeadline": null,
+      "author": null,
+      "abstract": "サンパウロ市イピランガの丘にあるブラジル独立記念塔の風景写真。キャプションでは、ここが1822年9月7日にドン・ペドロ1世がブラジルの独立を宣言した場所であることが記されている。",
+      "dateline": "1917-09-07",
+      "articleSection": "写真",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "雑録",
+      "altivernativeHeadline": "植民と新聞（一）：新紙の本領",
+      "author": null,
+      "abstract": "植民地における新聞の使命と役割について論じた連載記事の第一回。新聞は単なる営利企業ではなく、社会の良心であり、世論を指導し、真実を伝える「社会の木鐸」としての崇高な責任を持つべきであると主張している。",
+      "dateline": "1917-09-07",
+      "articleSection": "コラム",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    }
+  ],
+  "advertisements": []
+}
+```

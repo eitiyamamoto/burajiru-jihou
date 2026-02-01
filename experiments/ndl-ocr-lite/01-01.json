@@ -1,0 +1,6287 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2971,
+            415
+          ],
+          [
+            2971,
+            467
+          ],
+          [
+            3007,
+            415
+          ],
+          [
+            3007,
+            467
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "大",
+        "isTextline": "true",
+        "confidence": 0.424
+      },
+      {
+        "boundingBox": [
+          [
+            2824,
+            408
+          ],
+          [
+            2824,
+            457
+          ],
+          [
+            2863,
+            408
+          ],
+          [
+            2863,
+            457
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "年",
+        "isTextline": "true",
+        "confidence": 0.391
+      },
+      {
+        "boundingBox": [
+          [
+            2992,
+            2146
+          ],
+          [
+            2992,
+            2714
+          ],
+          [
+            3034,
+            2146
+          ],
+          [
+            3034,
+            2714
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "委縮せる果実は其儘放擲して置けば",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            2941,
+            2149
+          ],
+          [
+            2941,
+            2725
+          ],
+          [
+            2979,
+            2149
+          ],
+          [
+            2979,
+            2725
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "其成熱を締り食用として其味を損す",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            2892,
+            2148
+          ],
+          [
+            2892,
+            2742
+          ],
+          [
+            2930,
+            2148
+          ],
+          [
+            2930,
+            2742
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ることなしといふ。果乳の貯蔵法は底",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            2841,
+            2147
+          ],
+          [
+            2841,
+            2755
+          ],
+          [
+            2880,
+            2147
+          ],
+          [
+            2880,
+            2755
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "共口の場に容れ充分に栓口を密対し此",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2791,
+            2152
+          ],
+          [
+            2791,
+            2761
+          ],
+          [
+            2830,
+            2152
+          ],
+          [
+            2830,
+            2761
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "置けばよろし。若し液體として貯蔵す",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            2738,
+            2151
+          ],
+          [
+            2738,
+            2770
+          ],
+          [
+            2777,
+            2151
+          ],
+          [
+            2777,
+            2770
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "せんと思は。消毒せる無臭の四十度",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2994,
+            2819
+          ],
+          [
+            2994,
+            3264
+          ],
+          [
+            3034,
+            2819
+          ],
+          [
+            3034,
+            3264
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ト、サント」州には此果樹殊に",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            2944,
+            2829
+          ],
+          [
+            2944,
+            3266
+          ],
+          [
+            2981,
+            2829
+          ],
+          [
+            2981,
+            3266
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "あ多量にして殆んど根に近き",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            2892,
+            2843
+          ],
+          [
+            2892,
+            3268
+          ],
+          [
+            2930,
+            2843
+          ],
+          [
+            2930,
+            3268
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "結ぶ由にて同地方のものは",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            2840,
+            2853
+          ],
+          [
+            2840,
+            3270
+          ],
+          [
+            2879,
+            2853
+          ],
+          [
+            2879,
+            3270
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "る木瓜を利用して脈を利用して豚を飼養",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            2968,
+            3361
+          ],
+          [
+            2968,
+            3683
+          ],
+          [
+            3014,
+            3361
+          ],
+          [
+            3014,
+            3683
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "○雑録",
+        "isTextline": "true",
+        "confidence": 0.413
+      },
+      {
+        "boundingBox": [
+          [
+            2863,
+            3324
+          ],
+          [
+            2863,
+            3746
+          ],
+          [
+            2934,
+            3324
+          ],
+          [
+            2934,
+            3746
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "植民と新聞",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            2801,
+            3359
+          ],
+          [
+            2801,
+            3601
+          ],
+          [
+            2849,
+            3359
+          ],
+          [
+            2849,
+            3601
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "新紙の本領",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            2741,
+            3262
+          ],
+          [
+            2741,
+            3874
+          ],
+          [
+            2781,
+            3262
+          ],
+          [
+            2781,
+            3874
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "順序として新聞の紀元と其の沿革は伯",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2740,
+            2872
+          ],
+          [
+            2740,
+            3267
+          ],
+          [
+            2779,
+            2872
+          ],
+          [
+            2779,
+            3267
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "種類多し。其内長き茎の",
+        "isTextline": "true",
+        "confidence": 0.624
+      },
+      {
+        "boundingBox": [
+          [
+            2690,
+            3264
+          ],
+          [
+            2690,
+            3841
+          ],
+          [
+            2728,
+            3264
+          ],
+          [
+            2728,
+            3841
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "に就き言及すべきであるがりは何等",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2688,
+            2153
+          ],
+          [
+            2688,
+            2793
+          ],
+          [
+            2727,
+            2153
+          ],
+          [
+            2727,
+            2793
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "の酒精一割を加へ置くべし。尤も斯尖頭",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2688,
+            2749
+          ],
+          [
+            2688,
+            3274
+          ],
+          [
+            2728,
+            2749
+          ],
+          [
+            2728,
+            3274
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "頭にあを開く種類の雄木に咲く花",
+        "isTextline": "true",
+        "confidence": 0.396
+      },
+      {
+        "boundingBox": [
+          [
+            2687,
+            3820
+          ],
+          [
+            2687,
+            3926
+          ],
+          [
+            2721,
+            3820
+          ],
+          [
+            2721,
+            3926
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "實を其",
+        "isTextline": "true",
+        "confidence": 0.479
+      },
+      {
+        "boundingBox": [
+          [
+            2595,
+            628
+          ],
+          [
+            2595,
+            957
+          ],
+          [
+            2646,
+            628
+          ],
+          [
+            2646,
+            957
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "目的を達する",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            2531,
+            634
+          ],
+          [
+            2531,
+            962
+          ],
+          [
+            2584,
+            634
+          ],
+          [
+            2584,
+            962
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "の方法は簡易",
+        "isTextline": "true",
+        "confidence": 0.801
+      },
+      {
+        "boundingBox": [
+          [
+            2653,
+            1599
+          ],
+          [
+            2653,
+            2145
+          ],
+          [
+            2677,
+            1599
+          ],
+          [
+            2677,
+            2145
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・",
+        "isTextline": "true",
+        "confidence": 0.525
+      },
+      {
+        "boundingBox": [
+          [
+            2617,
+            1058
+          ],
+          [
+            2617,
+            1601
+          ],
+          [
+            2657,
+            1058
+          ],
+          [
+            2657,
+            1601
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "に江戸と京都の間を使ひする二人の",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            2622,
+            1604
+          ],
+          [
+            2622,
+            2144
+          ],
+          [
+            2658,
+            1604
+          ],
+          [
+            2658,
+            2144
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "又は終生の事業の前程なりとして、",
+        "isTextline": "true",
+        "confidence": 0.794
+      },
+      {
+        "boundingBox": [
+          [
+            2637,
+            2155
+          ],
+          [
+            2637,
+            2750
+          ],
+          [
+            2676,
+            2155
+          ],
+          [
+            2676,
+            2750
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "くするときは実質二割五分を減ずるは",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            2633,
+            2702
+          ],
+          [
+            2633,
+            3269
+          ],
+          [
+            2672,
+            2702
+          ],
+          [
+            2672,
+            3269
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "は咳嗽、咽喉病、気管支病等に特効",
+        "isTextline": "true",
+        "confidence": 0.533
+      },
+      {
+        "boundingBox": [
+          [
+            2583,
+            2703
+          ],
+          [
+            2583,
+            3267
+          ],
+          [
+            2622,
+            2703
+          ],
+          [
+            2622,
+            3267
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "あり。之を用ゆるには採取したる花",
+        "isTextline": "true",
+        "confidence": 0.584
+      },
+      {
+        "boundingBox": [
+          [
+            2586,
+            2159
+          ],
+          [
+            2586,
+            2731
+          ],
+          [
+            2625,
+            2159
+          ],
+          [
+            2625,
+            2731
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "ものなり。又右の如く酒精を加へ置あ",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            2572,
+            1604
+          ],
+          [
+            2572,
+            2164
+          ],
+          [
+            2610,
+            1604
+          ],
+          [
+            2610,
+            2164
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "一心不乱に全力を其の事業に傾倒せ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2566,
+            1052
+          ],
+          [
+            2566,
+            1606
+          ],
+          [
+            2606,
+            1052
+          ],
+          [
+            2606,
+            1606
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "『病の飛脚があつたが、其の内一人は五十",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2531,
+            2700
+          ],
+          [
+            2531,
+            3273
+          ],
+          [
+            2571,
+            2700
+          ],
+          [
+            2571,
+            3273
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "を清潔なる壺に容れ「コツプ」一杯程",
+        "isTextline": "true",
+        "confidence": 0.516
+      },
+      {
+        "boundingBox": [
+          [
+            2531,
+            2165
+          ],
+          [
+            2531,
+            2733
+          ],
+          [
+            2570,
+            2165
+          ],
+          [
+            2570,
+            2733
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "くときは白色の粉末沈渡す。此粉末",
+        "isTextline": "true",
+        "confidence": 0.632
+      },
+      {
+        "boundingBox": [
+          [
+            2520,
+            1596
+          ],
+          [
+            2520,
+            2175
+          ],
+          [
+            2559,
+            1596
+          ],
+          [
+            2559,
+            2175
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "達ば、効果の意外に速かにして且つ大",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            2516,
+            1046
+          ],
+          [
+            2516,
+            1615
+          ],
+          [
+            2555,
+            1046
+          ],
+          [
+            2555,
+            1615
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "以上の老年で、他の一人は三十に近",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            2640,
+            3276
+          ],
+          [
+            2640,
+            3816
+          ],
+          [
+            2677,
+            3276
+          ],
+          [
+            2677,
+            3816
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "吾人の今日に教ふる事少なく徒らに",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            2590,
+            3271
+          ],
+          [
+            2590,
+            3823
+          ],
+          [
+            2627,
+            3271
+          ],
+          [
+            2627,
+            3823
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "煩難に陥り易きを思ひ了は只だ当時",
+        "isTextline": "true",
+        "confidence": 0.786
+      },
+      {
+        "boundingBox": [
+          [
+            2534,
+            3260
+          ],
+          [
+            2534,
+            3819
+          ],
+          [
+            2571,
+            3260
+          ],
+          [
+            2571,
+            3819
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "に於ける新聞の使命は単に「報道」の",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            2637,
+            3819
+          ],
+          [
+            2637,
+            3964
+          ],
+          [
+            2668,
+            3819
+          ],
+          [
+            2668,
+            3964
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "する民故",
+        "isTextline": "true",
+        "confidence": 0.54
+      },
+      {
+        "boundingBox": [
+          [
+            2584,
+            3826
+          ],
+          [
+            2584,
+            3991
+          ],
+          [
+            2620,
+            3826
+          ],
+          [
+            2620,
+            3991
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "て存在の幸",
+        "isTextline": "true",
+        "confidence": 0.539
+      },
+      {
+        "boundingBox": [
+          [
+            2471,
+            1602
+          ],
+          [
+            2471,
+            1941
+          ],
+          [
+            2504,
+            1602
+          ],
+          [
+            2504,
+            1941
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "なること明かである。",
+        "isTextline": "true",
+        "confidence": 0.757
+      },
+      {
+        "boundingBox": [
+          [
+            2466,
+            1050
+          ],
+          [
+            2466,
+            1616
+          ],
+          [
+            2505,
+            1050
+          ],
+          [
+            2505,
+            1616
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "き元気盛んな靑年であつた。所が其",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            2464,
+            521
+          ],
+          [
+            2464,
+            1057
+          ],
+          [
+            2503,
+            521
+          ],
+          [
+            2503,
+            1057
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "人は各々其の面の異なるが如く、",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            2416,
+            500
+          ],
+          [
+            2416,
+            1064
+          ],
+          [
+            2453,
+            500
+          ],
+          [
+            2453,
+            1064
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "目的も亦自的も亦自的も亦自から異なることは今改め",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            2416,
+            1058
+          ],
+          [
+            2416,
+            1612
+          ],
+          [
+            2455,
+            1058
+          ],
+          [
+            2455,
+            1612
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "の老年の飛脚が何時も十二日で江戸",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            2365,
+            509
+          ],
+          [
+            2365,
+            1067
+          ],
+          [
+            2405,
+            509
+          ],
+          [
+            2405,
+            1067
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "と云ふまでもない、併し其の面の異",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            2366,
+            1058
+          ],
+          [
+            2366,
+            1613
+          ],
+          [
+            2404,
+            1058
+          ],
+          [
+            2404,
+            1613
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "から京都に達したが、靑年はどうし",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2375,
+            1740
+          ],
+          [
+            2375,
+            2025
+          ],
+          [
+            2429,
+            1740
+          ],
+          [
+            2429,
+            2025
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "農界資料",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            2484,
+            3255
+          ],
+          [
+            2484,
+            3819
+          ],
+          [
+            2522,
+            3255
+          ],
+          [
+            2522,
+            3819
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "意に止まりしを説けば足る。即ち最",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            2480,
+            3835
+          ],
+          [
+            2480,
+            4040
+          ],
+          [
+            2516,
+            3835
+          ],
+          [
+            2516,
+            4040
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "甚だ粗略な",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            2433,
+            3256
+          ],
+          [
+            2433,
+            3820
+          ],
+          [
+            2471,
+            3256
+          ],
+          [
+            2471,
+            3820
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "も迅速に且つ正確に社會の有ゆる出",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2429,
+            3818
+          ],
+          [
+            2429,
+            4069
+          ],
+          [
+            2466,
+            3818
+          ],
+          [
+            2466,
+            4069
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "諸君は吾人の唱",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            2381,
+            3257
+          ],
+          [
+            2381,
+            3821
+          ],
+          [
+            2420,
+            3257
+          ],
+          [
+            2420,
+            3821
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "来事を報道すると云ふ事が殆んどり",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2377,
+            3813
+          ],
+          [
+            2377,
+            4102
+          ],
+          [
+            2413,
+            3813
+          ],
+          [
+            2413,
+            4102
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "新紙の本領とを覚",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2316,
+            1059
+          ],
+          [
+            2316,
+            1615
+          ],
+          [
+            2353,
+            1059
+          ],
+          [
+            2353,
+            1615
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "ても十三日を費さなければ京都に着",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2314,
+            520
+          ],
+          [
+            2314,
+            1062
+          ],
+          [
+            2353,
+            520
+          ],
+          [
+            2353,
+            1062
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "なると云ふも、實は身體の一小部分",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            2264,
+            501
+          ],
+          [
+            2264,
+            1054
+          ],
+          [
+            2303,
+            501
+          ],
+          [
+            2303,
+            1054
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "で、其の構造、骨組、風采、思想、",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            2264,
+            1058
+          ],
+          [
+            2264,
+            1617
+          ],
+          [
+            2304,
+            1058
+          ],
+          [
+            2304,
+            1617
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "し得なかつた。而して帰り途も亦其",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            2278,
+            1695
+          ],
+          [
+            2278,
+            1933
+          ],
+          [
+            2328,
+            1695
+          ],
+          [
+            2328,
+            1933
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "木瓜の功能",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2218,
+            1060
+          ],
+          [
+            2218,
+            1290
+          ],
+          [
+            2251,
+            1060
+          ],
+          [
+            2251,
+            1290
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "通りであつた。",
+        "isTextline": "true",
+        "confidence": 0.6
+      },
+      {
+        "boundingBox": [
+          [
+            2213,
+            493
+          ],
+          [
+            2213,
+            1107
+          ],
+          [
+            2251,
+            493
+          ],
+          [
+            2251,
+            1107
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "挙動、晴好、感情に至るまで恰かも通り",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            2230,
+            1940
+          ],
+          [
+            2230,
+            2134
+          ],
+          [
+            2266,
+            1940
+          ],
+          [
+            2266,
+            2134
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "松雄",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            2157,
+            496
+          ],
+          [
+            2157,
+            1061
+          ],
+          [
+            2196,
+            496
+          ],
+          [
+            2196,
+            1061
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "割印を押した如く同一民族の間には",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            2159,
+            1066
+          ],
+          [
+            2159,
+            1608
+          ],
+          [
+            2197,
+            1066
+          ],
+          [
+            2197,
+            1608
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "爰に於て靑年飛脚は大に憤概して",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2172,
+            1627
+          ],
+          [
+            2172,
+            2167
+          ],
+          [
+            2213,
+            1627
+          ],
+          [
+            2213,
+            2167
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "「カランス」木瓜は「カリカ」又は「パヽヤ」と稱",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            2122,
+            1613
+          ],
+          [
+            2122,
+            2157
+          ],
+          [
+            2160,
+            1613
+          ],
+          [
+            2160,
+            2157
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "し伯国にては俗に「マモン」といふ。",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2110,
+            1059
+          ],
+          [
+            2110,
+            1613
+          ],
+          [
+            2147,
+            1059
+          ],
+          [
+            2147,
+            1613
+          ]
+        ],
+        "id": 67,
+        "isVertical": "true",
+        "text": "あるとあらゆる工風を凝して競争を",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            2108,
+            494
+          ],
+          [
+            2108,
+            1066
+          ],
+          [
+            2145,
+            494
+          ],
+          [
+            2145,
+            1066
+          ]
+        ],
+        "id": 68,
+        "isVertical": "true",
+        "text": "其通点があるが如く、目的の上に於",
+        "isTextline": "true",
+        "confidence": 0.782
+      },
+      {
+        "boundingBox": [
+          [
+            2071,
+            1604
+          ],
+          [
+            2071,
+            2162
+          ],
+          [
+            2109,
+            1604
+          ],
+          [
+            2109,
+            2162
+          ]
+        ],
+        "id": 69,
+        "isVertical": "true",
+        "text": "此果実は食用及び薬用として特種の",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            2058,
+            1056
+          ],
+          [
+            2058,
+            1610
+          ],
+          [
+            2096,
+            1056
+          ],
+          [
+            2096,
+            1610
+          ]
+        ],
+        "id": 70,
+        "isVertical": "true",
+        "text": "試みたが、結果無効であつた。そこ",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            2055,
+            493
+          ],
+          [
+            2055,
+            1076
+          ],
+          [
+            2095,
+            493
+          ],
+          [
+            2095,
+            1076
+          ]
+        ],
+        "id": 71,
+        "isVertical": "true",
+        "text": "ても亦地理、気候、経済、境遇等の",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            2020,
+            1601
+          ],
+          [
+            2020,
+            2160
+          ],
+          [
+            2059,
+            1601
+          ],
+          [
+            2059,
+            2160
+          ]
+        ],
+        "id": 72,
+        "isVertical": "true",
+        "text": "ありて功能あり。成熟せる木瓜は其比は其味一",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            2008,
+            1056
+          ],
+          [
+            2008,
+            1613
+          ],
+          [
+            2046,
+            1056
+          ],
+          [
+            2046,
+            1613
+          ]
+        ],
+        "id": 73,
+        "isVertical": "true",
+        "text": "で靑年飛脚が百計尽きて、遂に叩頭",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            2005,
+            494
+          ],
+          [
+            2005,
+            1075
+          ],
+          [
+            2043,
+            494
+          ],
+          [
+            2043,
+            1075
+          ]
+        ],
+        "id": 74,
+        "isVertical": "true",
+        "text": "上より多くの共通断が発見さるゝの",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            1959,
+            504
+          ],
+          [
+            1959,
+            637
+          ],
+          [
+            1993,
+            504
+          ],
+          [
+            1993,
+            637
+          ]
+        ],
+        "id": 75,
+        "isVertical": "true",
+        "text": "であるや",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            1969,
+            1604
+          ],
+          [
+            1969,
+            2163
+          ],
+          [
+            2010,
+            1604
+          ],
+          [
+            2010,
+            2163
+          ]
+        ],
+        "id": 76,
+        "isVertical": "true",
+        "text": "ロン」爪に似て美味なり。其果肉は",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1957,
+            1056
+          ],
+          [
+            1957,
+            1611
+          ],
+          [
+            1995,
+            1056
+          ],
+          [
+            1995,
+            1611
+          ]
+        ],
+        "id": 77,
+        "isVertical": "true",
+        "text": "老飛脚を訪ふて路歩きの秘訣を尋ね",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            1916,
+            1604
+          ],
+          [
+            1916,
+            2166
+          ],
+          [
+            1954,
+            1604
+          ],
+          [
+            1954,
+            2166
+          ]
+        ],
+        "id": 78,
+        "isVertical": "true",
+        "text": "黄色にして甘味を帶び強烈なる消化",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            1906,
+            1049
+          ],
+          [
+            1906,
+            1621
+          ],
+          [
+            1945,
+            1049
+          ],
+          [
+            1945,
+            1621
+          ]
+        ],
+        "id": 79,
+        "isVertical": "true",
+        "text": "した。其の時老飛脚は左もおちついた。",
+        "isTextline": "true",
+        "confidence": 0.597
+      },
+      {
+        "boundingBox": [
+          [
+            1904,
+            520
+          ],
+          [
+            1904,
+            1071
+          ],
+          [
+            1942,
+            520
+          ],
+          [
+            1942,
+            1071
+          ]
+        ],
+        "id": 80,
+        "isVertical": "true",
+        "text": "殊に私共の如く海外発展の理想を",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            1864,
+            1606
+          ],
+          [
+            1864,
+            2160
+          ],
+          [
+            1903,
+            1606
+          ],
+          [
+            1903,
+            2160
+          ]
+        ],
+        "id": 81,
+        "isVertical": "true",
+        "text": "力を有す。木瓜の有する消化素は、",
+        "isTextline": "true",
+        "confidence": 0.894
+      },
+      {
+        "boundingBox": [
+          [
+            1855,
+            1055
+          ],
+          [
+            1855,
+            1612
+          ],
+          [
+            1894,
+            1055
+          ],
+          [
+            1894,
+            1612
+          ]
+        ],
+        "id": 82,
+        "isVertical": "true",
+        "text": "態度で徐かに口を開いて曰く、夫れ",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            1854,
+            505
+          ],
+          [
+            1854,
+            1068
+          ],
+          [
+            1892,
+            505
+          ],
+          [
+            1892,
+            1068
+          ]
+        ],
+        "id": 83,
+        "isVertical": "true",
+        "text": "有し、万里の外に渡来した者は、此",
+        "isTextline": "true",
+        "confidence": 0.656
+      },
+      {
+        "boundingBox": [
+          [
+            1814,
+            1605
+          ],
+          [
+            1814,
+            2172
+          ],
+          [
+            1854,
+            1605
+          ],
+          [
+            1854,
+            2172
+          ]
+        ],
+        "id": 84,
+        "isVertical": "true",
+        "text": "「パヽヨチン」と稱し純粋の植物性",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            1806,
+            1062
+          ],
+          [
+            1806,
+            1610
+          ],
+          [
+            1844,
+            1062
+          ],
+          [
+            1844,
+            1610
+          ]
+        ],
+        "id": 85,
+        "isVertical": "true",
+        "text": "は何んでもない事だ。お互い行く目",
+        "isTextline": "true",
+        "confidence": 0.708
+      },
+      {
+        "boundingBox": [
+          [
+            1803,
+            502
+          ],
+          [
+            1803,
+            1069
+          ],
+          [
+            1840,
+            502
+          ],
+          [
+            1840,
+            1069
+          ]
+        ],
+        "id": 86,
+        "isVertical": "true",
+        "text": "の伯刺西爾の唯一の事業とも云ふべ",
+        "isTextline": "true",
+        "confidence": 0.635
+      },
+      {
+        "boundingBox": [
+          [
+            1763,
+            1609
+          ],
+          [
+            1763,
+            2169
+          ],
+          [
+            1802,
+            1609
+          ],
+          [
+            1802,
+            2169
+          ]
+        ],
+        "id": 87,
+        "isVertical": "true",
+        "text": "「ペブシン」である。未熟の木瓜は此",
+        "isTextline": "true",
+        "confidence": 0.906
+      },
+      {
+        "boundingBox": [
+          [
+            1751,
+            524
+          ],
+          [
+            1751,
+            1614
+          ],
+          [
+            1793,
+            524
+          ],
+          [
+            1793,
+            1614
+          ]
+        ],
+        "id": 88,
+        "isVertical": "true",
+        "text": "こ、移植民の業に就く上に於て、其的地は既に定まつて居るから、其の",
+        "isTextline": "true",
+        "confidence": 0.564
+      },
+      {
+        "boundingBox": [
+          [
+            1699,
+            1056
+          ],
+          [
+            1699,
+            1622
+          ],
+          [
+            1738,
+            1056
+          ],
+          [
+            1738,
+            1622
+          ]
+        ],
+        "id": 89,
+        "isVertical": "true",
+        "text": "点は何も？と気をもむ必必要は毫も",
+        "isTextline": "true",
+        "confidence": 0.656
+      },
+      {
+        "boundingBox": [
+          [
+            1697,
+            491
+          ],
+          [
+            1697,
+            1074
+          ],
+          [
+            1736,
+            491
+          ],
+          [
+            1736,
+            1074
+          ]
+        ],
+        "id": 90,
+        "isVertical": "true",
+        "text": "の目的を同一にするは当然のことで",
+        "isTextline": "true",
+        "confidence": 0.467
+      },
+      {
+        "boundingBox": [
+          [
+            1713,
+            1609
+          ],
+          [
+            1713,
+            1947
+          ],
+          [
+            1750,
+            1609
+          ],
+          [
+            1750,
+            1947
+          ]
+        ],
+        "id": 91,
+        "isVertical": "true",
+        "text": "消化素を多量に含む。",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            1645,
+            496
+          ],
+          [
+            1645,
+            1621
+          ],
+          [
+            1687,
+            496
+          ],
+          [
+            1687,
+            1621
+          ]
+        ],
+        "id": 92,
+        "isVertical": "true",
+        "text": "あつて、而も此の如く其通せる目的ない、只だ注意すべきは足許である",
+        "isTextline": "true",
+        "confidence": 0.611
+      },
+      {
+        "boundingBox": [
+          [
+            1659,
+            1620
+          ],
+          [
+            1659,
+            2162
+          ],
+          [
+            1697,
+            1620
+          ],
+          [
+            1697,
+            2162
+          ]
+        ],
+        "id": 93,
+        "isVertical": "true",
+        "text": "在「リオ」市の「ドクトル、アラウジ",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1607,
+            1613
+          ],
+          [
+            1607,
+            2164
+          ],
+          [
+            1646,
+            1613
+          ],
+          [
+            1646,
+            2164
+          ]
+        ],
+        "id": 94,
+        "isVertical": "true",
+        "text": "ヨ」氏の説に依れば未熟なる緑色の",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            1595,
+            521
+          ],
+          [
+            1595,
+            1615
+          ],
+          [
+            1637,
+            521
+          ],
+          [
+            1637,
+            1615
+          ]
+        ],
+        "id": 95,
+        "isVertical": "true",
+        "text": "の殆と全部は、土地に関係せる事業即ち眼と、脳と、足と、足とを常に路の表",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            1556,
+            1608
+          ],
+          [
+            1556,
+            2166
+          ],
+          [
+            1595,
+            1608
+          ],
+          [
+            1595,
+            2166
+          ]
+        ],
+        "id": 96,
+        "isVertical": "true",
+        "text": "木瓜は消化剤として巨額の需用ある",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            1547,
+            1058
+          ],
+          [
+            1547,
+            1610
+          ],
+          [
+            1587,
+            1058
+          ],
+          [
+            1587,
+            1610
+          ]
+        ],
+        "id": 97,
+        "isVertical": "true",
+        "text": "てに注いで、所謂一心不乱に自己の",
+        "isTextline": "true",
+        "confidence": 0.609
+      },
+      {
+        "boundingBox": [
+          [
+            1545,
+            501
+          ],
+          [
+            1545,
+            1066
+          ],
+          [
+            1583,
+            501
+          ],
+          [
+            1583,
+            1066
+          ]
+        ],
+        "id": 98,
+        "isVertical": "true",
+        "text": "で、人力を以て天然の富源を開拓す",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            1493,
+            512
+          ],
+          [
+            1493,
+            1601
+          ],
+          [
+            1536,
+            512
+          ],
+          [
+            1536,
+            1601
+          ]
+        ],
+        "id": 99,
+        "isVertical": "true",
+        "text": "ると云ふ、實に男々しき揺快な仕事職務に尽せば、必ずしも目的地に早",
+        "isTextline": "true",
+        "confidence": 0.565
+      },
+      {
+        "boundingBox": [
+          [
+            1504,
+            1607
+          ],
+          [
+            1504,
+            2169
+          ],
+          [
+            1544,
+            1607
+          ],
+          [
+            1544,
+            2169
+          ]
+        ],
+        "id": 100,
+        "isVertical": "true",
+        "text": "「パ・イン」約五割を含み、土人は黙",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            1446,
+            1056
+          ],
+          [
+            1446,
+            1599
+          ],
+          [
+            1484,
+            1056
+          ],
+          [
+            1484,
+            1599
+          ]
+        ],
+        "id": 101,
+        "isVertical": "true",
+        "text": "達することが困難ではない、と。此",
+        "isTextline": "true",
+        "confidence": 0.511
+      },
+      {
+        "boundingBox": [
+          [
+            1444,
+            503
+          ],
+          [
+            1444,
+            1077
+          ],
+          [
+            1482,
+            503
+          ],
+          [
+            1482,
+            1077
+          ]
+        ],
+        "id": 102,
+        "isVertical": "true",
+        "text": "であると共に、また報酬も動労に伴浅",
+        "isTextline": "true",
+        "confidence": 0.448
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            1608
+          ],
+          [
+            1451,
+            2164
+          ],
+          [
+            1489,
+            1608
+          ],
+          [
+            1489,
+            2164
+          ]
+        ],
+        "id": 103,
+        "isVertical": "true",
+        "text": "肉をやはらかにする為め肉を此の果",
+        "isTextline": "true",
+        "confidence": 0.895
+      },
+      {
+        "boundingBox": [
+          [
+            1399,
+            1607
+          ],
+          [
+            1399,
+            2167
+          ],
+          [
+            1439,
+            1607
+          ],
+          [
+            1439,
+            2167
+          ]
+        ],
+        "id": 104,
+        "isVertical": "true",
+        "text": "樹の葉にて包み或は果汁を加へて煮",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1394,
+            497
+          ],
+          [
+            1394,
+            1067
+          ],
+          [
+            1431,
+            497
+          ],
+          [
+            1431,
+            1067
+          ]
+        ],
+        "id": 105,
+        "isVertical": "true",
+        "text": "ふて確実な有利有益な仕事である。",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            1394,
+            1056
+          ],
+          [
+            1394,
+            1615
+          ],
+          [
+            1432,
+            1056
+          ],
+          [
+            1432,
+            1615
+          ]
+        ],
+        "id": 106,
+        "isVertical": "true",
+        "text": "の言を聞いた靑年飛脚は成程と首肯",
+        "isTextline": "true",
+        "confidence": 0.673
+      },
+      {
+        "boundingBox": [
+          [
+            1986,
+            2239
+          ],
+          [
+            1986,
+            2289
+          ],
+          [
+            2022,
+            2239
+          ],
+          [
+            2022,
+            2289
+          ]
+        ],
+        "id": 107,
+        "isVertical": "true",
+        "text": "〇〇",
+        "isTextline": "true",
+        "confidence": 0.427
+      },
+      {
+        "boundingBox": [
+          [
+            1849,
+            2238
+          ],
+          [
+            1849,
+            2285
+          ],
+          [
+            1889,
+            2238
+          ],
+          [
+            1889,
+            2285
+          ]
+        ],
+        "id": 108,
+        "isVertical": "true",
+        "text": "立",
+        "isTextline": "true",
+        "confidence": 0.424
+      },
+      {
+        "boundingBox": [
+          [
+            1578,
+            2239
+          ],
+          [
+            1578,
+            2287
+          ],
+          [
+            1615,
+            2239
+          ],
+          [
+            1615,
+            2287
+          ]
+        ],
+        "id": 109,
+        "isVertical": "true",
+        "text": "死",
+        "isTextline": "true",
+        "confidence": 0.406
+      },
+      {
+        "boundingBox": [
+          [
+            2330,
+            3261
+          ],
+          [
+            2330,
+            3537
+          ],
+          [
+            2368,
+            3261
+          ],
+          [
+            2368,
+            3537
+          ]
+        ],
+        "id": 110,
+        "isVertical": "true",
+        "text": "の全部であつた。",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2330,
+            3811
+          ],
+          [
+            2330,
+            4124
+          ],
+          [
+            2364,
+            3811
+          ],
+          [
+            2364,
+            4124
+          ]
+        ],
+        "id": 111,
+        "isVertical": "true",
+        "text": "事と信ず。されば一",
+        "isTextline": "true",
+        "confidence": 0.813
+      },
+      {
+        "boundingBox": [
+          [
+            2280,
+            3280
+          ],
+          [
+            2280,
+            3820
+          ],
+          [
+            2320,
+            3280
+          ],
+          [
+            2320,
+            3820
+          ]
+        ],
+        "id": 112,
+        "isVertical": "true",
+        "text": "然るに世は時代と共に進み。社会",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2272,
+            3811
+          ],
+          [
+            2272,
+            4178
+          ],
+          [
+            2309,
+            3811
+          ],
+          [
+            2309,
+            4178
+          ]
+        ],
+        "id": 113,
+        "isVertical": "true",
+        "text": "端を綴つて局を結ばん",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            2228,
+            3257
+          ],
+          [
+            2228,
+            3818
+          ],
+          [
+            2268,
+            3257
+          ],
+          [
+            2268,
+            3818
+          ]
+        ],
+        "id": 114,
+        "isVertical": "true",
+        "text": "はそれに連れて復雑を生み。更に了",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            2221,
+            3836
+          ],
+          [
+            2221,
+            4210
+          ],
+          [
+            2258,
+            3836
+          ],
+          [
+            2258,
+            4210
+          ]
+        ],
+        "id": 115,
+        "isVertical": "true",
+        "text": "、如何植民初期時代の常",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2178,
+            3256
+          ],
+          [
+            2178,
+            3821
+          ],
+          [
+            2216,
+            3256
+          ],
+          [
+            2216,
+            3821
+          ]
+        ],
+        "id": 116,
+        "isVertical": "true",
+        "text": "の發達を期せんには各人自らが社会",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            2170,
+            3809
+          ],
+          [
+            2170,
+            4304
+          ],
+          [
+            2209,
+            3809
+          ],
+          [
+            2209,
+            4304
+          ]
+        ],
+        "id": 117,
+        "isVertical": "true",
+        "text": "今日迄の在伯同胞社界は誠に記",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            2128,
+            3255
+          ],
+          [
+            2128,
+            3822
+          ],
+          [
+            2166,
+            3255
+          ],
+          [
+            2166,
+            3822
+          ]
+        ],
+        "id": 118,
+        "isVertical": "true",
+        "text": "その者を研究すべく强ひられた。了",
+        "isTextline": "true",
+        "confidence": 0.91
+      },
+      {
+        "boundingBox": [
+          [
+            2120,
+            3810
+          ],
+          [
+            2120,
+            4391
+          ],
+          [
+            2158,
+            3810
+          ],
+          [
+            2158,
+            4391
+          ]
+        ],
+        "id": 119,
+        "isVertical": "true",
+        "text": "るものであつた。否寧ろ惨憺たる痛",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            2074,
+            3255
+          ],
+          [
+            2074,
+            3820
+          ],
+          [
+            2111,
+            3255
+          ],
+          [
+            2111,
+            3820
+          ]
+        ],
+        "id": 120,
+        "isVertical": "true",
+        "text": "こで社会の有ゆる事件を誰れよりも",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2069,
+            3813
+          ],
+          [
+            2069,
+            4383
+          ],
+          [
+            2107,
+            3813
+          ],
+          [
+            2107,
+            4383
+          ]
+        ],
+        "id": 121,
+        "isVertical": "true",
+        "text": "痕の歴史であつた。正しき者も生活",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            2022,
+            3255
+          ],
+          [
+            2022,
+            3816
+          ],
+          [
+            2061,
+            3255
+          ],
+          [
+            2061,
+            3816
+          ]
+        ],
+        "id": 122,
+        "isVertical": "true",
+        "text": "先きに知り而して是れを世に報道す",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            2018,
+            3814
+          ],
+          [
+            2018,
+            4382
+          ],
+          [
+            2056,
+            3814
+          ],
+          [
+            2056,
+            4382
+          ]
+        ],
+        "id": 123,
+        "isVertical": "true",
+        "text": "の為めには偽！を窺ひられ。恩を致",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1971,
+            3258
+          ],
+          [
+            1971,
+            3818
+          ],
+          [
+            2009,
+            3258
+          ],
+          [
+            2009,
+            3818
+          ]
+        ],
+        "id": 124,
+        "isVertical": "true",
+        "text": "べき権利を持つて居ると云ふ二つの",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1968,
+            3816
+          ],
+          [
+            1968,
+            4380
+          ],
+          [
+            2005,
+            3816
+          ],
+          [
+            2005,
+            4380
+          ]
+        ],
+        "id": 125,
+        "isVertical": "true",
+        "text": "せる者も仇を以て報ひらる。さては",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            1921,
+            3255
+          ],
+          [
+            1921,
+            3810
+          ],
+          [
+            1960,
+            3255
+          ],
+          [
+            1960,
+            3810
+          ]
+        ],
+        "id": 126,
+        "isVertical": "true",
+        "text": "事柄が一つの権威として認められ。",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1916,
+            3810
+          ],
+          [
+            1916,
+            4372
+          ],
+          [
+            1954,
+            3810
+          ],
+          [
+            1954,
+            4372
+          ]
+        ],
+        "id": 127,
+        "isVertical": "true",
+        "text": "顕づける者も傷を顧みるの遑なく。",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            1871,
+            3256
+          ],
+          [
+            1871,
+            3813
+          ],
+          [
+            1908,
+            3256
+          ],
+          [
+            1908,
+            3813
+          ]
+        ],
+        "id": 128,
+        "isVertical": "true",
+        "text": "その認められた所に一大勢力が現は",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1867,
+            3811
+          ],
+          [
+            1867,
+            4384
+          ],
+          [
+            1904,
+            3811
+          ],
+          [
+            1904,
+            4384
+          ]
+        ],
+        "id": 129,
+        "isVertical": "true",
+        "text": "泣くも笑ふも狂へるに等しく。必條",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1815,
+            3256
+          ],
+          [
+            1815,
+            3815
+          ],
+          [
+            1855,
+            3256
+          ],
+          [
+            1855,
+            3815
+          ]
+        ],
+        "id": 130,
+        "isVertical": "true",
+        "text": "れた。この勢力の及び所宛然大河の",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1814,
+            3808
+          ],
+          [
+            1814,
+            4384
+          ],
+          [
+            1853,
+            3808
+          ],
+          [
+            1853,
+            4384
+          ]
+        ],
+        "id": 131,
+        "isVertical": "true",
+        "text": "の死を目前にして何ほ生きんとする",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1766,
+            3256
+          ],
+          [
+            1766,
+            3816
+          ],
+          [
+            1804,
+            3256
+          ],
+          [
+            1804,
+            3816
+          ]
+        ],
+        "id": 132,
+        "isVertical": "true",
+        "text": "泡濫せるに近く。幸ひにして善に加",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            1764,
+            3814
+          ],
+          [
+            1764,
+            4383
+          ],
+          [
+            1801,
+            3814
+          ],
+          [
+            1801,
+            4383
+          ]
+        ],
+        "id": 133,
+        "isVertical": "true",
+        "text": "視の心、その苦関と悲惨とは吾人の",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1715,
+            3258
+          ],
+          [
+            1715,
+            3818
+          ],
+          [
+            1753,
+            3258
+          ],
+          [
+            1753,
+            3818
+          ]
+        ],
+        "id": 134,
+        "isVertical": "true",
+        "text": "擔せば正義の為めの剣たるべきも不",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            1714,
+            3809
+          ],
+          [
+            1714,
+            4258
+          ],
+          [
+            1750,
+            3809
+          ],
+          [
+            1750,
+            4258
+          ]
+        ],
+        "id": 135,
+        "isVertical": "true",
+        "text": "嘗て経験せざる所であつた。",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            1664,
+            3257
+          ],
+          [
+            1664,
+            3814
+          ],
+          [
+            1702,
+            3257
+          ],
+          [
+            1702,
+            3814
+          ]
+        ],
+        "id": 136,
+        "isVertical": "true",
+        "text": "幸にして悪用を見ば忽ちにして毒牙",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            1661,
+            3821
+          ],
+          [
+            1661,
+            4368
+          ],
+          [
+            1700,
+            3821
+          ],
+          [
+            1700,
+            4368
+          ]
+        ],
+        "id": 137,
+        "isVertical": "true",
+        "text": "されど怨み多き秋の夜は明けた。",
+        "isTextline": "true",
+        "confidence": 0.773
+      },
+      {
+        "boundingBox": [
+          [
+            1611,
+            3812
+          ],
+          [
+            1611,
+            4384
+          ],
+          [
+            1649,
+            3812
+          ],
+          [
+            1649,
+            4384
+          ]
+        ],
+        "id": 138,
+        "isVertical": "true",
+        "text": "潮は浜辺を打ちて吾等に棹とる事を",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            1609,
+            3261
+          ],
+          [
+            1609,
+            3813
+          ],
+          [
+            1648,
+            3261
+          ],
+          [
+            1648,
+            3813
+          ]
+        ],
+        "id": 139,
+        "isVertical": "true",
+        "text": "と化し世に禍ひする事蓋し暴君の上",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            1561,
+            3810
+          ],
+          [
+            1561,
+            4387
+          ],
+          [
+            1600,
+            3810
+          ],
+          [
+            1600,
+            4387
+          ]
+        ],
+        "id": 140,
+        "isVertical": "true",
+        "text": "勧め。南風やはらかく吹いて傷の痛",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            1558,
+            3261
+          ],
+          [
+            1558,
+            3817
+          ],
+          [
+            1597,
+            3261
+          ],
+          [
+            1597,
+            3817
+          ]
+        ],
+        "id": 141,
+        "isVertical": "true",
+        "text": "にあり。人新紙を目して「無冠の帝",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            1510,
+            3806
+          ],
+          [
+            1510,
+            4385
+          ],
+          [
+            1549,
+            3806
+          ],
+          [
+            1549,
+            4385
+          ]
+        ],
+        "id": 142,
+        "isVertical": "true",
+        "text": "みを恋さんとす。吾等はこの絶好の",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            1506,
+            3262
+          ],
+          [
+            1506,
+            3820
+          ],
+          [
+            1547,
+            3262
+          ],
+          [
+            1547,
+            3820
+          ]
+        ],
+        "id": 143,
+        "isVertical": "true",
+        "text": "主」と稱し「社会の木録」と呼ぶ。又",
+        "isTextline": "true",
+        "confidence": 0.647
+      },
+      {
+        "boundingBox": [
+          [
+            1459,
+            3814
+          ],
+          [
+            1459,
+            4377
+          ],
+          [
+            1498,
+            3814
+          ],
+          [
+            1498,
+            4377
+          ]
+        ],
+        "id": 144,
+        "isVertical": "true",
+        "text": "機に際して朝野の争ひを後に譲り一",
+        "isTextline": "true",
+        "confidence": 0.73
+      },
+      {
+        "boundingBox": [
+          [
+            1458,
+            3261
+          ],
+          [
+            1458,
+            3824
+          ],
+          [
+            1495,
+            3261
+          ],
+          [
+            1495,
+            3824
+          ]
+        ],
+        "id": 145,
+        "isVertical": "true",
+        "text": "故なきにあらず。かくの如くその影",
+        "isTextline": "true",
+        "confidence": 0.681
+      },
+      {
+        "boundingBox": [
+          [
+            1408,
+            3816
+          ],
+          [
+            1408,
+            4382
+          ],
+          [
+            1447,
+            3816
+          ],
+          [
+            1447,
+            4382
+          ]
+        ],
+        "id": 146,
+        "isVertical": "true",
+        "text": "致協力以て健實なる基礎を築かねば",
+        "isTextline": "true",
+        "confidence": 0.764
+      },
+      {
+        "boundingBox": [
+          [
+            1406,
+            3262
+          ],
+          [
+            1406,
+            3820
+          ],
+          [
+            1445,
+            3262
+          ],
+          [
+            1445,
+            3820
+          ]
+        ],
+        "id": 147,
+        "isVertical": "true",
+        "text": "響する所甚だ広く極めて深きを以て",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            1350,
+            1604
+          ],
+          [
+            1350,
+            2164
+          ],
+          [
+            1388,
+            1604
+          ],
+          [
+            1388,
+            2164
+          ]
+        ],
+        "id": 148,
+        "isVertical": "true",
+        "text": "るといふ。目下「バ・イン」の市価は",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1345,
+            1056
+          ],
+          [
+            1345,
+            1613
+          ],
+          [
+            1383,
+            1056
+          ],
+          [
+            1383,
+            1613
+          ]
+        ],
+        "id": 149,
+        "isVertical": "true",
+        "text": "き次同から其の言を服膺して遣て見",
+        "isTextline": "true",
+        "confidence": 0.677
+      },
+      {
+        "boundingBox": [
+          [
+            1344,
+            512
+          ],
+          [
+            1344,
+            1072
+          ],
+          [
+            1381,
+            512
+          ],
+          [
+            1381,
+            1072
+          ]
+        ],
+        "id": 150,
+        "isVertical": "true",
+        "text": "俳画俳画俳優なる有益な事業であ",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            1353,
+            3817
+          ],
+          [
+            1353,
+            4382
+          ],
+          [
+            1391,
+            3817
+          ],
+          [
+            1391,
+            4382
+          ]
+        ],
+        "id": 151,
+        "isVertical": "true",
+        "text": "ならぬ。これを外にして而かも因循",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            1350,
+            3256
+          ],
+          [
+            1350,
+            3820
+          ],
+          [
+            1389,
+            3256
+          ],
+          [
+            1389,
+            3820
+          ]
+        ],
+        "id": 152,
+        "isVertical": "true",
+        "text": "單に報道たる使命の以外に指導者た",
+        "isTextline": "true",
+        "confidence": 0.767
+      },
+      {
+        "boundingBox": [
+          [
+            1298,
+            1606
+          ],
+          [
+            1298,
+            2162
+          ],
+          [
+            1338,
+            1606
+          ],
+          [
+            1338,
+            2162
+          ]
+        ],
+        "id": 153,
+        "isVertical": "true",
+        "text": "欧洲戦争の影響にて大に騰貴し、一",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1295,
+            1056
+          ],
+          [
+            1295,
+            1618
+          ],
+          [
+            1333,
+            1056
+          ],
+          [
+            1333,
+            1618
+          ]
+        ],
+        "id": 154,
+        "isVertical": "true",
+        "text": "ると、果して十二日又は十二日以内",
+        "isTextline": "true",
+        "confidence": 0.702
+      },
+      {
+        "boundingBox": [
+          [
+            1293,
+            503
+          ],
+          [
+            1293,
+            1072
+          ],
+          [
+            1331,
+            503
+          ],
+          [
+            1331,
+            1072
+          ]
+        ],
+        "id": 155,
+        "isVertical": "true",
+        "text": "つても、其の方法宜しきを得なけれ。",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            1243,
+            1601
+          ],
+          [
+            1243,
+            2170
+          ],
+          [
+            1283,
+            1601
+          ],
+          [
+            1283,
+            2170
+          ]
+        ],
+        "id": 156,
+        "isVertical": "true",
+        "text": "「リツトル」九「ミル」乃至十「ミル」の",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1241,
+            498
+          ],
+          [
+            1241,
+            1071
+          ],
+          [
+            1280,
+            498
+          ],
+          [
+            1280,
+            1071
+          ]
+        ],
+        "id": 157,
+        "isVertical": "true",
+        "text": "ば、到底成功が覚束ない。私共は海で",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            1238,
+            1065
+          ],
+          [
+            1238,
+            1609
+          ],
+          [
+            1277,
+            1065
+          ],
+          [
+            1277,
+            1609
+          ]
+        ],
+        "id": 158,
+        "isVertical": "true",
+        "text": "で目的の京都に達することが出来る",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            1191,
+            499
+          ],
+          [
+            1191,
+            1068
+          ],
+          [
+            1228,
+            499
+          ],
+          [
+            1228,
+            1068
+          ]
+        ],
+        "id": 159,
+        "isVertical": "true",
+        "text": "外に出で世界的の人となつた以上は",
+        "isTextline": "true",
+        "confidence": 0.691
+      },
+      {
+        "boundingBox": [
+          [
+            1191,
+            1061
+          ],
+          [
+            1191,
+            1551
+          ],
+          [
+            1227,
+            1061
+          ],
+          [
+            1227,
+            1551
+          ]
+        ],
+        "id": 160,
+        "isVertical": "true",
+        "text": "様になつたと云ふことである。",
+        "isTextline": "true",
+        "confidence": 0.615
+      },
+      {
+        "boundingBox": [
+          [
+            1193,
+            1609
+          ],
+          [
+            1193,
+            2163
+          ],
+          [
+            1231,
+            1609
+          ],
+          [
+            1231,
+            2163
+          ]
+        ],
+        "id": 161,
+        "isVertical": "true",
+        "text": "価あり。其製法は樹になり。其製法は樹になりたる儘の",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1140,
+            498
+          ],
+          [
+            1140,
+            1068
+          ],
+          [
+            1179,
+            498
+          ],
+          [
+            1179,
+            1068
+          ]
+        ],
+        "id": 162,
+        "isVertical": "true",
+        "text": "気字を大にして餘り神経的にこせつ",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            1142,
+            1605
+          ],
+          [
+            1142,
+            2162
+          ],
+          [
+            1181,
+            1605
+          ],
+          [
+            1181,
+            2162
+          ]
+        ],
+        "id": 163,
+        "isVertical": "true",
+        "text": "未熟の未熟の木熟の木、角骨又は木にて",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1138,
+            1069
+          ],
+          [
+            1138,
+            1614
+          ],
+          [
+            1179,
+            1069
+          ],
+          [
+            1179,
+            1614
+          ]
+        ],
+        "id": 164,
+        "isVertical": "true",
+        "text": "おそれば是は一飛脚の話ではあるが、併し",
+        "isTextline": "true",
+        "confidence": 0.697
+      },
+      {
+        "boundingBox": [
+          [
+            1089,
+            490
+          ],
+          [
+            1089,
+            1076
+          ],
+          [
+            1127,
+            490
+          ],
+          [
+            1127,
+            1076
+          ]
+        ],
+        "id": 165,
+        "isVertical": "true",
+        "text": "かず、一旦農業と目的を立てた上は",
+        "isTextline": "true",
+        "confidence": 0.736
+      },
+      {
+        "boundingBox": [
+          [
+            1087,
+            1062
+          ],
+          [
+            1087,
+            1605
+          ],
+          [
+            1126,
+            1062
+          ],
+          [
+            1126,
+            1605
+          ]
+        ],
+        "id": 166,
+        "isVertical": "true",
+        "text": "真理は草の葉に宿る一滴の露の上に",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            1090,
+            1607
+          ],
+          [
+            1090,
+            2163
+          ],
+          [
+            1130,
+            1607
+          ],
+          [
+            1130,
+            2163
+          ]
+        ],
+        "id": 167,
+        "isVertical": "true",
+        "text": "作れる刃物にて刄傷を施す。刀傷は",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1039,
+            488
+          ],
+          [
+            1039,
+            1072
+          ],
+          [
+            1076,
+            488
+          ],
+          [
+            1076,
+            1072
+          ]
+        ],
+        "id": 168,
+        "isVertical": "true",
+        "text": "終生此の目的の為めに努力すると決",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            1038,
+            1063
+          ],
+          [
+            1038,
+            1602
+          ],
+          [
+            1076,
+            1063
+          ],
+          [
+            1076,
+            1602
+          ]
+        ],
+        "id": 169,
+        "isVertical": "true",
+        "text": "も見出すことが出来るもので、此の",
+        "isTextline": "true",
+        "confidence": 0.712
+      },
+      {
+        "boundingBox": [
+          [
+            1038,
+            1609
+          ],
+          [
+            1038,
+            2164
+          ],
+          [
+            1078,
+            1609
+          ],
+          [
+            1078,
+            2164
+          ]
+        ],
+        "id": 170,
+        "isVertical": "true",
+        "text": "果実の表皮を緃に十「みり」位の間隔」",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            1303,
+            3819
+          ],
+          [
+            1303,
+            4382
+          ],
+          [
+            1341,
+            3819
+          ],
+          [
+            1341,
+            4382
+          ]
+        ],
+        "id": 171,
+        "isVertical": "true",
+        "text": "なるはやがて自滅の憂ひを醸す。孔",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            1300,
+            3249
+          ],
+          [
+            1300,
+            3825
+          ],
+          [
+            1339,
+            3249
+          ],
+          [
+            1339,
+            3825
+          ]
+        ],
+        "id": 172,
+        "isVertical": "true",
+        "text": "るの任務をも帯びて来る様になつた",
+        "isTextline": "true",
+        "confidence": 0.726
+      },
+      {
+        "boundingBox": [
+          [
+            1252,
+            3808
+          ],
+          [
+            1252,
+            4387
+          ],
+          [
+            1290,
+            3808
+          ],
+          [
+            1290,
+            4387
+          ]
+        ],
+        "id": 173,
+        "isVertical": "true",
+        "text": "『愛宕神明を得んとして三度び雪中の難を冒",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            1249,
+            3250
+          ],
+          [
+            1249,
+            3826
+          ],
+          [
+            1288,
+            3250
+          ],
+          [
+            1288,
+            3826
+          ]
+        ],
+        "id": 174,
+        "isVertical": "true",
+        "text": "天下の有ゆる事件を曇りなき鏡に寫",
+        "isTextline": "true",
+        "confidence": 0.766
+      },
+      {
+        "boundingBox": [
+          [
+            1201,
+            3808
+          ],
+          [
+            1201,
+            4373
+          ],
+          [
+            1240,
+            3808
+          ],
+          [
+            1240,
+            4373
+          ]
+        ],
+        "id": 175,
+        "isVertical": "true",
+        "text": "した玄徳の如きは今の世に居ない。",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            1198,
+            3249
+          ],
+          [
+            1198,
+            3828
+          ],
+          [
+            1237,
+            3249
+          ],
+          [
+            1237,
+            3828
+          ]
+        ],
+        "id": 176,
+        "isVertical": "true",
+        "text": "すを以て新紙が所謂雑報園の理想と",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            1150,
+            3813
+          ],
+          [
+            1150,
+            4387
+          ],
+          [
+            1189,
+            3813
+          ],
+          [
+            1189,
+            4387
+          ]
+        ],
+        "id": 177,
+        "isVertical": "true",
+        "text": "自ら出でゝ共々に択ぶべき途を講ず二",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            1143,
+            3259
+          ],
+          [
+            1143,
+            3819
+          ],
+          [
+            1182,
+            3259
+          ],
+          [
+            1182,
+            3819
+          ]
+        ],
+        "id": 178,
+        "isVertical": "true",
+        "text": "なす如きも畢竟するに此の事実より",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            1100,
+            3819
+          ],
+          [
+            1100,
+            4218
+          ],
+          [
+            1138,
+            3819
+          ],
+          [
+            1138,
+            4218
+          ]
+        ],
+        "id": 179,
+        "isVertical": "true",
+        "text": "ねばならぬ。誤解は爾考",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            1092,
+            3257
+          ],
+          [
+            1092,
+            3824
+          ],
+          [
+            1131,
+            3257
+          ],
+          [
+            1131,
+            3824
+          ]
+        ],
+        "id": 180,
+        "isVertical": "true",
+        "text": "正しき興論の喚起者たらんと希ふか",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            1048,
+            3816
+          ],
+          [
+            1048,
+            4165
+          ],
+          [
+            1085,
+            3816
+          ],
+          [
+            1085,
+            4165
+          ]
+        ],
+        "id": 181,
+        "isVertical": "true",
+        "text": "り互に心を新たにして",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            1042,
+            3256
+          ],
+          [
+            1042,
+            3816
+          ],
+          [
+            1080,
+            3256
+          ],
+          [
+            1080,
+            3816
+          ]
+        ],
+        "id": 182,
+        "isVertical": "true",
+        "text": "らである。新紙は与論を代表す。さ",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            988,
+            492
+          ],
+          [
+            988,
+            1070
+          ],
+          [
+            1026,
+            492
+          ],
+          [
+            1026,
+            1070
+          ]
+        ],
+        "id": 183,
+        "isVertical": "true",
+        "text": "心し、徐々と事業の発展を計らねば",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            985,
+            1603
+          ],
+          [
+            985,
+            2169
+          ],
+          [
+            1024,
+            1603
+          ],
+          [
+            1024,
+            2169
+          ]
+        ],
+        "id": 184,
+        "isVertical": "true",
+        "text": "にて深さ五六「リリ」位とす。刄傷を",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            982,
+            1063
+          ],
+          [
+            982,
+            1607
+          ],
+          [
+            1025,
+            1063
+          ],
+          [
+            1025,
+            1607
+          ]
+        ],
+        "id": 185,
+        "isVertical": "true",
+        "text": "飛脚の話は人の處世の途即ち目的を",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            937,
+            490
+          ],
+          [
+            937,
+            1065
+          ],
+          [
+            976,
+            490
+          ],
+          [
+            976,
+            1065
+          ]
+        ],
+        "id": 186,
+        "isVertical": "true",
+        "text": "ならぬ。尚は言葉を換へて云へば、",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            935,
+            1062
+          ],
+          [
+            935,
+            1595
+          ],
+          [
+            973,
+            1062
+          ],
+          [
+            973,
+            1595
+          ]
+        ],
+        "id": 187,
+        "isVertical": "true",
+        "text": "達する方法を説き尽して余りあり、",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            935,
+            1603
+          ],
+          [
+            935,
+            2170
+          ],
+          [
+            973,
+            1603
+          ],
+          [
+            973,
+            2170
+          ]
+        ],
+        "id": 188,
+        "isVertical": "true",
+        "text": "施すときは直ちに夥しき牛乳様の果",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1000,
+            3822
+          ],
+          [
+            1000,
+            4122
+          ],
+          [
+            1034,
+            3822
+          ],
+          [
+            1034,
+            4122
+          ]
+        ],
+        "id": 189,
+        "isVertical": "true",
+        "text": "に備ふべきである。",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            992,
+            3254
+          ],
+          [
+            992,
+            3829
+          ],
+          [
+            1031,
+            3254
+          ],
+          [
+            1031,
+            3829
+          ]
+        ],
+        "id": 190,
+        "isVertical": "true",
+        "text": "れど與論必ずしも正しからず。時あ",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            939,
+            3261
+          ],
+          [
+            939,
+            3816
+          ],
+          [
+            978,
+            3261
+          ],
+          [
+            978,
+            3816
+          ]
+        ],
+        "id": 191,
+        "isVertical": "true",
+        "text": "つてその誤れるを知るや奮然として",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            948,
+            3818
+          ],
+          [
+            948,
+            4123
+          ],
+          [
+            984,
+            3818
+          ],
+          [
+            984,
+            4123
+          ]
+        ],
+        "id": 192,
+        "isVertical": "true",
+        "text": "榮へを伯国に希ふべ",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            886,
+            492
+          ],
+          [
+            886,
+            1061
+          ],
+          [
+            925,
+            492
+          ],
+          [
+            925,
+            1061
+          ]
+        ],
+        "id": 193,
+        "isVertical": "true",
+        "text": "事業を興す始め、若くば仕事に就く",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            883,
+            1067
+          ],
+          [
+            883,
+            1601
+          ],
+          [
+            924,
+            1067
+          ],
+          [
+            924,
+            1601
+          ]
+        ],
+        "id": 194,
+        "isVertical": "true",
+        "text": "依て私共も此の伯刺西爾に於て移殖",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            885,
+            3264
+          ],
+          [
+            885,
+            3811
+          ],
+          [
+            925,
+            3264
+          ],
+          [
+            925,
+            3811
+          ]
+        ],
+        "id": 195,
+        "isVertical": "true",
+        "text": "立つ。そこに新紙の面白は活躍し。",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            883,
+            1611
+          ],
+          [
+            883,
+            2166
+          ],
+          [
+            924,
+            1611
+          ],
+          [
+            924,
+            2166
+          ]
+        ],
+        "id": 196,
+        "isVertical": "true",
+        "text": "乳流出づ。此果乳を陶器製の皿に受",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            2158
+          ],
+          [
+            880,
+            2708
+          ],
+          [
+            918,
+            2158
+          ],
+          [
+            918,
+            2708
+          ]
+        ],
+        "id": 197,
+        "isVertical": "true",
+        "text": "を採りよくさらして乾燥したるもの",
+        "isTextline": "true",
+        "confidence": 0.765
+      },
+      {
+        "boundingBox": [
+          [
+            880,
+            2707
+          ],
+          [
+            880,
+            3269
+          ],
+          [
+            921,
+            2707
+          ],
+          [
+            921,
+            3269
+          ]
+        ],
+        "id": 198,
+        "isVertical": "true",
+        "text": "の熱湯を注ぎ之れに白砂糖小量を加",
+        "isTextline": "true",
+        "confidence": 0.781
+      },
+      {
+        "boundingBox": [
+          [
+            892,
+            3817
+          ],
+          [
+            892,
+            4098
+          ],
+          [
+            931,
+            3817
+          ],
+          [
+            931,
+            4098
+          ]
+        ],
+        "id": 199,
+        "isVertical": "true",
+        "text": "調和し、一面故し、一面故",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            836,
+            492
+          ],
+          [
+            836,
+            1063
+          ],
+          [
+            874,
+            492
+          ],
+          [
+            874,
+            1063
+          ]
+        ],
+        "id": 200,
+        "isVertical": "true",
+        "text": "前に、斯くすれば斯くなると云ふ、",
+        "isTextline": "true",
+        "confidence": 0.731
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            1063
+          ],
+          [
+            833,
+            1610
+          ],
+          [
+            872,
+            1063
+          ],
+          [
+            872,
+            1610
+          ]
+        ],
+        "id": 201,
+        "isVertical": "true",
+        "text": "民の業に従事すると目的を定めた以",
+        "isTextline": "true",
+        "confidence": 0.7
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            1609
+          ],
+          [
+            831,
+            2168
+          ],
+          [
+            872,
+            1609
+          ],
+          [
+            872,
+            2168
+          ]
+        ],
+        "id": 202,
+        "isVertical": "true",
+        "text": "入るべし。果乳を最も迅速に凝結せ",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            2163
+          ],
+          [
+            827,
+            2597
+          ],
+          [
+            865,
+            2163
+          ],
+          [
+            865,
+            2597
+          ]
+        ],
+        "id": 203,
+        "isVertical": "true",
+        "text": "は純粋の消化素なりと云ふ。",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            3271
+          ],
+          [
+            834,
+            3819
+          ],
+          [
+            874,
+            3271
+          ],
+          [
+            874,
+            3819
+          ]
+        ],
+        "id": 204,
+        "isVertical": "true",
+        "text": "その本領に輝きを見る。是非を論ぜ",
+        "isTextline": "true",
+        "confidence": 0.803
+      },
+      {
+        "boundingBox": [
+          [
+            828,
+            2710
+          ],
+          [
+            828,
+            3275
+          ],
+          [
+            868,
+            2710
+          ],
+          [
+            868,
+            3275
+          ]
+        ],
+        "id": 205,
+        "isVertical": "true",
+        "text": "へ冷却するを待ちて一時間一回宛大",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            841,
+            3819
+          ],
+          [
+            841,
+            4062
+          ],
+          [
+            879,
+            3819
+          ],
+          [
+            879,
+            4062
+          ]
+        ],
+        "id": 206,
+        "isVertical": "true",
+        "text": "苦しも幾多の同",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            780,
+            494
+          ],
+          [
+            780,
+            1060
+          ],
+          [
+            817,
+            494
+          ],
+          [
+            817,
+            1060
+          ]
+        ],
+        "id": 207,
+        "isVertical": "true",
+        "text": "原因結果の理法を篤と考へて目的を",
+        "isTextline": "true",
+        "confidence": 0.69
+      },
+      {
+        "boundingBox": [
+          [
+            781,
+            1607
+          ],
+          [
+            781,
+            2165
+          ],
+          [
+            820,
+            1607
+          ],
+          [
+            820,
+            2165
+          ]
+        ],
+        "id": 208,
+        "isVertical": "true",
+        "text": "しむる為め成るべく平滑なる器物を",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            1058
+          ],
+          [
+            778,
+            1607
+          ],
+          [
+            818,
+            1058
+          ],
+          [
+            818,
+            1607
+          ]
+        ],
+        "id": 209,
+        "isVertical": "true",
+        "text": "上は、其の目的に就ては最早や考へ",
+        "isTextline": "true",
+        "confidence": 0.726
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            3268
+          ],
+          [
+            782,
+            3819
+          ],
+          [
+            822,
+            3268
+          ],
+          [
+            822,
+            3819
+          ]
+        ],
+        "id": 210,
+        "isVertical": "true",
+        "text": "ず徒らに衆論の奴隷たるは盲目新紙",
+        "isTextline": "true",
+        "confidence": 0.833
+      },
+      {
+        "boundingBox": [
+          [
+            777,
+            2700
+          ],
+          [
+            777,
+            3270
+          ],
+          [
+            817,
+            2700
+          ],
+          [
+            817,
+            3270
+          ]
+        ],
+        "id": 211,
+        "isVertical": "true",
+        "text": "人は肉汁匙小兒は玳瑁は玳杯を飲む",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            2168
+          ],
+          [
+            775,
+            2713
+          ],
+          [
+            816,
+            2168
+          ],
+          [
+            816,
+            2713
+          ]
+        ],
+        "id": 212,
+        "isVertical": "true",
+        "text": "一三十一日に於ける薬学者として知ら",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            789,
+            3821
+          ],
+          [
+            789,
+            4035
+          ],
+          [
+            827,
+            3821
+          ],
+          [
+            827,
+            4035
+          ]
+        ],
+        "id": 213,
+        "isVertical": "true",
+        "text": "資本家との渡",
+        "isTextline": "true",
+        "confidence": 0.737
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            498
+          ],
+          [
+            731,
+            1063
+          ],
+          [
+            768,
+            498
+          ],
+          [
+            768,
+            1063
+          ]
+        ],
+        "id": 214,
+        "isVertical": "true",
+        "text": "立て、愈々目的が立たば今度は足許",
+        "isTextline": "true",
+        "confidence": 0.67
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            1045
+          ],
+          [
+            730,
+            1620
+          ],
+          [
+            768,
+            1045
+          ],
+          [
+            768,
+            1620
+          ]
+        ],
+        "id": 215,
+        "isVertical": "true",
+        "text": "煩らう必要はを煩らう必要は必要は只だ目",
+        "isTextline": "true",
+        "confidence": 0.61
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            1603
+          ],
+          [
+            730,
+            2168
+          ],
+          [
+            769,
+            1603
+          ],
+          [
+            769,
+            2168
+          ]
+        ],
+        "id": 216,
+        "isVertical": "true",
+        "text": "用ゆべし。此の如くして採集したる",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            731,
+            3264
+          ],
+          [
+            731,
+            3820
+          ],
+          [
+            771,
+            3264
+          ],
+          [
+            771,
+            3820
+          ]
+        ],
+        "id": 217,
+        "isVertical": "true",
+        "text": "の血迷ひか然らずんば自己の為めに",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            728,
+            2155
+          ],
+          [
+            728,
+            2717
+          ],
+          [
+            765,
+            2155
+          ],
+          [
+            765,
+            2717
+          ]
+        ],
+        "id": 218,
+        "isVertical": "true",
+        "text": "れたる「ドウトル、モンテイロ、ダ、シ",
+        "isTextline": "true",
+        "confidence": 0.798
+      },
+      {
+        "boundingBox": [
+          [
+            727,
+            2705
+          ],
+          [
+            727,
+            3275
+          ],
+          [
+            766,
+            2705
+          ],
+          [
+            766,
+            3275
+          ]
+        ],
+        "id": 219,
+        "isVertical": "true",
+        "text": "べし。寒冒「インフルエンザ」抔のと",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            739,
+            3819
+          ],
+          [
+            739,
+            4013
+          ],
+          [
+            775,
+            3819
+          ],
+          [
+            775,
+            4013
+          ]
+        ],
+        "id": 220,
+        "isVertical": "true",
+        "text": "族發展に尽",
+        "isTextline": "true",
+        "confidence": 0.694
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            2711
+          ],
+          [
+            679,
+            3044
+          ],
+          [
+            715,
+            2711
+          ],
+          [
+            715,
+            3044
+          ]
+        ],
+        "id": 221,
+        "isVertical": "true",
+        "text": "き特によろしといふ。",
+        "isTextline": "true",
+        "confidence": 0.674
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            492
+          ],
+          [
+            677,
+            1078
+          ],
+          [
+            718,
+            492
+          ],
+          [
+            718,
+            1078
+          ]
+        ],
+        "id": 222,
+        "isVertical": "true",
+        "text": "に能く注意して、光も細心に事業の的",
+        "isTextline": "true",
+        "confidence": 0.658
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            1600
+          ],
+          [
+            677,
+            2164
+          ],
+          [
+            719,
+            1600
+          ],
+          [
+            719,
+            2164
+          ]
+        ],
+        "id": 223,
+        "isVertical": "true",
+        "text": "果乳は直ちに日光に曝露して乾燥す",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            1049
+          ],
+          [
+            676,
+            1611
+          ],
+          [
+            717,
+            1049
+          ],
+          [
+            717,
+            1611
+          ]
+        ],
+        "id": 224,
+        "isVertical": "true",
+        "text": "的を達するには如何なる方法を採る",
+        "isTextline": "true",
+        "confidence": 0.592
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            2146
+          ],
+          [
+            674,
+            2723
+          ],
+          [
+            714,
+            2146
+          ],
+          [
+            714,
+            2723
+          ]
+        ],
+        "id": 225,
+        "isVertical": "true",
+        "text": "ルパ」の説に依れば此果実は食卓用",
+        "isTextline": "true",
+        "confidence": 0.768
+      },
+      {
+        "boundingBox": [
+          [
+            682,
+            3264
+          ],
+          [
+            682,
+            3816
+          ],
+          [
+            720,
+            3264
+          ],
+          [
+            720,
+            3816
+          ]
+        ],
+        "id": 226,
+        "isVertical": "true",
+        "text": "計らんとする營利新聞の事である。",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            687,
+            3822
+          ],
+          [
+            687,
+            4001
+          ],
+          [
+            726,
+            3822
+          ],
+          [
+            726,
+            4001
+          ]
+        ],
+        "id": 227,
+        "isVertical": "true",
+        "text": "一刻千金に。",
+        "isTextline": "true",
+        "confidence": 0.695
+      },
+      {
+        "boundingBox": [
+          [
+            630,
+            496
+          ],
+          [
+            630,
+            979
+          ],
+          [
+            666,
+            496
+          ],
+          [
+            666,
+            979
+          ]
+        ],
+        "id": 228,
+        "isVertical": "true",
+        "text": "経営を為すことが肝要である。",
+        "isTextline": "true",
+        "confidence": 0.675
+      },
+      {
+        "boundingBox": [
+          [
+            627,
+            1064
+          ],
+          [
+            627,
+            1600
+          ],
+          [
+            665,
+            1064
+          ],
+          [
+            665,
+            1600
+          ]
+        ],
+        "id": 229,
+        "isVertical": "true",
+        "text": "かにあるので、其の方法は彼の老飛",
+        "isTextline": "true",
+        "confidence": 0.683
+      },
+      {
+        "boundingBox": [
+          [
+            579,
+            505
+          ],
+          [
+            579,
+            1075
+          ],
+          [
+            618,
+            505
+          ],
+          [
+            618,
+            1075
+          ]
+        ],
+        "id": 230,
+        "isVertical": "true",
+        "text": "或十一部に適切なる一例なる一例を挙げて其",
+        "isTextline": "true",
+        "confidence": 0.449
+      },
+      {
+        "boundingBox": [
+          [
+            528,
+            493
+          ],
+          [
+            528,
+            1073
+          ],
+          [
+            567,
+            493
+          ],
+          [
+            567,
+            1073
+          ]
+        ],
+        "id": 231,
+        "isVertical": "true",
+        "text": "の目的を達する方法の如何に緊要な",
+        "isTextline": "true",
+        "confidence": 0.432
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            1608
+          ],
+          [
+            626,
+            2159
+          ],
+          [
+            670,
+            1608
+          ],
+          [
+            670,
+            2159
+          ]
+        ],
+        "id": 232,
+        "isVertical": "true",
+        "text": "右の手続は果乳の酸化を防ぐ為め同",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            625,
+            2160
+          ],
+          [
+            625,
+            2714
+          ],
+          [
+            664,
+            2160
+          ],
+          [
+            664,
+            2714
+          ]
+        ],
+        "id": 233,
+        "isVertical": "true",
+        "text": "の外之を煮て菓子に造るべく又酸醇",
+        "isTextline": "true",
+        "confidence": 0.758
+      },
+      {
+        "boundingBox": [
+          [
+            577,
+            1605
+          ],
+          [
+            577,
+            2169
+          ],
+          [
+            619,
+            1605
+          ],
+          [
+            619,
+            2169
+          ]
+        ],
+        "id": 234,
+        "isVertical": "true",
+        "text": "一日内に為し終日内に為し終るべし。果乳の採集",
+        "isTextline": "true",
+        "confidence": 0.679
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            2155
+          ],
+          [
+            574,
+            2714
+          ],
+          [
+            613,
+            2155
+          ],
+          [
+            613,
+            2714
+          ]
+        ],
+        "id": 235,
+        "isVertical": "true",
+        "text": "せしめて上等の酢をも造るべ。尚",
+        "isTextline": "true",
+        "confidence": 0.684
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            2722
+          ],
+          [
+            626,
+            3263
+          ],
+          [
+            665,
+            2722
+          ],
+          [
+            665,
+            3263
+          ]
+        ],
+        "id": 236,
+        "isVertical": "true",
+        "text": "へ記者曰く、屁の香ひのする果実と",
+        "isTextline": "true",
+        "confidence": 0.763
+      },
+      {
+        "boundingBox": [
+          [
+            626,
+            3272
+          ],
+          [
+            626,
+            3823
+          ],
+          [
+            669,
+            3272
+          ],
+          [
+            669,
+            3823
+          ]
+        ],
+        "id": 237,
+        "isVertical": "true",
+        "text": "然れども然れども紛紙は常に世の事実を某",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            611,
+            3820
+          ],
+          [
+            611,
+            3971
+          ],
+          [
+            649,
+            3820
+          ],
+          [
+            649,
+            3971
+          ]
+        ],
+        "id": 238,
+        "isVertical": "true",
+        "text": "●吾人は",
+        "isTextline": "true",
+        "confidence": 0.673
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            2729
+          ],
+          [
+            575,
+            3270
+          ],
+          [
+            615,
+            2729
+          ],
+          [
+            615,
+            3270
+          ]
+        ],
+        "id": 239,
+        "isVertical": "true",
+        "text": "して邦人の多くに願みられざる木",
+        "isTextline": "true",
+        "confidence": 0.77
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            3267
+          ],
+          [
+            575,
+            3821
+          ],
+          [
+            616,
+            3267
+          ],
+          [
+            616,
+            3821
+          ]
+        ],
+        "id": 240,
+        "isVertical": "true",
+        "text": "礎として結論し或は推論に及ぶ者な",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            3842
+          ],
+          [
+            568,
+            3968
+          ],
+          [
+            600,
+            3842
+          ],
+          [
+            600,
+            3968
+          ]
+        ],
+        "id": 241,
+        "isVertical": "true",
+        "text": "ひしを",
+        "isTextline": "true",
+        "confidence": 0.564
+      },
+      {
+        "boundingBox": [
+          [
+            521,
+            1607
+          ],
+          [
+            521,
+            2166
+          ],
+          [
+            565,
+            1607
+          ],
+          [
+            565,
+            2166
+          ]
+        ],
+        "id": 242,
+        "isVertical": "true",
+        "text": "は早朝になし以後隔日に之を繰返し",
+        "isTextline": "true",
+        "confidence": 0.625
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            2152
+          ],
+          [
+            522,
+            2724
+          ],
+          [
+            563,
+            2152
+          ],
+          [
+            563,
+            2724
+          ]
+        ],
+        "id": 243,
+        "isVertical": "true",
+        "text": "は未熟の末瓜を煮て脈に与ふれば脂",
+        "isTextline": "true",
+        "confidence": 0.598
+      },
+      {
+        "boundingBox": [
+          [
+            524,
+            2731
+          ],
+          [
+            524,
+            3270
+          ],
+          [
+            563,
+            2731
+          ],
+          [
+            563,
+            3270
+          ]
+        ],
+        "id": 244,
+        "isVertical": "true",
+        "text": "巫にこの功能あり。之れを実地に",
+        "isTextline": "true",
+        "confidence": 0.724
+      },
+      {
+        "boundingBox": [
+          [
+            523,
+            3266
+          ],
+          [
+            523,
+            3819
+          ],
+          [
+            563,
+            3266
+          ],
+          [
+            563,
+            3819
+          ]
+        ],
+        "id": 245,
+        "isVertical": "true",
+        "text": "るを以て異れる事実を有せる地に同",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            521,
+            3826
+          ],
+          [
+            521,
+            3929
+          ],
+          [
+            553,
+            3826
+          ],
+          [
+            553,
+            3929
+          ]
+        ],
+        "id": 246,
+        "isVertical": "true",
+        "text": "時明",
+        "isTextline": "true",
+        "confidence": 0.528
+      },
+      {
+        "boundingBox": [
+          [
+            469,
+            1610
+          ],
+          [
+            469,
+            2186
+          ],
+          [
+            512,
+            1610
+          ],
+          [
+            512,
+            2186
+          ]
+        ],
+        "id": 247,
+        "isVertical": "true",
+        "text": "果実の麦縮する迄続行することを得",
+        "isTextline": "true",
+        "confidence": 0.412
+      },
+      {
+        "boundingBox": [
+          [
+            474,
+            2730
+          ],
+          [
+            474,
+            3239
+          ],
+          [
+            515,
+            2730
+          ],
+          [
+            515,
+            3239
+          ]
+        ],
+        "id": 248,
+        "isVertical": "true",
+        "text": "あしてもしらんとする人は再気を要す)",
+        "isTextline": "true",
+        "confidence": 0.606
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            3255
+          ],
+          [
+            470,
+            3552
+          ],
+          [
+            512,
+            3255
+          ],
+          [
+            512,
+            3552
+          ]
+        ],
+        "id": 249,
+        "isVertical": "true",
+        "text": "色の新紙を求むる",
+        "isTextline": "true",
+        "confidence": 0.698
+      },
+      {
+        "boundingBox": [
+          [
+            477,
+            3721
+          ],
+          [
+            477,
+            3814
+          ],
+          [
+            512,
+            3721
+          ],
+          [
+            512,
+            3814
+          ]
+        ],
+        "id": 250,
+        "isVertical": "true",
+        "text": "きき",
+        "isTextline": "true",
+        "confidence": 0.428
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3504,
+    "img_height": 4680,
+    "img_path": "/Volumes/Macintosh HD/Users/yamamotobikutorueiichi/codes/海外邦字新聞/伯剌西爾時報/split_pdf/01-01.png",
+    "img_name": "01-01.png"
+  }
+}

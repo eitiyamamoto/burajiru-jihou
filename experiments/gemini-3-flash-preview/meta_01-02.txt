@@ -1,0 +1,146 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "戦後の準備に就て",
+      "altivernativeHeadline": "吾人の覚悟",
+      "author": null,
+      "keywords": ["第一次世界大戦", "戦後準備", "経済", "日本"],
+      "dateline": "1917年9月7日",
+      "articleSection": "社説",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "衛生講話",
+      "altivernativeHeadline": "マラリヤの徴候",
+      "author": "衛生顧問 専太某",
+      "keywords": ["マラリア", "保健衛生", "病気症状"],
+      "dateline": null,
+      "articleSection": "教育・衛生",
+      "inLanguage": "ja",
+      "genre": "Analysis"
+    },
+    {
+      "headline": "読者へご記者",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["新聞社告", "読者挨拶"],
+      "dateline": null,
+      "articleSection": "社告",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "日本の金貨貯蔵額",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["金貨貯蔵額", "日本経済", "大蔵省"],
+      "dateline": null,
+      "articleSection": "経済",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "日本近信",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["日本国内ニュース", "電報"],
+      "dateline": null,
+      "articleSection": "国内ニュース",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "我が将卒への英国勲章受領",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["勲章", "英国", "日本軍"],
+      "dateline": null,
+      "articleSection": "軍事",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "日本への鋼鉄輸出",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["鋼鉄輸出", "日米関係", "通商"],
+      "dateline": null,
+      "articleSection": "経済・外交",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "菅家の両師団長",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["久邇宮", "梨本宮", "師団長"],
+      "dateline": null,
+      "articleSection": "皇室・軍事",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "関西北地方の暴風",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["自然災害", "暴風雨", "関西", "北陸"],
+      "dateline": null,
+      "articleSection": "社会",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "帝国議会議事堂新築成る",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["帝国議会", "議事堂", "建築"],
+      "dateline": null,
+      "articleSection": "政治",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "霧の伊勢湾に沈没",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["海難事故", "伊勢湾", "沈没"],
+      "dateline": null,
+      "articleSection": "社会",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "米国特使危害陰謀",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["ルート特使", "陰謀", "ロシア"],
+      "dateline": null,
+      "articleSection": "国際",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "聯合国と支那",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["中国", "連合国", "外交"],
+      "dateline": null,
+      "articleSection": "国際",
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [],
+  "creativeWorks": [
+    {
+      "name": "新聞題字および装飾",
+      "author": null,
+      "keywords": ["題字", "装飾フレーム"],
+      "description": "「伯剌西爾時報」の題字および上部の装飾的なグラフィックデザイン",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

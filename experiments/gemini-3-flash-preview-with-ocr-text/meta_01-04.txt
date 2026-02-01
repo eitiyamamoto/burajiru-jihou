@@ -1,0 +1,65 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "婦人は調和の鍵",
+      "altivernativeHeadline": "婦人欄",
+      "author": "きよ子",
+      "keywords": ["婦人", "調和", "家庭", "社会"],
+      "dateline": "1917年9月7日",
+      "articleSection": "婦人欄",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "告示",
+      "altivernativeHeadline": "土地所有者名簿作成に関する告示",
+      "author": "在サンパウロ市 帝國總領事館",
+      "keywords": ["土地所有者", "名簿", "在留日本人", "サンパウロ"],
+      "dateline": "大正六年九月",
+      "articleSection": "公報",
+      "inLanguage": "ja",
+      "genre": "Report"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "移轉廣告",
+      "description": "伯剌西爾移民組合東京本部の移転通知。東京市京橋区新肴町十九番地への移転を告知している。",
+      "keywords": ["移転", "伯剌西爾移民組合", "東京本部"],
+      "publisher": "伯剌西爾移民組合東京本部",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "營業擴張に付移轉",
+      "description": "日本貿易合資會社伯剌西爾支店の営業拡張に伴う移転広告。リオ・デ・ジャネイロの新しい所在地を案内している。",
+      "keywords": ["移転", "日本貿易合資會社", "リオ・デ・ジャネイロ"],
+      "publisher": "日本貿易合資會社 伯剌西爾支店",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "大阪商船会社定期船・日本郵船会社移民船 代理店広告",
+      "description": "タコマ丸および若狭丸の出帆・到着予定案内。アンツーネス・ドス・サントス会社が代理店としての情報を掲載。",
+      "keywords": ["定期船", "移民船", "タコマ丸", "若狭丸", "大阪商船", "日本郵船", "サントス"],
+      "publisher": "アンツーネス、ドス、サントス會社",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "寛永御前試合",
+      "author": null,
+      "keywords": ["時代小説", "武術", "一心齊", "講談"],
+      "description": "第二席 一心齊（二）。剣術試合や武士の交流を描いた連載読み物。",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "挿絵",
+      "author": null,
+      "keywords": ["イラスト", "武士", "寛永御前試合"],
+      "description": "物語「寛永御前試合」の冒頭に掲載された、対峙する人物を描いた挿絵。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

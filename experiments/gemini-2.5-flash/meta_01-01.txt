@@ -1,0 +1,58 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "伯剌西爾時報の目的",
+      "alternativeHeadline": "目的を達するの方法は簡易",
+      "keywords": ["新聞", "目的", "使命", "日本人移民", "ブラジル", "同胞"],
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "露国大乱の真相",
+      "altivernativeHeadline": null,
+      "keywords": ["ロシア", "革命", "露国大乱", "第一次世界大戦", "国際情勢", "ドイツ"],
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "新紙の使命",
+      "altivernativeHeadline": "新紙の使命を尽し廣く同胞に訴ふ",
+      "keywords": ["新聞", "使命", "同胞", "社会貢献", "論説"],
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "木瓜の効能",
+      "altivernativeHeadline": null,
+      "keywords": ["木瓜", "パパイヤ", "効能", "消化", "健康", "医学", "ペプシン"],
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "新殖民雜錄",
+      "altivernativeHeadline": null,
+      "keywords": ["移民", "植民", "雑録", "ブラジル", "日本人移民"],
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "農界資料",
+      "altivernativeHeadline": null,
+      "keywords": ["農業", "資料", "養蚕"],
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [],
+  "creativeWorks": [
+    {
+      "name": "戦闘場面の写真",
+      "author": null,
+      "keywords": ["戦闘", "戦争", "騎兵", "歩兵", "戦場写真", "ルガトルホ", "ルヲラブ", "1917年"],
+      "description": "騎馬と歩兵が入り乱れて戦闘している様子を捉えた写真。キャプションには「のゝぐか近市叢ち亂なつきのヾ「ルガトルホ」か「ルヲラブ」日七月九年二廿百八千暦西はこ 景光の日常あるせ言宣な立煽て於にガンラヒイ」とあり、西暦1917年7月9日付けで「ルガトルホ」または「ルヲラブ」での戦闘の様子が写されていると推測されます。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

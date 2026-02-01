@@ -1,0 +1,128 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "戦後の準備に就て",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["第一次世界大戦", "戦後経済", "アメリカ経済", "同盟国占領地", "輸出超過", "銀行資力"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "読者と記者",
+      "alternativeHeadline": null,
+      "author": "九州生, (記者)",
+      "keywords": ["ブラジル移民", "裸体問題", "社会風教", "日本人体面", "習慣", "倫理"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "衛生講話",
+      "alternativeHeadline": null,
+      "author": "医師 高岡専太郎",
+      "keywords": ["マラリア", "徴候", "治療法", "予防法", "軽症マラリア", "慢性マラリア", "悪性マラリア", "虎列刺マラリア", "赤痢性マラリア", "昏睡性マラリア", "譫妄性マラリア", "胃痛性マラリア", "冷厥性マラリア"],
+      "dateline": null,
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "宮・家の両師団長",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["久邇宮", "梨本宮", "陸軍高級大将", "師団長", "陞進"],
+      "dateline": "東京電報。東京",
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "関西地方の暴風",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["暴風雨", "兵庫", "和歌山", "四国", "人畜被害", "政府調査"],
+      "dateline": "八月五日",
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "帝国議会議事堂新築案成る",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["帝国議会議事堂", "新築案", "建築費", "議会提出"],
+      "dateline": "八月六日",
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "音羽艦は遂に伊勢湾に沈没",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["音羽艦", "巡洋艦", "伊勢湾", "大王崎", "坐礁", "沈没"],
+      "dateline": "八月七日",
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "我が将卒への英国勘章交附",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["英国", "ジョージ陛下", "勘章", "日本将卒", "勲功", "地中海", "潜水艦撃沈", "救助活動"],
+      "dateline": null,
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "米國特使危害陰謀",
+      "alternativeHeadline": "ルート一行危く難を免る",
+      "author": null,
+      "keywords": ["米国特使", "ルート", "シベリア旅行", "無政府主義者", "暗殺陰謀", "列車破壊", "放火", "ピアトカ停車場"],
+      "dateline": "紐育電報",
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "日本の金貨鋳造も記録破り",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["金貨鋳造", "造幣局", "対外貿易", "輸出超過", "正貨", "経済", "日本経済"],
+      "dateline": null,
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "日本へ銅鉄輸出",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["日米協定", "銅鉄輸出", "商船建造", "アジア", "北米合衆国", "連合国"],
+      "dateline": null,
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "聯合国と支那",
+      "alternativeHeadline": null,
+      "author": null,
+      "keywords": ["連合国", "中国", "対中経済", "勧誘"],
+      "dateline": null,
+      "articleSection": "日本近信",
+      "inLanguage": "ja",
+      "genre": "News"
+    }
+  ],
+  "advertisements": [],
+  "creativeWorks": []
+}
+```

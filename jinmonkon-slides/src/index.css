@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* Base styles with exact RGB colors: black (0,0,0), gray (140,140,140), white (255,255,255) */
+@layer base {
+  html, body, #app, .reveal-viewport {
+    width: 100%;
+    height: 100%;
+    background: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+  }
+  .reveal {
+    color: rgb(0, 0, 0);
+  }
+  .reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+  }
+  .reveal p, .reveal li, .reveal td, .reveal th {
+    color: rgb(140, 140, 140);
+  }
+  .reveal strong {
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+  }
+  .reveal table th {
+    background-color: rgb(245, 245, 245);
+  }
+  .reveal table td, .reveal table th {
+    border: 1px solid rgb(140, 140, 140);
+  }
+}
+
+/* Utility tweaks for tables and images */
+.table-compact {
+  font-size: 0.8125rem; /* ~text-xs */
+}
+.img-bordered {
+  border: 1px solid rgb(140, 140, 140);
+}
+
+/* Header with logos and separator line */
+.slide-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid rgb(140, 140, 140);
+}
+
+.slide-logos {
+  display: flex;
+  gap: 10px;
+}
+
+.slide-logos img {
+  height: 40px;
+  width: auto;
+}
+
+.slide-title-placeholder {
+  flex: 1;
+}
+
+/* Bigger page numbers */
+.reveal .slide-number {
+  font-size: 24px !important;
+  font-weight: 600;
+  color: rgb(0, 0, 0) !important;
+}
+
+/* Reduce excessive vertical spacing */
+.reveal h2 { margin-bottom: 0.4rem; }
+.reveal h3 { margin-bottom: 0.3rem; }
+.reveal h4 { margin-top: 0.6rem !important; margin-bottom: 0.25rem; }
+.reveal p { margin: 0.35rem 0; }
+.reveal ul { margin: 0.4rem 0; }
+
+/* Allow slide content to scroll when needed */
+.reveal .slides section { max-height: 100%; overflow-y: auto; }
+
+/* Override large inline boxes used in slides */
+.reveal .slides section div[style*="font-size: 1.8em"] {
+  font-size: 1.3em !important;
+  margin: 24px 0 !important;
+  padding: 20px !important;
+}

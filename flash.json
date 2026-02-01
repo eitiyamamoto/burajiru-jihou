@@ -1,0 +1,58 @@
+{
+  "newspaper_metadata": {
+    "newspaper_name": {
+      "main_text": "伯剌西爾時報",
+      "reading": "ブラジルジホウ (Brazil Jiho)",
+      "portuguese_title": "NOTICIAS DO BRAZIL"
+    },
+    "publication_info": {
+      "issue_date_western": "1917-09-07",
+      "issue_date_original_text": "7 de Setembro de 1917",
+      "issue_date_japanese": "大正六年九月七日",
+      "issue_number": "No. 2 (第2号)",
+      "frequency": "Publicação semanal (週刊)",
+      "publisher_address": "Rua Conselheiro Furtado No. 80, S. Paulo, Brazil"
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "title": "目的を達する方法は簡易",
+      "location": "1面左上（巻頭記事）",
+      "type": "論説",
+      "description": "成功や目的達成のための心構えについての論説と思われる。"
+    },
+    {
+      "id": 2,
+      "title": "木瓜の効能",
+      "section_header": "農界資料",
+      "location": "1面中央右",
+      "type": "実用・農業",
+      "description": "「木瓜（パパイヤ／Mamão）」の薬効や利用価値についての解説。"
+    },
+    {
+      "id": 3,
+      "title": "獨立か死か",
+      "location": "1面中央（挿絵）",
+      "type": "記念画報",
+      "caption": "一千八百二十二年九月七日イピランガの河畔に於けるドン・ペドロ一世の獨立宣言",
+      "description": "ブラジル独立記念日（9月7日）を祝した、ドン・ペドロ1世の「イピランガの叫び」を描いた歴史画。"
+    },
+    {
+      "id": 4,
+      "title": "植民と新聞 (二)",
+      "section_header": "雑録",
+      "location": "1面右下",
+      "type": "連載記事・コラム",
+      "description": "移民社会における新聞の役割や植民地事情に関する連載の第2回。"
+    },
+    {
+      "id": 5,
+      "title": "購読料記載",
+      "location": "1面題字横",
+      "type": "広告・案内",
+      "content": "Anno 10$000, Semestre 5$000 (年間10ミルレース、半年5ミルレース等の記載あり)"
+    }
+  ],
+  "condition_notes": "紙面全体に経年劣化による黄ばみ、破れ、欠損が見られる。特に左下と右下の記事の一部は欠損により判読不能。"
+}

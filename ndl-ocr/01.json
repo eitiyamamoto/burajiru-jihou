@@ -1,0 +1,62 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1370,
+            57
+          ],
+          [
+            1370,
+            539
+          ],
+          [
+            1459,
+            57
+          ],
+          [
+            1459,
+            539
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "殊に私共の如く海外発展の理想を",
+        "isTextline": "true",
+        "confidence": 0.301
+      },
+      {
+        "boundingBox": [
+          [
+            853,
+            339
+          ],
+          [
+            853,
+            535
+          ],
+          [
+            897,
+            339
+          ],
+          [
+            897,
+            535
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "益な事業であ",
+        "isTextline": "true",
+        "confidence": 0.31
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 2146,
+    "img_height": 544,
+    "img_path": "/Volumes/Macintosh HD/Users/yamamotobikutorueiichi/codes/海外邦字新聞/伯剌西爾時報/01.png",
+    "img_name": "01.png"
+  }
+}

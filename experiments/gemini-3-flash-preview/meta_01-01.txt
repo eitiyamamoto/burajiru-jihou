@@ -1,0 +1,76 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "目的を達する方法は簡易",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": [
+        "精神",
+        "社会",
+        "ブラジル生活"
+      ],
+      "dateline": "1917年9月7日",
+      "articleSection": null,
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    },
+    {
+      "headline": "農界資料",
+      "altivernativeHeadline": "木瓜の功能",
+      "author": "松雄",
+      "keywords": [
+        "農業",
+        "パパイヤ",
+        "薬用",
+        "栽培"
+      ],
+      "dateline": null,
+      "articleSection": "農界資料",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "植民と新聞（一）",
+      "altivernativeHeadline": "新紙の本領",
+      "author": null,
+      "keywords": [
+        "新聞",
+        "コロニア",
+        "使命",
+        "ジャーナリズム"
+      ],
+      "dateline": null,
+      "articleSection": "雑録",
+      "inLanguage": "ja",
+      "genre": "Opinion"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "伯剌西爾時報 購読案内",
+      "description": "新聞の購読料（年間、半年、一ヶ月、一週間）および発行所（サンパウロ市コンセリェイロ・フルタード街39番）に関する案内",
+      "keywords": [
+        "購読料",
+        "発行所",
+        "サンパウロ"
+      ],
+      "publisher": "黒石清作",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "独立か死か",
+      "author": null,
+      "keywords": [
+        "ブラジル独立",
+        "イピランガの叫び",
+        "歴史画"
+      ],
+      "description": "1822年9月7日のブラジル独立宣言（イピランガの叫び）を描いた挿絵。馬に乗った軍人たちの群像が描かれている。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

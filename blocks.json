@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "id": "header_date",
+      "description": "上部の日付・発行情報",
+      "x": 120,
+      "y": 70,
+      "w": 780,
+      "h": 40
+    },
+    {
+      "id": "title_main",
+      "description": "題字「伯國時報」",
+      "x": 750,
+      "y": 120,
+      "w": 160,
+      "h": 260
+    },
+    {
+      "id": "article_top_left",
+      "description": "左上の記事「目的を達する...」",
+      "x": 100,
+      "y": 120,
+      "w": 640,
+      "h": 350
+    },
+    {
+      "id": "article_mid_right",
+      "description": "中央右の記事「農界資料」",
+      "x": 600,
+      "y": 350,
+      "w": 140,
+      "h": 120
+    },
+    {
+      "id": "img_caption_top",
+      "description": "挿絵上のキャプション「独立か死か」",
+      "x": 300,
+      "y": 480,
+      "w": 400,
+      "h": 30
+    },
+    {
+      "id": "article_right_column",
+      "description": "右端の縦長記事「植民と新聞」",
+      "x": 750,
+      "y": 400,
+      "w": 160,
+      "h": 900
+    },
+    {
+      "id": "article_bottom_center",
+      "description": "挿絵下の記事群",
+      "x": 280,
+      "y": 670,
+      "w": 460,
+      "h": 630
+    },
+    {
+      "id": "article_bottom_left",
+      "description": "左端の縦長記事",
+      "x": 100,
+      "y": 480,
+      "w": 170,
+      "h": 820
+    },
+    {
+      "id": "img_caption_bottom",
+      "description": "挿絵下のキャプション",
+      "x": 340,
+      "y": 660,
+      "w": 300,
+      "h": 20
+    }
+  ]
+}

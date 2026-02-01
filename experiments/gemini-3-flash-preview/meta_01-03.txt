@@ -1,0 +1,167 @@
+```json
+{
+  "articles": [
+    {
+      "headline": "社告",
+      "altivernativeHeadline": null,
+      "author": "伯剌西爾時報社",
+      "keywords": ["通知", "購読料", "社告"],
+      "dateline": "1917年9月7日",
+      "articleSection": "社告",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "伯国最大紀念日",
+      "altivernativeHeadline": "ブラジルの独立宣言日",
+      "author": null,
+      "keywords": ["ブラジル独立", "ドン・ペドロ一世", "歴史", "記念日"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "Report"
+    },
+    {
+      "headline": "新任大統領就任",
+      "altivernativeHeadline": "ブラジルの政治動向",
+      "author": null,
+      "keywords": ["ウェンセスラウ・ブラス", "大統領就任", "政治"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "送金額の配分法",
+      "altivernativeHeadline": "ブラジルから送られた資金の都道府縣別分布",
+      "author": null,
+      "keywords": ["送金", "移民", "福岡県", "熊本県", "広島県"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "Analysis"
+    },
+    {
+      "headline": "五百リールの着弾",
+      "altivernativeHeadline": "リオ日和に寄せる",
+      "author": null,
+      "keywords": ["リオデジャネイロ", "事件", "治安"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "借款一オ一萬弗の成立",
+      "altivernativeHeadline": "サンパウロ市の経済施策",
+      "author": null,
+      "keywords": ["借款", "経済", "サンパウロ市"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "損害賠償二十コントス",
+      "altivernativeHeadline": "鉄道事故の判決",
+      "author": null,
+      "keywords": ["鉄道事故", "損害賠償", "裁判"],
+      "dateline": null,
+      "articleSection": "内外雑報",
+      "inLanguage": "ja",
+      "genre": "News"
+    },
+    {
+      "headline": "聖市物価表",
+      "altivernativeHeadline": null,
+      "author": null,
+      "keywords": ["物価", "サンパウロ", "市場価格", "米", "豆", "砂糖"],
+      "dateline": null,
+      "articleSection": "経済",
+      "inLanguage": "ja",
+      "genre": "Report"
+    }
+  ],
+  "advertisements": [
+    {
+      "name": "西野嘉市",
+      "description": "醤油、味噌、酒などの醸造および販売。サンパウロ市トリニダーデ街。",
+      "keywords": ["醸造", "醤油", "味噌", "西野嘉市"],
+      "publisher": "西野嘉市",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "齋藤時計修理處",
+      "description": "時計の修理および販売。迅速丁寧をモットーとする。サンパウロ市コンデ・デ・サルゼダス街。",
+      "keywords": ["時計修理", "時計販売", "サンパウロ"],
+      "publisher": "齋藤時計修理處",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "月見亭",
+      "description": "旅館および和洋御料理。サンパウロ市コンデ・デ・サルゼダス街。",
+      "keywords": ["旅館", "和食", "洋食", "日本料理"],
+      "publisher": "月見亭",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "小野田清蔵",
+      "description": "日本雑貨、西洋傘、玩具などの直輸入商。サンパウロ市セニョール・ドス・パッソス街。",
+      "keywords": ["雑貨", "直輸入", "日本商品"],
+      "publisher": "小野田清蔵",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "M. IDEGUCHI",
+      "description": "輸出入卸商。サンパウロ市内の拠点。",
+      "keywords": ["輸出入", "貿易"],
+      "publisher": "M. IDEGUCHI",
+      "inLanguage": "en/ja"
+    },
+    {
+      "name": "出口商會",
+      "description": "輸出入卸商。店主：出口峰一郎。サンパウロ市。",
+      "keywords": ["貿易", "卸売"],
+      "publisher": "出口商會",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "遠澤商店 / 竹印醤油",
+      "description": "竹印醤油の販売および各種雑貨の取り扱い。サンパウロ市モーカ街。",
+      "keywords": ["醤油", "雑貨", "竹印"],
+      "publisher": "遠澤商店",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "遠藤常八郎",
+      "description": "マル西印徳用手販薬、諸雑貨の販売。バウル方面への出張販売。サンパウロ市。",
+      "keywords": ["薬", "雑貨", "バウル"],
+      "publisher": "遠藤常八郎",
+      "inLanguage": "ja"
+    },
+    {
+      "name": "FUJISAKI COMP. (藤崎商會)",
+      "description": "日本品卸および小売。雑貨、清酒、醤油など。サンパウロ市サンベント街。",
+      "keywords": ["日本品", "清酒", "雑貨"],
+      "publisher": "藤崎商會",
+      "inLanguage": "en/ja"
+    },
+    {
+      "name": "木藤商會",
+      "description": "日本金雨醤、味噌、醤油、漬物などの製造販売。サンパウロ市コンデ・デ・サルゼダス街。",
+      "keywords": ["醤油", "味噌", "漬物", "日本食"],
+      "publisher": "木藤商會",
+      "inLanguage": "ja"
+    }
+  ],
+  "creativeWorks": [
+    {
+      "name": "寫眞撮影（石井一歩）",
+      "author": "石井一歩",
+      "keywords": ["写真", "ポートレート", "出張撮影"],
+      "description": "市内外の出張撮影サービスと写真印画の価格表（名刺判、手札判など）。サンパウロ市。",
+      "inLanguage": "ja"
+    }
+  ]
+}
+```

@@ -1,0 +1,7187 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            2118,
+            424
+          ],
+          [
+            2118,
+            494
+          ],
+          [
+            2171,
+            424
+          ],
+          [
+            2171,
+            494
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "伯",
+        "isTextline": "true",
+        "confidence": 0.527
+      },
+      {
+        "boundingBox": [
+          [
+            1991,
+            429
+          ],
+          [
+            1991,
+            494
+          ],
+          [
+            2043,
+            429
+          ],
+          [
+            2043,
+            494
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "刻",
+        "isTextline": "true",
+        "confidence": 0.546
+      },
+      {
+        "boundingBox": [
+          [
+            1859,
+            428
+          ],
+          [
+            1859,
+            494
+          ],
+          [
+            1912,
+            428
+          ],
+          [
+            1912,
+            494
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "西",
+        "isTextline": "true",
+        "confidence": 0.537
+      },
+      {
+        "boundingBox": [
+          [
+            1730,
+            428
+          ],
+          [
+            1730,
+            498
+          ],
+          [
+            1785,
+            428
+          ],
+          [
+            1785,
+            498
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "記籍",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            3025,
+            631
+          ],
+          [
+            3025,
+            947
+          ],
+          [
+            3067,
+            631
+          ],
+          [
+            3067,
+            947
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "読者と記者",
+        "isTextline": "true",
+        "confidence": 0.706
+      },
+      {
+        "boundingBox": [
+          [
+            2992,
+            581
+          ],
+          [
+            2992,
+            994
+          ],
+          [
+            3022,
+            581
+          ],
+          [
+            3022,
+            994
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "己巳巳巳巳巳巳巳巳巳巳巳巳巳巳巳巳巳巳巳巳",
+        "isTextline": "true",
+        "confidence": 0.535
+      },
+      {
+        "boundingBox": [
+          [
+            3038,
+            1634
+          ],
+          [
+            3038,
+            2187
+          ],
+          [
+            3080,
+            1634
+          ],
+          [
+            3080,
+            2187
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "まつて以来三年間に亜米利加が貿易",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            3034,
+            2157
+          ],
+          [
+            3034,
+            3307
+          ],
+          [
+            3082,
+            2157
+          ],
+          [
+            3082,
+            3307
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "種痘者、重症マラリアラリアンド」一般に痘或ハ痘",
+        "isTextline": "true",
+        "confidence": 0.727
+      },
+      {
+        "boundingBox": [
+          [
+            3014,
+            1118
+          ],
+          [
+            3014,
+            1634
+          ],
+          [
+            3091,
+            1118
+          ],
+          [
+            3091,
+            1634
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "戦後の準備に就て",
+        "isTextline": "true",
+        "confidence": 0.75
+      },
+      {
+        "boundingBox": [
+          [
+            2987,
+            1632
+          ],
+          [
+            2987,
+            2185
+          ],
+          [
+            3027,
+            1632
+          ],
+          [
+            3027,
+            2185
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "の上に於て輸出超過として計上致し",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2982,
+            2162
+          ],
+          [
+            2982,
+            3308
+          ],
+          [
+            3027,
+            2162
+          ],
+          [
+            3027,
+            3308
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "狀か重い事と症状が一定してない事症マラリアを打乗つて置くか或は治",
+        "isTextline": "true",
+        "confidence": 0.666
+      },
+      {
+        "boundingBox": [
+          [
+            3011,
+            3548
+          ],
+          [
+            3011,
+            3949
+          ],
+          [
+            3066,
+            3548
+          ],
+          [
+            3066,
+            3949
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "東京電報。東京",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            2936,
+            516
+          ],
+          [
+            2936,
+            1093
+          ],
+          [
+            2976,
+            516
+          ],
+          [
+            2976,
+            1093
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "記者足下、貴社は我々の為めに「読",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2947,
+            1203
+          ],
+          [
+            2947,
+            1522
+          ],
+          [
+            3000,
+            1203
+          ],
+          [
+            3000,
+            1522
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "……吾人の覚悟……………………………………………………………………………………………………………一一、…一一一一…一…",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            2937,
+            1634
+          ],
+          [
+            2937,
+            2190
+          ],
+          [
+            2975,
+            1634
+          ],
+          [
+            2975,
+            2190
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "て居りまする數が五十億八千百万弗",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            2927,
+            2190
+          ],
+          [
+            2927,
+            3285
+          ],
+          [
+            2970,
+            2190
+          ],
+          [
+            2970,
+            3285
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "熱の持続時間が永い事などは前の軽療不完全な為めに病毒が身體内に深",
+        "isTextline": "true",
+        "confidence": 0.648
+      },
+      {
+        "boundingBox": [
+          [
+            2885,
+            514
+          ],
+          [
+            2885,
+            1088
+          ],
+          [
+            2925,
+            514
+          ],
+          [
+            2925,
+            1088
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "者と記者」と云ふ一欄を設けて我々",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            2885,
+            1637
+          ],
+          [
+            2885,
+            2187
+          ],
+          [
+            2925,
+            1637
+          ],
+          [
+            2925,
+            2187
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "即ち我貨幣に致しまして百一億六千",
+        "isTextline": "true",
+        "confidence": 0.795
+      },
+      {
+        "boundingBox": [
+          [
+            2884,
+            1085
+          ],
+          [
+            2884,
+            1651
+          ],
+          [
+            2924,
+            1085
+          ],
+          [
+            2924,
+            1651
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "戦の損害の例として土地の調べを",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            2877,
+            2171
+          ],
+          [
+            2877,
+            3308
+          ],
+          [
+            2919,
+            2171
+          ],
+          [
+            2919,
+            3308
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "症と變つた點である、最初の悪震、",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            2916,
+            3392
+          ],
+          [
+            2916,
+            3998
+          ],
+          [
+            2976,
+            3392
+          ],
+          [
+            2976,
+            3998
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "●宮・家の兩師團長",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            2858,
+            3569
+          ],
+          [
+            2858,
+            4014
+          ],
+          [
+            2905,
+            3569
+          ],
+          [
+            2905,
+            4014
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "同所平癒、三年",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2836,
+            1075
+          ],
+          [
+            2836,
+            1650
+          ],
+          [
+            2873,
+            1075
+          ],
+          [
+            2873,
+            1650
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "致して見たのでありますが独逸、塡",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            2835,
+            517
+          ],
+          [
+            2835,
+            1092
+          ],
+          [
+            2873,
+            517
+          ],
+          [
+            2873,
+            1092
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "と記者、我々と社会とを結びつけて",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2835,
+            1644
+          ],
+          [
+            2835,
+            2187
+          ],
+          [
+            2873,
+            1644
+          ],
+          [
+            2873,
+            2187
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "二百万円といふものが此三ヶ年間亜",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            2826,
+            2194
+          ],
+          [
+            2826,
+            3289
+          ],
+          [
+            2867,
+            2194
+          ],
+          [
+            2867,
+            3289
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "戦慄なども餘り著明でなく、比較的別時には全くマラリアで無い様な症",
+        "isTextline": "true",
+        "confidence": 0.633
+      },
+      {
+        "boundingBox": [
+          [
+            2785,
+            514
+          ],
+          [
+            2785,
+            1095
+          ],
+          [
+            2822,
+            514
+          ],
+          [
+            2822,
+            1095
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "下さつたことを裏心嬉しく思います",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            2784,
+            1076
+          ],
+          [
+            2784,
+            1655
+          ],
+          [
+            2822,
+            1076
+          ],
+          [
+            2822,
+            1655
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "地利の所謂同盟軍が今日迄古領を致す",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            2783,
+            1642
+          ],
+          [
+            2783,
+            2186
+          ],
+          [
+            2821,
+            1642
+          ],
+          [
+            2821,
+            2186
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "米利加が外国に対して輸出の上に於",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            2776,
+            2168
+          ],
+          [
+            2776,
+            3306
+          ],
+          [
+            2817,
+            2168
+          ],
+          [
+            2817,
+            3306
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "が高い熱が出る汗の出る事は割合に少狀を呈する事もある。不定期に再発",
+        "isTextline": "true",
+        "confidence": 0.635
+      },
+      {
+        "boundingBox": [
+          [
+            2797,
+            3288
+          ],
+          [
+            2797,
+            4049
+          ],
+          [
+            2839,
+            3288
+          ],
+          [
+            2839,
+            4049
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "陸軍高級大更に陸軍高級大更に発表せらたるが久週宮、",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            2733,
+            513
+          ],
+          [
+            2733,
+            1095
+          ],
+          [
+            2772,
+            513
+          ],
+          [
+            2772,
+            1095
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "我々は農園に於て種々辛苦移民の基",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2733,
+            1073
+          ],
+          [
+            2733,
+            1652
+          ],
+          [
+            2772,
+            1073
+          ],
+          [
+            2772,
+            1652
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "して居る所の土地是は仏蘭西にもあ",
+        "isTextline": "true",
+        "confidence": 0.815
+      },
+      {
+        "boundingBox": [
+          [
+            2734,
+            1634
+          ],
+          [
+            2734,
+            2197
+          ],
+          [
+            2771,
+            1634
+          ],
+          [
+            2771,
+            2197
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "て勝つて居ります高であります。又",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2725,
+            2171
+          ],
+          [
+            2725,
+            3308
+          ],
+          [
+            2766,
+            2171
+          ],
+          [
+            2766,
+            3308
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "く衰弱の状がひどい。往々苦悶、充して大抵中等等貧貧血が現はれ鬱魔が",
+        "isTextline": "true",
+        "confidence": 0.618
+      },
+      {
+        "boundingBox": [
+          [
+            2744,
+            3286
+          ],
+          [
+            2744,
+            3811
+          ],
+          [
+            2780,
+            3286
+          ],
+          [
+            2780,
+            3811
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "将に御陞進師団長に進ませらる。",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2683,
+            1083
+          ],
+          [
+            2683,
+            1633
+          ],
+          [
+            2722,
+            1083
+          ],
+          [
+            2722,
+            1633
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "りまするし、白耳義は勿論塞爾維、",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            2682,
+            521
+          ],
+          [
+            2682,
+            1084
+          ],
+          [
+            2720,
+            521
+          ],
+          [
+            2720,
+            1084
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "礎を固むべく努力して居るが是は軍",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            2682,
+            1644
+          ],
+          [
+            2682,
+            2185
+          ],
+          [
+            2720,
+            1644
+          ],
+          [
+            2720,
+            2185
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "亜米利加の銀行の力が段々殖えまし",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            2703,
+            3560
+          ],
+          [
+            2703,
+            3957
+          ],
+          [
+            2739,
+            3560
+          ],
+          [
+            2739,
+            3957
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "陸軍少将大動位",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            2667,
+            3554
+          ],
+          [
+            2667,
+            4052
+          ],
+          [
+            2704,
+            3554
+          ],
+          [
+            2704,
+            4052
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "大同近衛歩兵第一旅團長",
+        "isTextline": "true",
+        "confidence": 0.685
+      },
+      {
+        "boundingBox": [
+          [
+            2633,
+            524
+          ],
+          [
+            2633,
+            1081
+          ],
+          [
+            2669,
+            524
+          ],
+          [
+            2669,
+            1081
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "に自己の利益の為めのみではない、",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            2634,
+            1081
+          ],
+          [
+            2634,
+            1647
+          ],
+          [
+            2670,
+            1081
+          ],
+          [
+            2670,
+            1647
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "羅馬尼、黒山国もありますが最も大",
+        "isTextline": "true",
+        "confidence": 0.793
+      },
+      {
+        "boundingBox": [
+          [
+            2632,
+            1644
+          ],
+          [
+            2632,
+            2187
+          ],
+          [
+            2669,
+            1644
+          ],
+          [
+            2669,
+            2187
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "て或は預金でありますとか或は其他",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            2579,
+            1082
+          ],
+          [
+            2579,
+            1641
+          ],
+          [
+            2615,
+            1082
+          ],
+          [
+            2615,
+            1641
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "なる地面は露西亜でありまして、此",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            2577,
+            519
+          ],
+          [
+            2577,
+            1086
+          ],
+          [
+            2615,
+            519
+          ],
+          [
+            2615,
+            1086
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "出来得るならば我が同胞の此の地に",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2577,
+            1643
+          ],
+          [
+            2577,
+            2183
+          ],
+          [
+            2616,
+            1643
+          ],
+          [
+            2616,
+            2183
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "銀行の資力と致しまして百六十億弗",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            2614,
+            3284
+          ],
+          [
+            2614,
+            3910
+          ],
+          [
+            2662,
+            3284
+          ],
+          [
+            2662,
+            3910
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "任陸軍中将第十五師団",
+        "isTextline": "true",
+        "confidence": 0.808
+      },
+      {
+        "boundingBox": [
+          [
+            2573,
+            3559
+          ],
+          [
+            2573,
+            3951
+          ],
+          [
+            2609,
+            3559
+          ],
+          [
+            2609,
+            3951
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "同陸軍少将大動位",
+        "isTextline": "true",
+        "confidence": 0.741
+      },
+      {
+        "boundingBox": [
+          [
+            2526,
+            516
+          ],
+          [
+            2526,
+            1094
+          ],
+          [
+            2564,
+            516
+          ],
+          [
+            2564,
+            1094
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "発展する上に幾分の貢献を為さんこ",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2526,
+            1077
+          ],
+          [
+            2526,
+            1653
+          ],
+          [
+            2565,
+            1077
+          ],
+          [
+            2565,
+            1653
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "諸国の土地にして独壊軍が古領を致",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2526,
+            1643
+          ],
+          [
+            2526,
+            2183
+          ],
+          [
+            2564,
+            1643
+          ],
+          [
+            2564,
+            2183
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "即ち今年の三月五日の調が百六十億",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2524,
+            2186
+          ],
+          [
+            2524,
+            2739
+          ],
+          [
+            2562,
+            2186
+          ],
+          [
+            2562,
+            2739
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "が下かつた時の疲労衰弱も一層著し",
+        "isTextline": "true",
+        "confidence": 0.544
+      },
+      {
+        "boundingBox": [
+          [
+            2523,
+            2728
+          ],
+          [
+            2523,
+            3303
+          ],
+          [
+            2560,
+            2728
+          ],
+          [
+            2560,
+            3303
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "様な事もある。胃膓が弱くなり顔や",
+        "isTextline": "true",
+        "confidence": 0.609
+      },
+      {
+        "boundingBox": [
+          [
+            2538,
+            3560
+          ],
+          [
+            2538,
+            3964
+          ],
+          [
+            2573,
+            3560
+          ],
+          [
+            2573,
+            3964
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "歩兵第一旅団長三",
+        "isTextline": "true",
+        "confidence": 0.664
+      },
+      {
+        "boundingBox": [
+          [
+            2476,
+            516
+          ],
+          [
+            2476,
+            1094
+          ],
+          [
+            2513,
+            516
+          ],
+          [
+            2513,
+            1094
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "とを望むからである。然る。然るに僕の近",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2475,
+            1630
+          ],
+          [
+            2475,
+            2193
+          ],
+          [
+            2512,
+            1630
+          ],
+          [
+            2512,
+            2193
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "弗といふものを今日有つて居る、之",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2472,
+            1072
+          ],
+          [
+            2472,
+            1652
+          ],
+          [
+            2510,
+            1072
+          ],
+          [
+            2510,
+            1652
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "して居ります面積が十六万二千方唄一巻",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            2469,
+            2178
+          ],
+          [
+            2469,
+            2754
+          ],
+          [
+            2509,
+            2178
+          ],
+          [
+            2509,
+            2754
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "く一回の発作丈けで起つ事が出来ぬ",
+        "isTextline": "true",
+        "confidence": 0.579
+      },
+      {
+        "boundingBox": [
+          [
+            2468,
+            2718
+          ],
+          [
+            2468,
+            3302
+          ],
+          [
+            2506,
+            2718
+          ],
+          [
+            2506,
+            3302
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "手足に浮腫が来たり肺腫が来たり肺病等にも罹り",
+        "isTextline": "true",
+        "confidence": 0.603
+      },
+      {
+        "boundingBox": [
+          [
+            2485,
+            3275
+          ],
+          [
+            2485,
+            3954
+          ],
+          [
+            2534,
+            3275
+          ],
+          [
+            2534,
+            3954
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "任陸軍中将補第十六師団",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2545,
+            3983
+          ],
+          [
+            2545,
+            4160
+          ],
+          [
+            2597,
+            3983
+          ],
+          [
+            2597,
+            4160
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "守正",
+        "isTextline": "true",
+        "confidence": 0.667
+      },
+      {
+        "boundingBox": [
+          [
+            2425,
+            512
+          ],
+          [
+            2425,
+            1097
+          ],
+          [
+            2464,
+            512
+          ],
+          [
+            2464,
+            1097
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "◯遂に居る同胞中、伯人の見て尤も不",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            2424,
+            1632
+          ],
+          [
+            2424,
+            2194
+          ],
+          [
+            2461,
+            1632
+          ],
+          [
+            2461,
+            2194
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "を一昨年の戦争開始当時に比較する",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            2422,
+            1081
+          ],
+          [
+            2422,
+            1640
+          ],
+          [
+            2459,
+            1081
+          ],
+          [
+            2459,
+            1640
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "十六万二千方畔と云ふ地面が既に敵",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            2419,
+            2186
+          ],
+          [
+            2419,
+            2740
+          ],
+          [
+            2457,
+            2186
+          ],
+          [
+            2457,
+            2740
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "様になる場合も往々ある発作期間が",
+        "isTextline": "true",
+        "confidence": 0.634
+      },
+      {
+        "boundingBox": [
+          [
+            2417,
+            2731
+          ],
+          [
+            2417,
+            3297
+          ],
+          [
+            2457,
+            2731
+          ],
+          [
+            2457,
+            3297
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "易き状態となる。心臓病を惹き起し",
+        "isTextline": "true",
+        "confidence": 0.63
+      },
+      {
+        "boundingBox": [
+          [
+            2374,
+            517
+          ],
+          [
+            2374,
+            1091
+          ],
+          [
+            2412,
+            517
+          ],
+          [
+            2412,
+            1091
+          ]
+        ],
+        "id": 67,
+        "isVertical": "true",
+        "text": "快とし野蛮と思ふ肌を顕はすことを",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2372,
+            1081
+          ],
+          [
+            2372,
+            1639
+          ],
+          [
+            2409,
+            1081
+          ],
+          [
+            2409,
+            1639
+          ]
+        ],
+        "id": 68,
+        "isVertical": "true",
+        "text": "国に古領せられて居る。十六万二千",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            2374,
+            1643
+          ],
+          [
+            2374,
+            2187
+          ],
+          [
+            2413,
+            1643
+          ],
+          [
+            2413,
+            2187
+          ]
+        ],
+        "id": 69,
+        "isVertical": "true",
+        "text": "と九十九億千九百万弗、即ち百億弗",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            2369,
+            2179
+          ],
+          [
+            2369,
+            2743
+          ],
+          [
+            2407,
+            2179
+          ],
+          [
+            2407,
+            2743
+          ]
+        ],
+        "id": 70,
+        "isVertical": "true",
+        "text": "永くて反対に中休みの期間が短かい",
+        "isTextline": "true",
+        "confidence": 0.718
+      },
+      {
+        "boundingBox": [
+          [
+            2368,
+            2727
+          ],
+          [
+            2368,
+            3303
+          ],
+          [
+            2406,
+            2727
+          ],
+          [
+            2406,
+            3303
+          ]
+        ],
+        "id": 71,
+        "isVertical": "true",
+        "text": "たりする。身體中一として故障を起",
+        "isTextline": "true",
+        "confidence": 0.725
+      },
+      {
+        "boundingBox": [
+          [
+            2413,
+            3390
+          ],
+          [
+            2413,
+            3930
+          ],
+          [
+            2466,
+            3390
+          ],
+          [
+            2466,
+            3930
+          ]
+        ],
+        "id": 72,
+        "isVertical": "true",
+        "text": "●關西地方の暴風",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            2368,
+            3695
+          ],
+          [
+            2368,
+            4163
+          ],
+          [
+            2406,
+            3695
+          ],
+          [
+            2406,
+            4163
+          ]
+        ],
+        "id": 73,
+        "isVertical": "true",
+        "text": "兵庫。和歌山。四国甚だし",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            2323,
+            516
+          ],
+          [
+            2323,
+            1092
+          ],
+          [
+            2362,
+            516
+          ],
+          [
+            2362,
+            1092
+          ]
+        ],
+        "id": 74,
+        "isVertical": "true",
+        "text": "平気でやつて居る者がある。人の見",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            2323,
+            1640
+          ],
+          [
+            2323,
+            2189
+          ],
+          [
+            2360,
+            1640
+          ],
+          [
+            2360,
+            2189
+          ]
+        ],
+        "id": 75,
+        "isVertical": "true",
+        "text": "から銀行の力が付いて居るのであり",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            2320,
+            1081
+          ],
+          [
+            2320,
+            1640
+          ],
+          [
+            2358,
+            1081
+          ],
+          [
+            2358,
+            1640
+          ]
+        ],
+        "id": 76,
+        "isVertical": "true",
+        "text": "方理と云ふものは余程是は大きなも",
+        "isTextline": "true",
+        "confidence": 0.796
+      },
+      {
+        "boundingBox": [
+          [
+            2274,
+            517
+          ],
+          [
+            2274,
+            1091
+          ],
+          [
+            2311,
+            517
+          ],
+          [
+            2311,
+            1091
+          ]
+        ],
+        "id": 77,
+        "isVertical": "true",
+        "text": "て居る前で皮膚をあらはすことは近",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            2270,
+            1081
+          ],
+          [
+            2270,
+            1640
+          ],
+          [
+            2308,
+            1081
+          ],
+          [
+            2308,
+            1640
+          ]
+        ],
+        "id": 78,
+        "isVertical": "true",
+        "text": "ので甚だ不祥な例でありますが我国",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            2286,
+            1643
+          ],
+          [
+            2286,
+            1733
+          ],
+          [
+            2316,
+            1643
+          ],
+          [
+            2316,
+            1733
+          ]
+        ],
+        "id": 79,
+        "isVertical": "true",
+        "text": "ます。",
+        "isTextline": "true",
+        "confidence": 0.626
+      },
+      {
+        "boundingBox": [
+          [
+            2223,
+            515
+          ],
+          [
+            2223,
+            1093
+          ],
+          [
+            2261,
+            515
+          ],
+          [
+            2261,
+            1093
+          ]
+        ],
+        "id": 80,
+        "isVertical": "true",
+        "text": "来我が日本に於ても八釜しく言はれ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            2219,
+            1082
+          ],
+          [
+            2219,
+            1642
+          ],
+          [
+            2255,
+            1082
+          ],
+          [
+            2255,
+            1642
+          ]
+        ],
+        "id": 81,
+        "isVertical": "true",
+        "text": "の本土から四国九国北海道を合せま",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            2172,
+            515
+          ],
+          [
+            2172,
+            1089
+          ],
+          [
+            2210,
+            515
+          ],
+          [
+            2210,
+            1089
+          ]
+        ],
+        "id": 82,
+        "isVertical": "true",
+        "text": "て居ることで、又人間として恥ずべ",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            2169,
+            1077
+          ],
+          [
+            2169,
+            1647
+          ],
+          [
+            2205,
+            1077
+          ],
+          [
+            2205,
+            1647
+          ]
+        ],
+        "id": 83,
+        "isVertical": "true",
+        "text": "しても是はまだ十四万何千方聖であ",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            2194,
+            1724
+          ],
+          [
+            2194,
+            2099
+          ],
+          [
+            2247,
+            1724
+          ],
+          [
+            2247,
+            2099
+          ]
+        ],
+        "id": 84,
+        "isVertical": "true",
+        "text": "衛生講話全講話全講話",
+        "isTextline": "true",
+        "confidence": 0.783
+      },
+      {
+        "boundingBox": [
+          [
+            2119,
+            515
+          ],
+          [
+            2119,
+            1094
+          ],
+          [
+            2156,
+            515
+          ],
+          [
+            2156,
+            1094
+          ]
+        ],
+        "id": 85,
+        "isVertical": "true",
+        "text": "きことであるのに膚を出すと云へば",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            2118,
+            1082
+          ],
+          [
+            2118,
+            1641
+          ],
+          [
+            2155,
+            1082
+          ],
+          [
+            2155,
+            1641
+          ]
+        ],
+        "id": 86,
+        "isVertical": "true",
+        "text": "りますから、それから比較致しまし",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            2121,
+            1798
+          ],
+          [
+            2121,
+            2166
+          ],
+          [
+            2157,
+            1798
+          ],
+          [
+            2157,
+            2166
+          ]
+        ],
+        "id": 87,
+        "isVertical": "true",
+        "text": "医師高岡専太郎述",
+        "isTextline": "true",
+        "confidence": 0.848
+      },
+      {
+        "boundingBox": [
+          [
+            2317,
+            2184
+          ],
+          [
+            2317,
+            2741
+          ],
+          [
+            2356,
+            2184
+          ],
+          [
+            2356,
+            2741
+          ]
+        ],
+        "id": 88,
+        "isVertical": "true",
+        "text": "のであるから危険の程度も想像され",
+        "isTextline": "true",
+        "confidence": 0.756
+      },
+      {
+        "boundingBox": [
+          [
+            2315,
+            2728
+          ],
+          [
+            2315,
+            3305
+          ],
+          [
+            2354,
+            2728
+          ],
+          [
+            2354,
+            3305
+          ]
+        ],
+        "id": 89,
+        "isVertical": "true",
+        "text": "さぬ処の様である。不治の腦脊體病",
+        "isTextline": "true",
+        "confidence": 0.743
+      },
+      {
+        "boundingBox": [
+          [
+            2306,
+            3271
+          ],
+          [
+            2306,
+            4420
+          ],
+          [
+            2353,
+            3271
+          ],
+          [
+            2353,
+            4420
+          ]
+        ],
+        "id": 90,
+        "isVertical": "true",
+        "text": "一般若二三日以前より始まりたる関所地方の暴風雨は尚未だ己まず人畜の被害",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            2268,
+            2186
+          ],
+          [
+            2268,
+            2738
+          ],
+          [
+            2304,
+            2186
+          ],
+          [
+            2304,
+            2738
+          ]
+        ],
+        "id": 91,
+        "isVertical": "true",
+        "text": "るのである。仮令キニーネで治療す。",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            2265,
+            2727
+          ],
+          [
+            2265,
+            3303
+          ],
+          [
+            2303,
+            2727
+          ],
+          [
+            2303,
+            3303
+          ]
+        ],
+        "id": 92,
+        "isVertical": "true",
+        "text": "さては盲目になつた実例さへありま",
+        "isTextline": "true",
+        "confidence": 0.779
+      },
+      {
+        "boundingBox": [
+          [
+            2251,
+            3269
+          ],
+          [
+            2251,
+            4420
+          ],
+          [
+            2296,
+            3269
+          ],
+          [
+            2296,
+            4420
+          ]
+        ],
+        "id": 93,
+        "isVertical": "true",
+        "text": "にして、頗る大にして特に面したる地方に甚だる地方に甚だしく四国、和歌山",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2216,
+            2725
+          ],
+          [
+            2216,
+            3304
+          ],
+          [
+            2252,
+            2725
+          ],
+          [
+            2252,
+            3304
+          ]
+        ],
+        "id": 94,
+        "isVertical": "true",
+        "text": "す。何んと恐ろしいものではありま",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            2217,
+            2185
+          ],
+          [
+            2217,
+            2740
+          ],
+          [
+            2254,
+            2185
+          ],
+          [
+            2254,
+            2740
+          ]
+        ],
+        "id": 95,
+        "isVertical": "true",
+        "text": "る場合でも軽症の如く一回の投薬で",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            2198,
+            3287
+          ],
+          [
+            2198,
+            4221
+          ],
+          [
+            2240,
+            3287
+          ],
+          [
+            2240,
+            4221
+          ]
+        ],
+        "id": 96,
+        "isVertical": "true",
+        "text": "等は損害大なりとの報あり政府は目下詳細取調中へ八月五日)",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            2166,
+            2178
+          ],
+          [
+            2166,
+            2748
+          ],
+          [
+            2204,
+            2178
+          ],
+          [
+            2204,
+            2748
+          ]
+        ],
+        "id": 97,
+        "isVertical": "true",
+        "text": "解熱する様な事は殆んど無い。三日",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            2164,
+            2728
+          ],
+          [
+            2164,
+            3302
+          ],
+          [
+            2202,
+            2728
+          ],
+          [
+            2202,
+            3302
+          ]
+        ],
+        "id": 98,
+        "isVertical": "true",
+        "text": "せぬか。この病気は最初の油断から",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            2116,
+            2187
+          ],
+          [
+            2116,
+            2744
+          ],
+          [
+            2151,
+            2187
+          ],
+          [
+            2151,
+            2744
+          ]
+        ],
+        "id": 99,
+        "isVertical": "true",
+        "text": "目毎に発作を反復する場合が多いの",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2114,
+            2734
+          ],
+          [
+            2114,
+            3294
+          ],
+          [
+            2150,
+            2734
+          ],
+          [
+            2150,
+            3294
+          ]
+        ],
+        "id": 100,
+        "isVertical": "true",
+        "text": "来るのであるから初めの治療が最も",
+        "isTextline": "true",
+        "confidence": 0.835
+      },
+      {
+        "boundingBox": [
+          [
+            2127,
+            3376
+          ],
+          [
+            2127,
+            4082
+          ],
+          [
+            2182,
+            3376
+          ],
+          [
+            2182,
+            4082
+          ]
+        ],
+        "id": 101,
+        "isVertical": "true",
+        "text": "●帝国議会議事堂新築案成る",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            2066,
+            516
+          ],
+          [
+            2066,
+            1088
+          ],
+          [
+            2105,
+            516
+          ],
+          [
+            2105,
+            1088
+          ]
+        ],
+        "id": 102,
+        "isVertical": "true",
+        "text": "野蛮と思ふ伯人環視の中で不注意に",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            2065,
+            1082
+          ],
+          [
+            2065,
+            1639
+          ],
+          [
+            2103,
+            1082
+          ],
+          [
+            2103,
+            1639
+          ]
+        ],
+        "id": 103,
+        "isVertical": "true",
+        "text": "て一万二三千万方唖程広さか広いの",
+        "isTextline": "true",
+        "confidence": 0.864
+      },
+      {
+        "boundingBox": [
+          [
+            2062,
+            1693
+          ],
+          [
+            2062,
+            2078
+          ],
+          [
+            2105,
+            1693
+          ],
+          [
+            2105,
+            2078
+          ]
+        ],
+        "id": 104,
+        "isVertical": "true",
+        "text": "◯マラリアの徴候",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            2065,
+            2184
+          ],
+          [
+            2065,
+            2745
+          ],
+          [
+            2102,
+            2184
+          ],
+          [
+            2102,
+            2745
+          ]
+        ],
+        "id": 105,
+        "isVertical": "true",
+        "text": "であるが時には熱の下りきらぬ中に",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            2064,
+            3293
+          ],
+          [
+            2064,
+            4392
+          ],
+          [
+            2109,
+            3293
+          ],
+          [
+            2109,
+            4392
+          ]
+        ],
+        "id": 106,
+        "isVertical": "true",
+        "text": "帝国議会議事堂は旧式なる建物にて外観の振はざるは勿論内部も不整頓",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            2063,
+            2733
+          ],
+          [
+            2063,
+            3300
+          ],
+          [
+            2101,
+            2733
+          ],
+          [
+            2101,
+            3300
+          ]
+        ],
+        "id": 107,
+        "isVertical": "true",
+        "text": "肝要であります。其完全な治療法及",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            2018,
+            517
+          ],
+          [
+            2018,
+            1091
+          ],
+          [
+            2056,
+            517
+          ],
+          [
+            2056,
+            1091
+          ]
+        ],
+        "id": 108,
+        "isVertical": "true",
+        "text": "も平気で行水を使つたり腰巻一つで",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            2017,
+            1080
+          ],
+          [
+            2017,
+            1642
+          ],
+          [
+            2052,
+            1080
+          ],
+          [
+            2052,
+            1642
+          ]
+        ],
+        "id": 109,
+        "isVertical": "true",
+        "text": "である。夫程広いのであります。是",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            2015,
+            2184
+          ],
+          [
+            2015,
+            2748
+          ],
+          [
+            2052,
+            2184
+          ],
+          [
+            2052,
+            2748
+          ]
+        ],
+        "id": 110,
+        "isVertical": "true",
+        "text": "次の熱發作が來るのでチブスと想は",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            2009,
+            2732
+          ],
+          [
+            2009,
+            3111
+          ],
+          [
+            2044,
+            2732
+          ],
+          [
+            2044,
+            3111
+          ]
+        ],
+        "id": 111,
+        "isVertical": "true",
+        "text": "豫防法は次は述べる。豫防法は述べる。",
+        "isTextline": "true",
+        "confidence": 0.751
+      },
+      {
+        "boundingBox": [
+          [
+            2008,
+            1663
+          ],
+          [
+            2008,
+            2184
+          ],
+          [
+            2047,
+            1663
+          ],
+          [
+            2047,
+            2184
+          ]
+        ],
+        "id": 112,
+        "isVertical": "true",
+        "text": "マラリア原虫は人體内に這入つて",
+        "isTextline": "true",
+        "confidence": 0.843
+      },
+      {
+        "boundingBox": [
+          [
+            2009,
+            3299
+          ],
+          [
+            2009,
+            4387
+          ],
+          [
+            2053,
+            3299
+          ],
+          [
+            2053,
+            4387
+          ]
+        ],
+        "id": 113,
+        "isVertical": "true",
+        "text": "にて従来新築案も再々問題となりしが愈々今回該案完成し建築費に二千",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1967,
+            516
+          ],
+          [
+            1967,
+            1090
+          ],
+          [
+            2004,
+            516
+          ],
+          [
+            2004,
+            1090
+          ]
+        ],
+        "id": 114,
+        "isVertical": "true",
+        "text": "水汲に出たりする者があるに至つて",
+        "isTextline": "true",
+        "confidence": 0.777
+      },
+      {
+        "boundingBox": [
+          [
+            1965,
+            1078
+          ],
+          [
+            1965,
+            1642
+          ],
+          [
+            2001,
+            1078
+          ],
+          [
+            2001,
+            1642
+          ]
+        ],
+        "id": 115,
+        "isVertical": "true",
+        "text": "は独逸、換地利軍が古領致して居る",
+        "isTextline": "true",
+        "confidence": 0.84
+      },
+      {
+        "boundingBox": [
+          [
+            1915,
+            515
+          ],
+          [
+            1915,
+            1095
+          ],
+          [
+            1954,
+            515
+          ],
+          [
+            1954,
+            1095
+          ]
+        ],
+        "id": 116,
+        "isVertical": "true",
+        "text": "は同胞の体面上且つ社会風教の上か",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            1914,
+            1082
+          ],
+          [
+            1914,
+            1641
+          ],
+          [
+            1951,
+            1082
+          ],
+          [
+            1951,
+            1641
+          ]
+        ],
+        "id": 117,
+        "isVertical": "true",
+        "text": "のでありますが尚聯合軍の方でも多",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1865,
+            516
+          ],
+          [
+            1865,
+            1100
+          ],
+          [
+            1903,
+            516
+          ],
+          [
+            1903,
+            1100
+          ]
+        ],
+        "id": 118,
+        "isVertical": "true",
+        "text": "ら黙つて居る訳には行かん、殊に是",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            1864,
+            1078
+          ],
+          [
+            1864,
+            1646
+          ],
+          [
+            1900,
+            1078
+          ],
+          [
+            1900,
+            1646
+          ]
+        ],
+        "id": 119,
+        "isVertical": "true",
+        "text": "小古領して居る地面がありますから",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1965,
+            2180
+          ],
+          [
+            1965,
+            2744
+          ],
+          [
+            2001,
+            2180
+          ],
+          [
+            2001,
+            2744
+          ]
+        ],
+        "id": 120,
+        "isVertical": "true",
+        "text": "れる場合もある。発作を度々ずると",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1957,
+            1655
+          ],
+          [
+            1957,
+            2192
+          ],
+          [
+            1996,
+            1655
+          ],
+          [
+            1996,
+            2192
+          ]
+        ],
+        "id": 121,
+        "isVertical": "true",
+        "text": "五日乃至三週間位経過して原虫が",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1914,
+            2176
+          ],
+          [
+            1914,
+            2744
+          ],
+          [
+            1951,
+            2176
+          ],
+          [
+            1951,
+            2744
+          ]
+        ],
+        "id": 122,
+        "isVertical": "true",
+        "text": "遂には重き貧血を惹き貧血を惹き貧血を惹き彼起しだん〳〵",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            1907,
+            1656
+          ],
+          [
+            1907,
+            2194
+          ],
+          [
+            1945,
+            1656
+          ],
+          [
+            1945,
+            2194
+          ]
+        ],
+        "id": 123,
+        "isVertical": "true",
+        "text": "一定数に殖へた處で發病するので",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1929,
+            2854
+          ],
+          [
+            1929,
+            3151
+          ],
+          [
+            1975,
+            2854
+          ],
+          [
+            1975,
+            3151
+          ]
+        ],
+        "id": 124,
+        "isVertical": "true",
+        "text": "日本近信",
+        "isTextline": "true",
+        "confidence": 0.804
+      },
+      {
+        "boundingBox": [
+          [
+            1857,
+            1656
+          ],
+          [
+            1857,
+            2112
+          ],
+          [
+            1893,
+            1656
+          ],
+          [
+            1893,
+            2112
+          ]
+        ],
+        "id": 125,
+        "isVertical": "true",
+        "text": "此期間が即ち潜伏期である。",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            1863,
+            2182
+          ],
+          [
+            1863,
+            2747
+          ],
+          [
+            1900,
+            2182
+          ],
+          [
+            1900,
+            2747
+          ]
+        ],
+        "id": 126,
+        "isVertical": "true",
+        "text": "心臟衰弱なども起つて来る治療法不",
+        "isTextline": "true",
+        "confidence": 0.902
+      },
+      {
+        "boundingBox": [
+          [
+            1859,
+            2750
+          ],
+          [
+            1859,
+            3239
+          ],
+          [
+            1899,
+            2750
+          ],
+          [
+            1899,
+            3239
+          ]
+        ],
+        "id": 127,
+        "isVertical": "true",
+        "text": "我が将卒への英国勘章交附",
+        "isTextline": "true",
+        "confidence": 0.85
+      },
+      {
+        "boundingBox": [
+          [
+            1954,
+            3269
+          ],
+          [
+            1954,
+            4416
+          ],
+          [
+            1999,
+            3269
+          ],
+          [
+            1999,
+            4416
+          ]
+        ],
+        "id": 128,
+        "isVertical": "true",
+        "text": "万円を投じ新築を為すべく次期の帝国議会に右鍾貨家を提出すべく発表",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1920,
+            3289
+          ],
+          [
+            1920,
+            3535
+          ],
+          [
+            1954,
+            3289
+          ],
+          [
+            1954,
+            3535
+          ]
+        ],
+        "id": 129,
+        "isVertical": "true",
+        "text": "せりへ八月六日)",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            1853,
+            3394
+          ],
+          [
+            1853,
+            4088
+          ],
+          [
+            1908,
+            3394
+          ],
+          [
+            1908,
+            4088
+          ]
+        ],
+        "id": 130,
+        "isVertical": "true",
+        "text": "●音羽艦は遂に伊勢湾に沈没",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1815,
+            517
+          ],
+          [
+            1815,
+            1099
+          ],
+          [
+            1852,
+            517
+          ],
+          [
+            1852,
+            1099
+          ]
+        ],
+        "id": 131,
+        "isVertical": "true",
+        "text": "から暑さが増して着物と親しまなく",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            1812,
+            1083
+          ],
+          [
+            1812,
+            1642
+          ],
+          [
+            1850,
+            1083
+          ],
+          [
+            1850,
+            1642
+          ]
+        ],
+        "id": 132,
+        "isVertical": "true",
+        "text": "之を調べて見ると、是は僅かで三萬",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            1806,
+            1643
+          ],
+          [
+            1806,
+            2176
+          ],
+          [
+            1846,
+            1643
+          ],
+          [
+            1846,
+            2176
+          ]
+        ],
+        "id": 133,
+        "isVertical": "true",
+        "text": "――――――――――――――――――――――――――――――――――――――――",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1811,
+            2178
+          ],
+          [
+            1811,
+            2745
+          ],
+          [
+            1850,
+            2178
+          ],
+          [
+            1850,
+            2745
+          ]
+        ],
+        "id": 134,
+        "isVertical": "true",
+        "text": "完全であれば慢性マラリアになる事",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1806,
+            2735
+          ],
+          [
+            1806,
+            3286
+          ],
+          [
+            1845,
+            2735
+          ],
+          [
+            1845,
+            3286
+          ]
+        ],
+        "id": 135,
+        "isVertical": "true",
+        "text": "英国ジヨージ陛下には英国運送船ト",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            1790,
+            3287
+          ],
+          [
+            1790,
+            4390
+          ],
+          [
+            1836,
+            3287
+          ],
+          [
+            1836,
+            4390
+          ]
+        ],
+        "id": 136,
+        "isVertical": "true",
+        "text": "濃客の為め伊勢湾大王崎に坐候したる二等遥洋艦音羽は引揚の見込なき",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1764,
+            519
+          ],
+          [
+            1764,
+            1090
+          ],
+          [
+            1801,
+            519
+          ],
+          [
+            1801,
+            1090
+          ]
+        ],
+        "id": 137,
+        "isVertical": "true",
+        "text": "なつて来るとどんな醜態を演じ出し",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            1762,
+            1082
+          ],
+          [
+            1762,
+            1640
+          ],
+          [
+            1798,
+            1082
+          ],
+          [
+            1798,
+            1640
+          ]
+        ],
+        "id": 138,
+        "isVertical": "true",
+        "text": "方唯両方合せますと云ふと先づ以て",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1748,
+            1639
+          ],
+          [
+            1748,
+            2179
+          ],
+          [
+            1790,
+            1639
+          ],
+          [
+            1790,
+            2179
+          ]
+        ],
+        "id": 139,
+        "isVertical": "true",
+        "text": "微として全体倦怠、頭痛、眩暈、耳、単、耳形耳、耳、耳、耳、耳、耳、耳、耳、耳、耳、耳、耳、耳",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1713,
+            520
+          ],
+          [
+            1713,
+            1096
+          ],
+          [
+            1752,
+            520
+          ],
+          [
+            1752,
+            1096
+          ]
+        ],
+        "id": 140,
+        "isVertical": "true",
+        "text": "て来るかも知れない。どうか裸體党",
+        "isTextline": "true",
+        "confidence": 0.806
+      },
+      {
+        "boundingBox": [
+          [
+            1710,
+            1085
+          ],
+          [
+            1710,
+            1641
+          ],
+          [
+            1747,
+            1085
+          ],
+          [
+            1747,
+            1641
+          ]
+        ],
+        "id": 141,
+        "isVertical": "true",
+        "text": "二十万方埋と云ふものが互に敵国に",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1699,
+            1633
+          ],
+          [
+            1699,
+            2183
+          ],
+          [
+            1737,
+            1633
+          ],
+          [
+            1737,
+            2183
+          ]
+        ],
+        "id": 142,
+        "isVertical": "true",
+        "text": "情あり、嗚鳴などがあり次に悪寒又は戦慄があ",
+        "isTextline": "true",
+        "confidence": 0.896
+      },
+      {
+        "boundingBox": [
+          [
+            1756,
+            2736
+          ],
+          [
+            1756,
+            3297
+          ],
+          [
+            1794,
+            2736
+          ],
+          [
+            1794,
+            3297
+          ]
+        ],
+        "id": 143,
+        "isVertical": "true",
+        "text": "ランシルパニヤ号カ地中海で独逸潜",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            1758,
+            2181
+          ],
+          [
+            1758,
+            2744
+          ],
+          [
+            1795,
+            2181
+          ],
+          [
+            1795,
+            2744
+          ]
+        ],
+        "id": 144,
+        "isVertical": "true",
+        "text": "は軽症と同じであるが各臓器の害を",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1734,
+            3274
+          ],
+          [
+            1734,
+            4410
+          ],
+          [
+            1778,
+            3274
+          ],
+          [
+            1778,
+            4410
+          ]
+        ],
+        "id": 145,
+        "isVertical": "true",
+        "text": "より放乗と決し船内の要部だけ引揚たるが船体は遂に海底に沈没したり",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1705,
+            2184
+          ],
+          [
+            1705,
+            2751
+          ],
+          [
+            1744,
+            2184
+          ],
+          [
+            1744,
+            2751
+          ]
+        ],
+        "id": 146,
+        "isVertical": "true",
+        "text": "蒙むる事は尚甚しいので大いに注意",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            1703,
+            2733
+          ],
+          [
+            1703,
+            3293
+          ],
+          [
+            1743,
+            2733
+          ],
+          [
+            1743,
+            3293
+          ]
+        ],
+        "id": 147,
+        "isVertical": "true",
+        "text": "航海航海航の為めに撃沈せられた際勇敢に",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            1696,
+            3294
+          ],
+          [
+            1696,
+            3469
+          ],
+          [
+            1735,
+            3294
+          ],
+          [
+            1735,
+            3469
+          ]
+        ],
+        "id": 148,
+        "isVertical": "true",
+        "text": "八月七日",
+        "isTextline": "true",
+        "confidence": 0.797
+      },
+      {
+        "boundingBox": [
+          [
+            1659,
+            2186
+          ],
+          [
+            1659,
+            2526
+          ],
+          [
+            1692,
+            2186
+          ],
+          [
+            1692,
+            2526
+          ]
+        ],
+        "id": 149,
+        "isVertical": "true",
+        "text": "を要するものであるものであるものである。",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            1659,
+            1081
+          ],
+          [
+            1659,
+            1638
+          ],
+          [
+            1697,
+            1081
+          ],
+          [
+            1697,
+            1638
+          ]
+        ],
+        "id": 150,
+        "isVertical": "true",
+        "text": "古領されて居る面積であります。随",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1658,
+            519
+          ],
+          [
+            1658,
+            1094
+          ],
+          [
+            1696,
+            519
+          ],
+          [
+            1696,
+            1094
+          ]
+        ],
+        "id": 151,
+        "isVertical": "true",
+        "text": "『妾の途中、過去は、過去は各は欲は",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            1648,
+            1633
+          ],
+          [
+            1648,
+            2188
+          ],
+          [
+            1686,
+            1633
+          ],
+          [
+            1686,
+            2188
+          ]
+        ],
+        "id": 152,
+        "isVertical": "true",
+        "text": "つて三十九度から四十一度位の熱が",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            1654,
+            2732
+          ],
+          [
+            1654,
+            3297
+          ],
+          [
+            1691,
+            2732
+          ],
+          [
+            1691,
+            3297
+          ]
+        ],
+        "id": 153,
+        "isVertical": "true",
+        "text": "英国將卒救助の為めに働いた我か艦",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            1608,
+            514
+          ],
+          [
+            1608,
+            1098
+          ],
+          [
+            1646,
+            514
+          ],
+          [
+            1646,
+            1098
+          ]
+        ],
+        "id": 154,
+        "isVertical": "true",
+        "text": "自分の為め人の為め社会の為めに皮",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            1608,
+            1084
+          ],
+          [
+            1608,
+            1639
+          ],
+          [
+            1645,
+            1084
+          ],
+          [
+            1645,
+            1639
+          ]
+        ],
+        "id": 155,
+        "isVertical": "true",
+        "text": "分大きな土地が敵国に古領せられて",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1605,
+            2178
+          ],
+          [
+            1605,
+            2751
+          ],
+          [
+            1645,
+            2178
+          ],
+          [
+            1645,
+            2751
+          ]
+        ],
+        "id": 156,
+        "isVertical": "true",
+        "text": "○アラス、アンス、悪性マラリア熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱帯熱",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            1603,
+            2731
+          ],
+          [
+            1603,
+            3297
+          ],
+          [
+            1641,
+            2731
+          ],
+          [
+            1641,
+            3297
+          ]
+        ],
+        "id": 157,
+        "isVertical": "true",
+        "text": "艇将卒の功労を認められ十官七名下",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1598,
+            1628
+          ],
+          [
+            1598,
+            2193
+          ],
+          [
+            1637,
+            1628
+          ],
+          [
+            1637,
+            2193
+          ]
+        ],
+        "id": 158,
+        "isVertical": "true",
+        "text": "出る。時には寝語を云ふ様な事もあ",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1623,
+            3392
+          ],
+          [
+            1623,
+            3997
+          ],
+          [
+            1678,
+            3392
+          ],
+          [
+            1678,
+            3997
+          ]
+        ],
+        "id": 159,
+        "isVertical": "true",
+        "text": "●米國特使危害陰謀",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            1556,
+            511
+          ],
+          [
+            1556,
+            1099
+          ],
+          [
+            1595,
+            511
+          ],
+          [
+            1595,
+            1099
+          ]
+        ],
+        "id": 160,
+        "isVertical": "true",
+        "text": "府を顕はさない様に注意して貰いた",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            1553,
+            1075
+          ],
+          [
+            1553,
+            1643
+          ],
+          [
+            1591,
+            1075
+          ],
+          [
+            1591,
+            1643
+          ]
+        ],
+        "id": 161,
+        "isVertical": "true",
+        "text": "居りますから此結果思半ばに過ぎる",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            1551,
+            2176
+          ],
+          [
+            1551,
+            2751
+          ],
+          [
+            1590,
+            2176
+          ],
+          [
+            1590,
+            2751
+          ]
+        ],
+        "id": 162,
+        "isVertical": "true",
+        "text": "つて起る一種で前者に比べて尚一層！",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1551,
+            2728
+          ],
+          [
+            1551,
+            3301
+          ],
+          [
+            1590,
+            2728
+          ],
+          [
+            1590,
+            3301
+          ]
+        ],
+        "id": 163,
+        "isVertical": "true",
+        "text": "士以下二十名に動章を下賜せられた",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            1547,
+            1634
+          ],
+          [
+            1547,
+            2180
+          ],
+          [
+            1584,
+            1634
+          ],
+          [
+            1584,
+            2180
+          ]
+        ],
+        "id": 164,
+        "isVertical": "true",
+        "text": "り、小児だと疼驚る事が往々ある事",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1569,
+            3674
+          ],
+          [
+            1569,
+            4220
+          ],
+          [
+            1615,
+            3674
+          ],
+          [
+            1615,
+            4220
+          ]
+        ],
+        "id": 165,
+        "isVertical": "true",
+        "text": "ルート一行危く難を免る",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            1506,
+            513
+          ],
+          [
+            1506,
+            1097
+          ],
+          [
+            1544,
+            513
+          ],
+          [
+            1544,
+            1097
+          ]
+        ],
+        "id": 166,
+        "isVertical": "true",
+        "text": "い。其れに着いと云つても我々の居！",
+        "isTextline": "true",
+        "confidence": 0.844
+      },
+      {
+        "boundingBox": [
+          [
+            1504,
+            1081
+          ],
+          [
+            1504,
+            1640
+          ],
+          [
+            1540,
+            1081
+          ],
+          [
+            1540,
+            1640
+          ]
+        ],
+        "id": 167,
+        "isVertical": "true",
+        "text": "と申上げて宜からうと思ふのであり",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1496,
+            1634
+          ],
+          [
+            1496,
+            2183
+          ],
+          [
+            1534,
+            1634
+          ],
+          [
+            1534,
+            2183
+          ]
+        ],
+        "id": 168,
+        "isVertical": "true",
+        "text": "数時間の後に沢山の汗が出て熱が急",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1515,
+            3296
+          ],
+          [
+            1515,
+            4383
+          ],
+          [
+            1560,
+            3296
+          ],
+          [
+            1560,
+            4383
+          ]
+        ],
+        "id": 169,
+        "isVertical": "true",
+        "text": "西比利亞方面よりの旅客の談話に據れば米国特使ルート西比利亜旅行中",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            1498,
+            2738
+          ],
+          [
+            1498,
+            3296
+          ],
+          [
+            1535,
+            2738
+          ],
+          [
+            1535,
+            3296
+          ]
+        ],
+        "id": 170,
+        "isVertical": "true",
+        "text": "るが英國海軍少将監督るが英國海軍少將パラードマルタ提",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1500,
+            2187
+          ],
+          [
+            1500,
+            2746
+          ],
+          [
+            1539,
+            2187
+          ],
+          [
+            1539,
+            2746
+          ]
+        ],
+        "id": 171,
+        "isVertical": "true",
+        "text": "劇烈である。時には慢性マラリアか",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            1463,
+            3267
+          ],
+          [
+            1463,
+            4416
+          ],
+          [
+            1508,
+            3267
+          ],
+          [
+            1508,
+            4416
+          ]
+        ],
+        "id": 172,
+        "isVertical": "true",
+        "text": "無政府主義者はピアトカ停車場に於て特使の乗車を察発破壊し之を暗殺",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1455,
+            520
+          ],
+          [
+            1455,
+            1083
+          ],
+          [
+            1493,
+            520
+          ],
+          [
+            1493,
+            1083
+          ]
+        ],
+        "id": 173,
+        "isVertical": "true",
+        "text": "る伯刺西爾の天地は左まで堪へられ",
+        "isTextline": "true",
+        "confidence": 0.836
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            2184
+          ],
+          [
+            1451,
+            2746
+          ],
+          [
+            1489,
+            2184
+          ],
+          [
+            1489,
+            2746
+          ]
+        ],
+        "id": 174,
+        "isVertical": "true",
+        "text": "ら突然に変じて来る事もある。百人",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1452,
+            1077
+          ],
+          [
+            1452,
+            1640
+          ],
+          [
+            1490,
+            1077
+          ],
+          [
+            1490,
+            1640
+          ]
+        ],
+        "id": 175,
+        "isVertical": "true",
+        "text": "ます。即ち大半は不生産的に是が使",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            1445,
+            1636
+          ],
+          [
+            1445,
+            2186
+          ],
+          [
+            1484,
+            1636
+          ],
+          [
+            1484,
+            2186
+          ]
+        ],
+        "id": 176,
+        "isVertical": "true",
+        "text": "に下がる拾度湯上りの様に病人はが",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1446,
+            2734
+          ],
+          [
+            1446,
+            3296
+          ],
+          [
+            1486,
+            2734
+          ],
+          [
+            1486,
+            3296
+          ]
+        ],
+        "id": 177,
+        "isVertical": "true",
+        "text": "督は右勘章を捧持して海軍省に出頭",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            1405,
+            518
+          ],
+          [
+            1405,
+            1080
+          ],
+          [
+            1443,
+            518
+          ],
+          [
+            1443,
+            1080
+          ]
+        ],
+        "id": 178,
+        "isVertical": "true",
+        "text": "ぬ程の暑さでもない。なにも布子一",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            1403,
+            1077
+          ],
+          [
+            1403,
+            1632
+          ],
+          [
+            1438,
+            1077
+          ],
+          [
+            1438,
+            1632
+          ]
+        ],
+        "id": 179,
+        "isVertical": "true",
+        "text": "用せられて居るのでありますから、",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1395,
+            1634
+          ],
+          [
+            1395,
+            2183
+          ],
+          [
+            1433,
+            1634
+          ],
+          [
+            1433,
+            2183
+          ]
+        ],
+        "id": 180,
+        "isVertical": "true",
+        "text": "つかりし多くは直くは直く熟睡する。醒め",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1399,
+            2185
+          ],
+          [
+            1399,
+            2745
+          ],
+          [
+            1438,
+            2185
+          ],
+          [
+            1438,
+            2745
+          ]
+        ],
+        "id": 181,
+        "isVertical": "true",
+        "text": "此病気に罹ると二十人から八十人位",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            1399,
+            2738
+          ],
+          [
+            1399,
+            2998
+          ],
+          [
+            1434,
+            2738
+          ],
+          [
+            1434,
+            2998
+          ]
+        ],
+        "id": 182,
+        "isVertical": "true",
+        "text": "其旨伝達された。",
+        "isTextline": "true",
+        "confidence": 0.753
+      },
+      {
+        "boundingBox": [
+          [
+            1414,
+            3270
+          ],
+          [
+            1414,
+            4412
+          ],
+          [
+            1458,
+            3270
+          ],
+          [
+            1458,
+            4412
+          ]
+        ],
+        "id": 183,
+        "isVertical": "true",
+        "text": "せんと計りたる陰謀間は特使列車の通過過を見計ひ橋上に放火したるが早",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1353,
+            515
+          ],
+          [
+            1353,
+            1088
+          ],
+          [
+            1392,
+            515
+          ],
+          [
+            1392,
+            1088
+          ]
+        ],
+        "id": 184,
+        "isVertical": "true",
+        "text": "枚肌につけたからと云つてどれ丈け",
+        "isTextline": "true",
+        "confidence": 0.842
+      },
+      {
+        "boundingBox": [
+          [
+            1351,
+            1075
+          ],
+          [
+            1351,
+            1637
+          ],
+          [
+            1388,
+            1075
+          ],
+          [
+            1388,
+            1637
+          ]
+        ],
+        "id": 185,
+        "isVertical": "true",
+        "text": "それだけ農業の上に於ても工業の上",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1349,
+            2185
+          ],
+          [
+            1349,
+            2741
+          ],
+          [
+            1386,
+            2185
+          ],
+          [
+            1386,
+            2741
+          ]
+        ],
+        "id": 186,
+        "isVertical": "true",
+        "text": "迄は必ず死亡する恐しい病症である",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            1344,
+            1634
+          ],
+          [
+            1344,
+            2186
+          ],
+          [
+            1382,
+            1634
+          ],
+          [
+            1382,
+            2186
+          ]
+        ],
+        "id": 187,
+        "isVertical": "true",
+        "text": "た際には大変爽快を感ずるものであ",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            1325,
+            2758
+          ],
+          [
+            1325,
+            3227
+          ],
+          [
+            1362,
+            2758
+          ],
+          [
+            1362,
+            3227
+          ]
+        ],
+        "id": 188,
+        "isVertical": "true",
+        "text": "○日本の金貨鋳造も記録破り",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            1302,
+            515
+          ],
+          [
+            1302,
+            1096
+          ],
+          [
+            1342,
+            515
+          ],
+          [
+            1342,
+            1096
+          ]
+        ],
+        "id": 189,
+        "isVertical": "true",
+        "text": "暑からう、暑いと思へば裸體でも暑に",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            1299,
+            1072
+          ],
+          [
+            1299,
+            1644
+          ],
+          [
+            1338,
+            1072
+          ],
+          [
+            1338,
+            1644
+          ]
+        ],
+        "id": 190,
+        "isVertical": "true",
+        "text": "に於ても即ち生産上に於て非常な損",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1289,
+            1636
+          ],
+          [
+            1289,
+            2185
+          ],
+          [
+            1329,
+            1636
+          ],
+          [
+            1329,
+            2185
+          ]
+        ],
+        "id": 191,
+        "isVertical": "true",
+        "text": "る。これから間歌期と云ふて病気の",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            1251,
+            523
+          ],
+          [
+            1251,
+            1093
+          ],
+          [
+            1291,
+            523
+          ],
+          [
+            1291,
+            1093
+          ]
+        ],
+        "id": 192,
+        "isVertical": "true",
+        "text": "状、そこは気の持ち様一つで如何様",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            1250,
+            1075
+          ],
+          [
+            1250,
+            1641
+          ],
+          [
+            1287,
+            1075
+          ],
+          [
+            1287,
+            1641
+          ]
+        ],
+        "id": 193,
+        "isVertical": "true",
+        "text": "失を受けて居ると申して宜からうと",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1238,
+            1630
+          ],
+          [
+            1238,
+            2184
+          ],
+          [
+            1277,
+            1630
+          ],
+          [
+            1277,
+            2184
+          ]
+        ],
+        "id": 194,
+        "isVertical": "true",
+        "text": "中休みがあり、治療せずに打壊せずに打乗つて",
+        "isTextline": "true",
+        "confidence": 0.901
+      },
+      {
+        "boundingBox": [
+          [
+            1294,
+            2187
+          ],
+          [
+            1294,
+            2743
+          ],
+          [
+            1332,
+            2187
+          ],
+          [
+            1332,
+            2743
+          ]
+        ],
+        "id": 195,
+        "isVertical": "true",
+        "text": "種類は色々であるが次に大略を述る",
+        "isTextline": "true",
+        "confidence": 0.909
+      },
+      {
+        "boundingBox": [
+          [
+            1283,
+            2734
+          ],
+          [
+            1283,
+            3282
+          ],
+          [
+            1319,
+            2734
+          ],
+          [
+            1319,
+            3282
+          ]
+        ],
+        "id": 196,
+        "isVertical": "true",
+        "text": "對外貿易は順調続きで戰前三才く六",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1244,
+            2185
+          ],
+          [
+            1244,
+            2742
+          ],
+          [
+            1282,
+            2185
+          ],
+          [
+            1282,
+            2742
+          ]
+        ],
+        "id": 197,
+        "isVertical": "true",
+        "text": "一、虎列刺或は赤痢性マラリア、マ",
+        "isTextline": "true",
+        "confidence": 0.86
+      },
+      {
+        "boundingBox": [
+          [
+            1242,
+            2731
+          ],
+          [
+            1242,
+            3292
+          ],
+          [
+            1276,
+            2731
+          ],
+          [
+            1276,
+            3292
+          ]
+        ],
+        "id": 198,
+        "isVertical": "true",
+        "text": "千の正貨で五オクの上を越して行く",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1363,
+            3301
+          ],
+          [
+            1363,
+            4339
+          ],
+          [
+            1406,
+            3301
+          ],
+          [
+            1406,
+            4339
+          ]
+        ],
+        "id": 199,
+        "isVertical": "true",
+        "text": "くも肉報達したるを以て発車を遅延する事三十時間に及び橋梁の了",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1310,
+            3292
+          ],
+          [
+            1310,
+            4229
+          ],
+          [
+            1351,
+            3292
+          ],
+          [
+            1351,
+            4229
+          ]
+        ],
+        "id": 200,
+        "isVertical": "true",
+        "text": "理成るを待ち發車せんとするや陰謀側は更にピアトカ驛の會で",
+        "isTextline": "true",
+        "confidence": 0.858
+      },
+      {
+        "boundingBox": [
+          [
+            1259,
+            3289
+          ],
+          [
+            1259,
+            4174
+          ],
+          [
+            1303,
+            3289
+          ],
+          [
+            1303,
+            4174
+          ]
+        ],
+        "id": 201,
+        "isVertical": "true",
+        "text": "に放火し火炎忽ち三列車に延焼し特使乗車亦た危急の狀に",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1197,
+            528
+          ],
+          [
+            1197,
+            1087
+          ],
+          [
+            1237,
+            528
+          ],
+          [
+            1237,
+            1087
+          ]
+        ],
+        "id": 202,
+        "isVertical": "true",
+        "text": "にもなる。一人の失態は万人の迷惑",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            1198,
+            1075
+          ],
+          [
+            1198,
+            1642
+          ],
+          [
+            1237,
+            1075
+          ],
+          [
+            1237,
+            1642
+          ]
+        ],
+        "id": 203,
+        "isVertical": "true",
+        "text": "思ふのであります。斯の如く先づ簡",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1188,
+            1630
+          ],
+          [
+            1188,
+            2190
+          ],
+          [
+            1226,
+            1630
+          ],
+          [
+            1226,
+            2190
+          ]
+        ],
+        "id": 204,
+        "isVertical": "true",
+        "text": "置けば前の様に三日目或は四日目毎",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            1147,
+            525
+          ],
+          [
+            1147,
+            1077
+          ],
+          [
+            1185,
+            525
+          ],
+          [
+            1185,
+            1077
+          ]
+        ],
+        "id": 205,
+        "isVertical": "true",
+        "text": "寵妾豪どうか自他を尊重する意味に於て肌",
+        "isTextline": "true",
+        "confidence": 0.799
+      },
+      {
+        "boundingBox": [
+          [
+            1148,
+            1072
+          ],
+          [
+            1148,
+            1642
+          ],
+          [
+            1186,
+            1072
+          ],
+          [
+            1186,
+            1642
+          ]
+        ],
+        "id": 206,
+        "isVertical": "true",
+        "text": "單な二三の例を申上げて如何に此戦",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1136,
+            1633
+          ],
+          [
+            1136,
+            2189
+          ],
+          [
+            1176,
+            1633
+          ],
+          [
+            1176,
+            2189
+          ]
+        ],
+        "id": 207,
+        "isVertical": "true",
+        "text": "に軽然たる病徴を繰り返へすもので",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1094,
+            524
+          ],
+          [
+            1094,
+            1078
+          ],
+          [
+            1135,
+            524
+          ],
+          [
+            1135,
+            1078
+          ]
+        ],
+        "id": 208,
+        "isVertical": "true",
+        "text": "を顕すこと丈は止て貰たいへ九州生)",
+        "isTextline": "true",
+        "confidence": 0.788
+      },
+      {
+        "boundingBox": [
+          [
+            1090,
+            1074
+          ],
+          [
+            1090,
+            1642
+          ],
+          [
+            1131,
+            1074
+          ],
+          [
+            1131,
+            1642
+          ]
+        ],
+        "id": 209,
+        "isVertical": "true",
+        "text": "争の結果が害毒を各国の経済界に及",
+        "isTextline": "true",
+        "confidence": 0.869
+      },
+      {
+        "boundingBox": [
+          [
+            1086,
+            1631
+          ],
+          [
+            1086,
+            2186
+          ],
+          [
+            1123,
+            1631
+          ],
+          [
+            1123,
+            2186
+          ]
+        ],
+        "id": 210,
+        "isVertical": "true",
+        "text": "あるが時には数回の熱発作後自然に",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1046,
+            547
+          ],
+          [
+            1046,
+            1078
+          ],
+          [
+            1085,
+            547
+          ],
+          [
+            1085,
+            1078
+          ]
+        ],
+        "id": 211,
+        "isVertical": "true",
+        "text": "一日九州九州生の言ふ所至極最も、人とし",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            1042,
+            1076
+          ],
+          [
+            1042,
+            1640
+          ],
+          [
+            1079,
+            1076
+          ],
+          [
+            1079,
+            1640
+          ]
+        ],
+        "id": 212,
+        "isVertical": "true",
+        "text": "ぼして居るかと云ふことは言はずと",
+        "isTextline": "true",
+        "confidence": 0.867
+      },
+      {
+        "boundingBox": [
+          [
+            1037,
+            1631
+          ],
+          [
+            1037,
+            2191
+          ],
+          [
+            1074,
+            1631
+          ],
+          [
+            1074,
+            2191
+          ]
+        ],
+        "id": 213,
+        "isVertical": "true",
+        "text": "治癒つた様に見へる事があるも多く",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            997,
+            553
+          ],
+          [
+            997,
+            1076
+          ],
+          [
+            1035,
+            553
+          ],
+          [
+            1035,
+            1076
+          ]
+        ],
+        "id": 214,
+        "isVertical": "true",
+        "text": "て顕はす可からざる所を顕はして",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            991,
+            1074
+          ],
+          [
+            991,
+            1643
+          ],
+          [
+            1029,
+            1074
+          ],
+          [
+            1029,
+            1643
+          ]
+        ],
+        "id": 215,
+        "isVertical": "true",
+        "text": "明瞭なる訳でありますが。偖斯の如",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            986,
+            1633
+          ],
+          [
+            986,
+            2187
+          ],
+          [
+            1024,
+            1633
+          ],
+          [
+            1024,
+            2187
+          ]
+        ],
+        "id": 216,
+        "isVertical": "true",
+        "text": "は二三週間後に再発する。殊に四日",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1200,
+            2730
+          ],
+          [
+            1200,
+            3289
+          ],
+          [
+            1234,
+            2730
+          ],
+          [
+            1234,
+            3289
+          ]
+        ],
+        "id": 217,
+        "isVertical": "true",
+        "text": "借金國が一躍して債權國にならうと",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1194,
+            2204
+          ],
+          [
+            1194,
+            2739
+          ],
+          [
+            1230,
+            2204
+          ],
+          [
+            1230,
+            2739
+          ]
+        ],
+        "id": 218,
+        "isVertical": "true",
+        "text": "ラリア毒が主に腸を浸した場合で",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1210,
+            3291
+          ],
+          [
+            1210,
+            4150
+          ],
+          [
+            1251,
+            3291
+          ],
+          [
+            1251,
+            4150
+          ]
+        ],
+        "id": 219,
+        "isVertical": "true",
+        "text": "關士沈勇を以て事に處し巧みに特使乗車を風下より救へ",
+        "isTextline": "true",
+        "confidence": 0.873
+      },
+      {
+        "boundingBox": [
+          [
+            1143,
+            2206
+          ],
+          [
+            1143,
+            2741
+          ],
+          [
+            1180,
+            2206
+          ],
+          [
+            1180,
+            2741
+          ]
+        ],
+        "id": 220,
+        "isVertical": "true",
+        "text": "頭回の下痢血液便などと烈しき衰",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            1157,
+            2729
+          ],
+          [
+            1157,
+            3292
+          ],
+          [
+            1193,
+            2729
+          ],
+          [
+            1193,
+            3292
+          ]
+        ],
+        "id": 221,
+        "isVertical": "true",
+        "text": "云ふすばらしい景気なので外国から",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1157,
+            3287
+          ],
+          [
+            1157,
+            4107
+          ],
+          [
+            1200,
+            3287
+          ],
+          [
+            1200,
+            4107
+          ]
+        ],
+        "id": 222,
+        "isVertical": "true",
+        "text": "るを得たりと猶は一行西比利亞旅行中捕房独兵開放さ",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            1094,
+            2218
+          ],
+          [
+            1094,
+            2380
+          ],
+          [
+            1130,
+            2218
+          ],
+          [
+            1130,
+            2380
+          ]
+        ],
+        "id": 223,
+        "isVertical": "true",
+        "text": "弱が来る。",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            1113,
+            2729
+          ],
+          [
+            1113,
+            3294
+          ],
+          [
+            1149,
+            2729
+          ],
+          [
+            1149,
+            3294
+          ]
+        ],
+        "id": 224,
+        "isVertical": "true",
+        "text": "日本へ持つて入る正貨は日に月に増",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1109,
+            3282
+          ],
+          [
+            1109,
+            4087
+          ],
+          [
+            1149,
+            3282
+          ],
+          [
+            1149,
+            4087
+          ]
+        ],
+        "id": 225,
+        "isVertical": "true",
+        "text": "演説するを見て感概少かなからざりし如かりしとへて",
+        "isTextline": "true",
+        "confidence": 0.823
+      },
+      {
+        "boundingBox": [
+          [
+            1071,
+            2729
+          ],
+          [
+            1071,
+            3285
+          ],
+          [
+            1107,
+            2729
+          ],
+          [
+            1107,
+            3285
+          ]
+        ],
+        "id": 226,
+        "isVertical": "true",
+        "text": "加する一方て通貨は機会毎に流出す",
+        "isTextline": "true",
+        "confidence": 0.871
+      },
+      {
+        "boundingBox": [
+          [
+            1040,
+            2198
+          ],
+          [
+            1040,
+            2741
+          ],
+          [
+            1080,
+            2198
+          ],
+          [
+            1080,
+            2741
+          ]
+        ],
+        "id": 227,
+        "isVertical": "true",
+        "text": "二、昏睡性或は譫妄性と云ふのは主",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            1029,
+            2729
+          ],
+          [
+            1029,
+            3278
+          ],
+          [
+            1065,
+            2729
+          ],
+          [
+            1065,
+            3278
+          ]
+        ],
+        "id": 228,
+        "isVertical": "true",
+        "text": "るも金塊は直ぐ造幣局へ持込んで",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            990,
+            2202
+          ],
+          [
+            990,
+            2746
+          ],
+          [
+            1027,
+            2202
+          ],
+          [
+            1027,
+            2746
+          ]
+        ],
+        "id": 229,
+        "isVertical": "true",
+        "text": "に脳神経を侵された場合で腦膜炎",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            987,
+            2730
+          ],
+          [
+            987,
+            3292
+          ],
+          [
+            1023,
+            2730
+          ],
+          [
+            1023,
+            3292
+          ]
+        ],
+        "id": 230,
+        "isVertical": "true",
+        "text": "金貨に鑄潰すより昨年来当造幣局",
+        "isTextline": "true",
+        "confidence": 0.886
+      },
+      {
+        "boundingBox": [
+          [
+            1028,
+            3582
+          ],
+          [
+            1028,
+            4062
+          ],
+          [
+            1082,
+            3582
+          ],
+          [
+            1082,
+            4062
+          ]
+        ],
+        "id": 231,
+        "isVertical": "true",
+        "text": "紐育電報",
+        "isTextline": "true",
+        "confidence": 0.785
+      },
+      {
+        "boundingBox": [
+          [
+            943,
+            554
+          ],
+          [
+            943,
+            1088
+          ],
+          [
+            982,
+            554
+          ],
+          [
+            982,
+            1088
+          ]
+        ],
+        "id": 232,
+        "isVertical": "true",
+        "text": "顧みない者は文明人とは云ひ得な",
+        "isTextline": "true",
+        "confidence": 0.838
+      },
+      {
+        "boundingBox": [
+          [
+            939,
+            1077
+          ],
+          [
+            939,
+            1639
+          ],
+          [
+            980,
+            1077
+          ],
+          [
+            980,
+            1639
+          ]
+        ],
+        "id": 233,
+        "isVertical": "true",
+        "text": "く交戦国は何れも人命の上に於ても",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            934,
+            1633
+          ],
+          [
+            934,
+            2178
+          ],
+          [
+            974,
+            1633
+          ],
+          [
+            974,
+            2178
+          ]
+        ],
+        "id": 234,
+        "isVertical": "true",
+        "text": "熱は再発し易い傾向を持つて居る。",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            893,
+            561
+          ],
+          [
+            893,
+            1095
+          ],
+          [
+            933,
+            561
+          ],
+          [
+            933,
+            1095
+          ]
+        ],
+        "id": 235,
+        "isVertical": "true",
+        "text": "い。殊に伯刺西爾人の作つた社會",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            885,
+            1081
+          ],
+          [
+            885,
+            1639
+          ],
+          [
+            929,
+            1081
+          ],
+          [
+            929,
+            1639
+          ]
+        ],
+        "id": 236,
+        "isVertical": "true",
+        "text": "財産の上に於ても又生産力の上に於",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            882,
+            1634
+          ],
+          [
+            882,
+            2186
+          ],
+          [
+            921,
+            1634
+          ],
+          [
+            921,
+            2186
+          ]
+        ],
+        "id": 237,
+        "isVertical": "true",
+        "text": "三日熱原虫が二日続いて這入るか四",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            846,
+            561
+          ],
+          [
+            846,
+            1088
+          ],
+          [
+            884,
+            561
+          ],
+          [
+            884,
+            1088
+          ]
+        ],
+        "id": 238,
+        "isVertical": "true",
+        "text": "に飛込んで伯人の尤も嫌いな且つ",
+        "isTextline": "true",
+        "confidence": 0.812
+      },
+      {
+        "boundingBox": [
+          [
+            835,
+            1081
+          ],
+          [
+            835,
+            1641
+          ],
+          [
+            877,
+            1081
+          ],
+          [
+            877,
+            1641
+          ]
+        ],
+        "id": 239,
+        "isVertical": "true",
+        "text": "ても非常な損失を蒙りつゝあるのぞ",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            1635
+          ],
+          [
+            831,
+            2186
+          ],
+          [
+            872,
+            1635
+          ],
+          [
+            872,
+            2186
+          ]
+        ],
+        "id": 240,
+        "isVertical": "true",
+        "text": "日熱原虫を三日連続して輸入した場",
+        "isTextline": "true",
+        "confidence": 0.818
+      },
+      {
+        "boundingBox": [
+          [
+            794,
+            556
+          ],
+          [
+            794,
+            1091
+          ],
+          [
+            832,
+            556
+          ],
+          [
+            832,
+            1091
+          ]
+        ],
+        "id": 241,
+        "isVertical": "true",
+        "text": "不快に思ふ異風を露出するは宜し",
+        "isTextline": "true",
+        "confidence": 0.82
+      },
+      {
+        "boundingBox": [
+          [
+            786,
+            1082
+          ],
+          [
+            786,
+            1641
+          ],
+          [
+            830,
+            1082
+          ],
+          [
+            830,
+            1641
+          ]
+        ],
+        "id": 242,
+        "isVertical": "true",
+        "text": "あります。之に反して今日中立国で",
+        "isTextline": "true",
+        "confidence": 0.83
+      },
+      {
+        "boundingBox": [
+          [
+            782,
+            1630
+          ],
+          [
+            782,
+            2185
+          ],
+          [
+            819,
+            1630
+          ],
+          [
+            819,
+            2185
+          ]
+        ],
+        "id": 243,
+        "isVertical": "true",
+        "text": "合には毎日熱が出る様になる再発の",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            742,
+            555
+          ],
+          [
+            742,
+            1093
+          ],
+          [
+            782,
+            555
+          ],
+          [
+            782,
+            1093
+          ]
+        ],
+        "id": 244,
+        "isVertical": "true",
+        "text": "くない。若し今後斯の如き心得違",
+        "isTextline": "true",
+        "confidence": 0.733
+      },
+      {
+        "boundingBox": [
+          [
+            737,
+            1083
+          ],
+          [
+            737,
+            1641
+          ],
+          [
+            780,
+            1083
+          ],
+          [
+            780,
+            1641
+          ]
+        ],
+        "id": 245,
+        "isVertical": "true",
+        "text": "ありました所の亜米利加はどうであ",
+        "isTextline": "true",
+        "confidence": 0.846
+      },
+      {
+        "boundingBox": [
+          [
+            730,
+            1631
+          ],
+          [
+            730,
+            2191
+          ],
+          [
+            769,
+            1631
+          ],
+          [
+            769,
+            2191
+          ]
+        ],
+        "id": 246,
+        "isVertical": "true",
+        "text": "時は一體に病狀軽く持続時間も短か",
+        "isTextline": "true",
+        "confidence": 0.8
+      },
+      {
+        "boundingBox": [
+          [
+            692,
+            552
+          ],
+          [
+            692,
+            1083
+          ],
+          [
+            731,
+            552
+          ],
+          [
+            731,
+            1083
+          ]
+        ],
+        "id": 247,
+        "isVertical": "true",
+        "text": "ひの者があつたなら同胞連帶の責",
+        "isTextline": "true",
+        "confidence": 0.76
+      },
+      {
+        "boundingBox": [
+          [
+            688,
+            1086
+          ],
+          [
+            688,
+            1637
+          ],
+          [
+            730,
+            1086
+          ],
+          [
+            730,
+            1637
+          ]
+        ],
+        "id": 248,
+        "isVertical": "true",
+        "text": "るか、是は非常なる利益を収めて居",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            675,
+            1634
+          ],
+          [
+            675,
+            2190
+          ],
+          [
+            717,
+            1634
+          ],
+          [
+            717,
+            2190
+          ]
+        ],
+        "id": 249,
+        "isVertical": "true",
+        "text": "い。然し適当の治療を加へなかつた",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            640,
+            553
+          ],
+          [
+            640,
+            1083
+          ],
+          [
+            678,
+            553
+          ],
+          [
+            678,
+            1083
+          ]
+        ],
+        "id": 250,
+        "isVertical": "true",
+        "text": "任として嬌正し合はねばならぬ。",
+        "isTextline": "true",
+        "confidence": 0.771
+      },
+      {
+        "boundingBox": [
+          [
+            630,
+            1083
+          ],
+          [
+            630,
+            1626
+          ],
+          [
+            676,
+            1083
+          ],
+          [
+            676,
+            1626
+          ]
+        ],
+        "id": 251,
+        "isVertical": "true",
+        "text": "るのでありまして是亦諸君熟知のこ",
+        "isTextline": "true",
+        "confidence": 0.701
+      },
+      {
+        "boundingBox": [
+          [
+            624,
+            1634
+          ],
+          [
+            624,
+            2189
+          ],
+          [
+            664,
+            1634
+          ],
+          [
+            664,
+            2189
+          ]
+        ],
+        "id": 252,
+        "isVertical": "true",
+        "text": "場合には度々熱発作を反復す為めに",
+        "isTextline": "true",
+        "confidence": 0.732
+      },
+      {
+        "boundingBox": [
+          [
+            589,
+            556
+          ],
+          [
+            589,
+            1088
+          ],
+          [
+            628,
+            556
+          ],
+          [
+            628,
+            1088
+          ]
+        ],
+        "id": 253,
+        "isVertical": "true",
+        "text": "何事も確いことは他の耳目に触れ",
+        "isTextline": "true",
+        "confidence": 0.748
+      },
+      {
+        "boundingBox": [
+          [
+            574,
+            1630
+          ],
+          [
+            574,
+            2194
+          ],
+          [
+            615,
+            1630
+          ],
+          [
+            615,
+            2194
+          ]
+        ],
+        "id": 254,
+        "isVertical": "true",
+        "text": "各種の職器に色々な変化が起り難症",
+        "isTextline": "true",
+        "confidence": 0.528
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            551
+          ],
+          [
+            537,
+            1086
+          ],
+          [
+            581,
+            551
+          ],
+          [
+            581,
+            1086
+          ]
+        ],
+        "id": 255,
+        "isVertical": "true",
+        "text": "ない様に注意するが肝要ない様に注意",
+        "isTextline": "true",
+        "confidence": 0.649
+      },
+      {
+        "boundingBox": [
+          [
+            525,
+            1076
+          ],
+          [
+            525,
+            2064
+          ],
+          [
+            577,
+            1076
+          ],
+          [
+            577,
+            2064
+          ]
+        ],
+        "id": 256,
+        "isVertical": "true",
+        "text": "申上げて見ますと先づ以て此戦争初の優。性マラリ。アに移行する。",
+        "isTextline": "true",
+        "confidence": 0.528
+      },
+      {
+        "boundingBox": [
+          [
+            942,
+            2190
+          ],
+          [
+            942,
+            2522
+          ],
+          [
+            980,
+            2190
+          ],
+          [
+            980,
+            2522
+          ]
+        ],
+        "id": 257,
+        "isVertical": "true",
+        "text": "に似たものがある。",
+        "isTextline": "true",
+        "confidence": 0.791
+      },
+      {
+        "boundingBox": [
+          [
+            947,
+            2729
+          ],
+          [
+            947,
+            3293
+          ],
+          [
+            980,
+            2729
+          ],
+          [
+            980,
+            3293
+          ]
+        ],
+        "id": 258,
+        "isVertical": "true",
+        "text": "に於ける金貨鑄造高は同本位創つて",
+        "isTextline": "true",
+        "confidence": 0.89
+      },
+      {
+        "boundingBox": [
+          [
+            947,
+            3388
+          ],
+          [
+            947,
+            3996
+          ],
+          [
+            1002,
+            3388
+          ],
+          [
+            1002,
+            3996
+          ]
+        ],
+        "id": 259,
+        "isVertical": "true",
+        "text": "日本へ銅鉄輸出",
+        "isTextline": "true",
+        "confidence": 0.853
+      },
+      {
+        "boundingBox": [
+          [
+            907,
+            2723
+          ],
+          [
+            907,
+            3296
+          ],
+          [
+            943,
+            2723
+          ],
+          [
+            943,
+            3296
+          ]
+        ],
+        "id": 260,
+        "isVertical": "true",
+        "text": "以来の記録を示し居れり即ら最初の",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            887,
+            3277
+          ],
+          [
+            887,
+            3958
+          ],
+          [
+            928,
+            3277
+          ],
+          [
+            928,
+            3958
+          ]
+        ],
+        "id": 261,
+        "isVertical": "true",
+        "text": "事実として伝へらる所によれば日米兩国間によ",
+        "isTextline": "true",
+        "confidence": 0.856
+      },
+      {
+        "boundingBox": [
+          [
+            890,
+            2201
+          ],
+          [
+            890,
+            2734
+          ],
+          [
+            928,
+            2201
+          ],
+          [
+            928,
+            2734
+          ]
+        ],
+        "id": 262,
+        "isVertical": "true",
+        "text": "二、胃痛性マラリアと云ふて突然に",
+        "isTextline": "true",
+        "confidence": 0.862
+      },
+      {
+        "boundingBox": [
+          [
+            871,
+            2727
+          ],
+          [
+            871,
+            3290
+          ],
+          [
+            904,
+            2727
+          ],
+          [
+            904,
+            3290
+          ]
+        ],
+        "id": 263,
+        "isVertical": "true",
+        "text": "年の期治卅年には七千万円を新鑄し",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            838,
+            3278
+          ],
+          [
+            838,
+            3943
+          ],
+          [
+            877,
+            3278
+          ],
+          [
+            877,
+            3943
+          ]
+        ],
+        "id": 264,
+        "isVertical": "true",
+        "text": "定結を見たりと。右銅鉄は商船の建造に此",
+        "isTextline": "true",
+        "confidence": 0.851
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            2203
+          ],
+          [
+            834,
+            2733
+          ],
+          [
+            873,
+            2203
+          ],
+          [
+            873,
+            2733
+          ]
+        ],
+        "id": 265,
+        "isVertical": "true",
+        "text": "胃痙攣の様になつて来る。これか",
+        "isTextline": "true",
+        "confidence": 0.854
+      },
+      {
+        "boundingBox": [
+          [
+            831,
+            2723
+          ],
+          [
+            831,
+            3291
+          ],
+          [
+            867,
+            2723
+          ],
+          [
+            867,
+            3291
+          ]
+        ],
+        "id": 266,
+        "isVertical": "true",
+        "text": "其後は年)二千万円乃至三千万円を",
+        "isTextline": "true",
+        "confidence": 0.837
+      },
+      {
+        "boundingBox": [
+          [
+            793,
+            2721
+          ],
+          [
+            793,
+            3291
+          ],
+          [
+            829,
+            2721
+          ],
+          [
+            829,
+            3291
+          ]
+        ],
+        "id": 267,
+        "isVertical": "true",
+        "text": "鑄造なるのみなりしが",
+        "isTextline": "true",
+        "confidence": 0.789
+      },
+      {
+        "boundingBox": [
+          [
+            785,
+            3281
+          ],
+          [
+            785,
+            3907
+          ],
+          [
+            826,
+            3281
+          ],
+          [
+            826,
+            3907
+          ]
+        ],
+        "id": 268,
+        "isVertical": "true",
+        "text": "船舶を亞細亞、北米合衆国、聯合国並に",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            2203
+          ],
+          [
+            784,
+            2730
+          ],
+          [
+            822,
+            2203
+          ],
+          [
+            822,
+            2730
+          ]
+        ],
+        "id": 269,
+        "isVertical": "true",
+        "text": "ら次の冷臓性症に変る事もある。",
+        "isTextline": "true",
+        "confidence": 0.845
+      },
+      {
+        "boundingBox": [
+          [
+            754,
+            2722
+          ],
+          [
+            754,
+            3284
+          ],
+          [
+            791,
+            2722
+          ],
+          [
+            791,
+            3284
+          ]
+        ],
+        "id": 270,
+        "isVertical": "true",
+        "text": "に於ぬる金産額は年々約三千萬円)",
+        "isTextline": "true",
+        "confidence": 0.827
+      },
+      {
+        "boundingBox": [
+          [
+            729,
+            2190
+          ],
+          [
+            729,
+            2728
+          ],
+          [
+            768,
+            2190
+          ],
+          [
+            768,
+            2728
+          ]
+        ],
+        "id": 271,
+        "isVertical": "true",
+        "text": "四、冷厥性マラリアと云ふのは、",
+        "isTextline": "true",
+        "confidence": 0.849
+      },
+      {
+        "boundingBox": [
+          [
+            713,
+            2719
+          ],
+          [
+            713,
+            3296
+          ],
+          [
+            750,
+            2719
+          ],
+          [
+            750,
+            3296
+          ]
+        ],
+        "id": 272,
+        "isVertical": "true",
+        "text": "發沸越後輸出超過相つぐに伴ひ俄",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            677,
+            2199
+          ],
+          [
+            677,
+            2739
+          ],
+          [
+            717,
+            2199
+          ],
+          [
+            717,
+            2739
+          ]
+        ],
+        "id": 273,
+        "isVertical": "true",
+        "text": "れは十一日朝地には大した變りなく急に身體",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            674,
+            2733
+          ],
+          [
+            674,
+            3298
+          ],
+          [
+            710,
+            2733
+          ],
+          [
+            710,
+            3298
+          ]
+        ],
+        "id": 274,
+        "isVertical": "true",
+        "text": "に驚寒病を増し昨年は實に七千萬円",
+        "isTextline": "true",
+        "confidence": 0.769
+      },
+      {
+        "boundingBox": [
+          [
+            745,
+            3284
+          ],
+          [
+            745,
+            3518
+          ],
+          [
+            781,
+            3284
+          ],
+          [
+            781,
+            3518
+          ]
+        ],
+        "id": 275,
+        "isVertical": "true",
+        "text": "義務を有す由。",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            3396
+          ],
+          [
+            670,
+            3856
+          ],
+          [
+            726,
+            3396
+          ],
+          [
+            726,
+            3856
+          ]
+        ],
+        "id": 276,
+        "isVertical": "true",
+        "text": "稀合国と支那",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            622,
+            2200
+          ],
+          [
+            622,
+            2735
+          ],
+          [
+            661,
+            2200
+          ],
+          [
+            661,
+            2735
+          ]
+        ],
+        "id": 277,
+        "isVertical": "true",
+        "text": "が冷たく拾度大理石にでも触れる",
+        "isTextline": "true",
+        "confidence": 0.865
+      },
+      {
+        "boundingBox": [
+          [
+            571,
+            2202
+          ],
+          [
+            571,
+            2738
+          ],
+          [
+            610,
+            2202
+          ],
+          [
+            610,
+            2738
+          ]
+        ],
+        "id": 278,
+        "isVertical": "true",
+        "text": "様な具命になつて死で終ふので最",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            635,
+            2747
+          ],
+          [
+            635,
+            3304
+          ],
+          [
+            671,
+            2747
+          ],
+          [
+            671,
+            3304
+          ]
+        ],
+        "id": 279,
+        "isVertical": "true",
+        "text": "の多き内上り金貨新鑄の年と同一の所",
+        "isTextline": "true",
+        "confidence": 0.738
+      },
+      {
+        "boundingBox": [
+          [
+            609,
+            3280
+          ],
+          [
+            609,
+            3810
+          ],
+          [
+            651,
+            3280
+          ],
+          [
+            651,
+            3810
+          ]
+        ],
+        "id": 280,
+        "isVertical": "true",
+        "text": "―――――――――――――ン紙の報導に依れ",
+        "isTextline": "true",
+        "confidence": 0.859
+      },
+      {
+        "boundingBox": [
+          [
+            599,
+            2858
+          ],
+          [
+            599,
+            3289
+          ],
+          [
+            634,
+            2858
+          ],
+          [
+            634,
+            3289
+          ]
+        ],
+        "id": 281,
+        "isVertical": "true",
+        "text": "して達し事、こ某に本年は尚年は尚上は増以上に増加す",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            3277
+          ],
+          [
+            560,
+            3784
+          ],
+          [
+            599,
+            3277
+          ],
+          [
+            599,
+            3784
+          ]
+        ],
+        "id": 282,
+        "isVertical": "true",
+        "text": "使節は合衆国をして対支経済上",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            2826
+          ],
+          [
+            558,
+            3293
+          ],
+          [
+            597,
+            2826
+          ],
+          [
+            597,
+            3293
+          ]
+        ],
+        "id": 283,
+        "isVertical": "true",
+        "text": "ある。そのあるにあるはこれが鋳造に",
+        "isTextline": "true",
+        "confidence": 0.739
+      },
+      {
+        "boundingBox": [
+          [
+            521,
+            2207
+          ],
+          [
+            521,
+            2583
+          ],
+          [
+            559,
+            2207
+          ],
+          [
+            559,
+            2583
+          ]
+        ],
+        "id": 284,
+        "isVertical": "true",
+        "text": "も恐ろしきものである。",
+        "isTextline": "true",
+        "confidence": 0.817
+      },
+      {
+        "boundingBox": [
+          [
+            522,
+            2835
+          ],
+          [
+            522,
+            2981
+          ],
+          [
+            557,
+            2835
+          ],
+          [
+            557,
+            2981
+          ]
+        ],
+        "id": 285,
+        "isVertical": "true",
+        "text": "れ居れり",
+        "isTextline": "true",
+        "confidence": 0.592
+      },
+      {
+        "boundingBox": [
+          [
+            520,
+            3281
+          ],
+          [
+            520,
+            3625
+          ],
+          [
+            555,
+            3281
+          ],
+          [
+            555,
+            3625
+          ]
+        ],
+        "id": 286,
+        "isVertical": "true",
+        "text": "勧誘せんとの事なり。",
+        "isTextline": "true",
+        "confidence": 0.772
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3504,
+    "img_height": 4680,
+    "img_path": "/Volumes/Macintosh HD/Users/yamamotobikutorueiichi/codes/海外邦字新聞/伯剌西爾時報/split_pdf/page_02.png",
+    "img_name": "page_02.png"
+  }
+}

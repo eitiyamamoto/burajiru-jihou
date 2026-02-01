@@ -1,0 +1,39 @@
+\begin{thebibliography}{10}
+
+\bibitem{do2025reference}
+Do, T., Tran, D.~P., Vo, A. and Kim, D.: Reference-Based Post-OCR Processing with LLM for Precise Diacritic Text in Historical Document Recognition, {\em Proceedings of the AAAI Conference on Artificial Intelligence}, Vol.~39, No.~27, pp.\ 27951--27959 (2025).
+
+\bibitem{liu2024ocrbench}
+Liu, Y., Li, Z., Huang, M., Yang, B., Yu, W., Li, C., Yin, X.-C., Liu, C.-L., Jin, L. and Bai, X.: Ocrbench: on the hidden mystery of ocr in large multimodal models, {\em Science China Information Sciences},  Vol.~67, No.~12, p.\ 220102 (2024).
+
+\bibitem{manrique2024historical}
+Manrique-G{\'o}mez, L., Montes, T., Herrera, A.~R. and Manrique, R.: Historical ink: 19th century latin american spanish newspaper corpus with llm ocr correction, {\em Proceedings of the 4th International Conference on Natural Language Processing for Digital Humanities}, pp.\ 132--139 (2024).
+
+\bibitem{soper2021bart}
+Soper, E., Fujimoto, S. and Yu, Y.-Y.: BART for post-correction of OCR newspaper text, {\em Proceedings of the seventh workshop on noisy user-generated text (W-NUT 2021)}, pp.\ 284--290 (2021).
+
+\bibitem{yang2025cc}
+Yang, Z., Tang, J., Li, Z., Wang, P., Wan, J., Zhong, H., Liu, X., Yang, M., Wang, P., Bai, S. et al.: Cc-ocr: A comprehensive and challenging ocr benchmark for evaluating large multimodal models in literacy, {\em Proceedings of the IEEE/CVF International Conference on Computer Vision}, pp.\ 21744--21754 (2025).
+
+\bibitem{国際日本文化研究センター海外邦字新聞データベース}
+国際日本文化研究センター\：海外邦字新聞データベース (2020).
+
+\bibitem{細川周平2009日系ブラジル移民の文化史的意義}
+細川周平\：日系ブラジル移民の文化史的意義，日本・ブラジル文化交流，pp.\ 21--29 (2009).
+
+\bibitem{細川周平2015伯剌西爾時報}
+細川周平\：『伯剌西爾時報』 について，{\em Nichibunken Newsletter},  Vol.~92, pp.\ 1--3 (2015).
+
+\bibitem{青池2024cpu}
+　青池ほか\：CPU 環境で高速に動作する軽量 OCR 「NDL 古典籍 OCR-Lite」 の開発，じんもんこん 2024 論文集， Vol.~2024, pp.\ 181--186 (2024).
+
+\bibitem{長尾直洋2023ブラジル邦字新聞}
+長尾直洋\：ブラジル邦字新聞 『日本新聞』 の創刊と初期運営体制に関する一考察，環太平洋地域文化研究， No.~4, pp.\ 15--27 (2023).
+
+\bibitem{徳原直子2022d22}
+徳原直子，　青池亨\：[D22] 国立国会図書館デジタル化資料の OCR 全文テキストデータの活用可能性: NDL ラボの実験サービスにおける沖縄関連キーワードの検索結果から，デジタルアーカイブ学会誌， Vol.~6, No.~s3, pp.\ s210--s213 (2022).
+
+\bibitem{半澤典子2015ブラジル}
+半澤典子\：ブラジル・ノロエステ地方における日本語新聞の果たした役割，立命館言語文化研究， Vol.~26, No.~4, pp.\ 87--101 (2015).
+
+\end{thebibliography}

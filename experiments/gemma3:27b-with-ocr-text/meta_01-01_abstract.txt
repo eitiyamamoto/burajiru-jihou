@@ -1,0 +1,52 @@
+```json
+{
+  "articles": [
+    {
+        "headline": "伯剌西爾時報",
+        "altivernativeHeadline": null,
+        "author": null,
+        "abstract": "1917年9月7日の伯剌西爾時報の記事。木瓜の利用、農業、植民、新聞の役割、事業の進め方、そして個人の努力について言及しています。",
+        "dateline": "1917年9月7日",
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "木瓜の機能",
+        "altivernativeHeadline": null,
+        "author": null,
+        "abstract": "木瓜の利用方法について。消化を助け、料理や薬材としても利用できることを記述しています。",
+        "dateline": null,
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "植民と農業",
+        "altivernativeHeadline": null,
+        "author": null,
+        "abstract": "植民初期の苦難と、農業を通じた発展の必要性について論じています。",
+        "dateline": null,
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    },
+    {
+        "headline": "新聞の役割",
+        "altivernativeHeadline": null,
+        "author": null,
+        "abstract": "新聞が社会の出来事を報道し、世論を形成する役割について説明しています。",
+        "dateline": null,
+        "articleSection": null,
+        "inLanguage": "日本語",
+        "genre": "News"
+    }
+  ],
+  "categories": [
+        "農業",
+        "新聞",
+        "植民",
+        "木瓜"
+  ]
+}
+```

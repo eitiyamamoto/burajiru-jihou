@@ -1,0 +1,47 @@
+```json
+{
+  "articles": [
+    {
+        "headline": "目的を達するの方法は簡易",
+        "altivernativeHeadline": null,
+        "author": null,
+        "abstract": "海外移住において成功を収めるための心構えについての論説。各人の面目を一新し、海外発展の理想を抱いてブラジルに来た以上、農業や商業などそれぞれの目的を達成するために、迷わず確固たる意志を持って邁進することの重要性を説いている。",
+        "dateline": "1917-09-07",
+        "articleSection": "論説",
+        "inLanguage": "ja",
+        "genre": "Opinion"
+    },
+    {
+        "headline": "農界資料　木瓜の功能",
+        "altivernativeHeadline": null,
+        "author": "松雄",
+        "abstract": "ブラジルで「ママォン」または「パパヤ」と呼ばれる木瓜（パパイヤ）についての解説記事。植物としての特徴、果実の味、および強力な消化力を持つ酵素「パパイン」の効能について詳述している。肉を柔らかくする作用や薬用としての価値、乾燥乳汁の製法などについても触れている。",
+        "dateline": "1917-09-07",
+        "articleSection": "農界資料",
+        "inLanguage": "ja",
+        "genre": "Report"
+    },
+    {
+        "headline": "植民と新聞（二）",
+        "altivernativeHeadline": "新紙の本領",
+        "author": null,
+        "abstract": "植民地における新聞の役割についての連載論説の第二回。新聞が社会の木鐸として、善を勧め悪を懲らし、世論を指導する責任があることを論じている。特に新しい新聞（新紙）が持つべき使命感と、移民社会における正義の擁護者としての立場を強調している。",
+        "dateline": "1917-09-07",
+        "articleSection": "雑録",
+        "inLanguage": "ja",
+        "genre": "Opinion"
+    },
+    {
+        "headline": "独立宣言記念の地",
+        "altivernativeHeadline": null,
+        "author": null,
+        "abstract": "中央に掲載された風景写真。キャプションには「ここは西暦千八百二十二年九月七日『ブラジル』が『ポルトガル』の羈絆を脱し独立を宣言せる光栄ある記念の地なり」とあり、ブラジル独立記念日（9月7日）にちなんだイピランガの記念碑付近の様子を伝えている。",
+        "dateline": "1917-09-07",
+        "articleSection": "写真",
+        "inLanguage": "ja",
+        "genre": "News"
+    }
+  ],
+  "advertisements": []
+}
+```
